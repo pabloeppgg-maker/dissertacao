@@ -1,0 +1,8 @@
+# Arquivos temporários de lock do Word/Office
+~$*
+*.tmp
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

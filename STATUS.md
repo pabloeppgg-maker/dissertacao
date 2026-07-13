@@ -1,0 +1,36 @@
+# Status da dissertação
+
+Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md` — aqui fica só o **andamento**.
+
+**Título:** Políticas Públicas e Sustentabilidade Social: um estudo comparativo entre os custos do Bolsa Família e o investimento em Educação Integral no Estado de Rondônia (PPGPP/UNIR).
+
+Fonte original de tudo que já está escrito: `dissertacao_completa_cap2-5 (1).docx` (mantida intacta). Os `.md` em `capitulos/` são cópias editáveis importadas em 13/07/2026.
+
+## Capítulos
+
+| Cap. | Arquivo | Autoria | Situação |
+|------|---------|---------|----------|
+| 1 — Introdução | *(a criar)* | Co-autoria | ⬜ Pendente — não está no .docx |
+| 2 — Políticas Públicas e a Natureza do Estado | `capitulos/02-politicas-publicas-natureza-do-estado.md` | João Pablo | 🟨 Rascunho importado |
+| 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | Abner | 🟨 Rascunho importado |
+| 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | Co-autoria | 🟨 Rascunho importado |
+| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | Co-autoria | 🟨 Rascunho importado |
+| 6 — Resultados (mediações econômica/política/ideológica) | *(a criar)* | Co-autoria | ⬜ Pendente — depende dos dados reais dos 52 municípios |
+| 7 — Considerações Finais | *(a criar)* | Co-autoria | ⬜ Pendente |
+| — | `REFERENCIAS.md` | — | 🟨 ~48 entradas importadas |
+
+## Pendências conhecidas (ver também `CLAUDE.md`)
+
+- **Dados reais dos 52 municípios de RO** (custo Bolsa Família via CadÚnico/VIS Data; investimento PEI via SEDUC/Transparência-RO). Nunca usar dado simulado como real no Cap. 6.
+- **Triangulação IPS × ISS** ainda não confirmada com o orientador.
+- **"Quadro Cintia"** (tabela comparativa de concepções de Estado) ainda não incorporado.
+- Toda citação de página precisa ser conferida no PDF de `literatura/` (skill `citar-com-pagina`) — os rascunhos importados trazem páginas que valem reconferir.
+
+## Infra do projeto (próximos passos opcionais)
+
+- ⬜ **poppler / pdftotext** não instalado — sem ele as skills não extraem página dos PDFs nem consigo ler os PDFs de `literatura/`.
+- ⬜ **git** não instalado — sem versionamento local ainda.
+
+## Fluxo (do CLAUDE.md)
+
+Por trecho novo: (1) proponho estrutura → (2) você valida → (3) escrevo com citações já conferidas → (4) reviso (`revisar-texto`) antes de fechar. Não escrevo capítulo inteiro de uma vez.
