@@ -6,36 +6,36 @@ Casamento por sobrenome+ano+título do nome do arquivo — **confira antes de ci
 
 Referências: **50** · PDFs em `literatura/`: **132**
 
-- ✅ PDF confirmado: **10**
-- 🔎 PDF provável — conferir arquivo: **6**
+- ✅ PDF confirmado: **16**
+- 🔎 PDF provável — conferir arquivo: **0**
 - ❌ Sem PDF (fonte citada, falta arquivo): **27**
 - 📜 Norma legal — não requer PDF: **7**
 
-## ✅ PDF confirmado (autor+ano ou título muito coincidente)
+## ✅ PDF confirmado
 
-| Referência citada | PDF em literatura/ |
-|---|---|
-| CURY, Carlos Roberto Jamil. Educação e contradição: elementos metodológicos para uma teoria crí… | `316785219-Educacao-e-Contradicao-Carlos-Jamil-Cury.pdf` |
-| ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. Lua Nova, São Paulo, n. 2… | `Esping-Andersen - 1991 - As três economias políticas do welfare state.pdf` |
-| FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In:… | `844960381-Artigo-Frigotto-O-Enfoque-Da-Dialetica-Materialista-Historica-Na-Pesquisa-Educacional.pdf` |
-| GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. In: DENZIN, Norm… | `Guba et al. - s.d. - Competing Paradigms in Qualitative Research.pdf` |
-| JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2… | `Jannuzzi - 2021 - Economia política e avaliação em políticas públicas no Brasil pós-2014.pdf` |
-| KERSTENETZKY, Celia Lessa. O Estado de Bem-Estar Social na Idade da Razão. Rio de Janeiro: Else… | `Kerstenetzky - 2016 - O Estado do Bem-Estar Social na Idade da Razão.pdf` |
-| LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas anal… | `Lima et al. - 2013 - Implementação de políticas públicas perspectivas analíticas.pdf` |
-| MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica: elementos didáticos p… | `Maciel - 2023 - O MÉTODO HISTÓRICO-CRÍTICO DE PRODUÇÃO ACADÊMICA Elementos didáticos para o trabalho pedagógic.pdf` |
-| SOUZA, Celina. Políticas públicas: uma revisão da literatura. Sociologias, Porto Alegre, ano 8,… | `Souza - 2006 - Políticas públicas uma revisão da literatura.pdf` |
-| ZAGO, Luis Henrique. O método dialético e a análise do real. Kriterion, Belo Horizonte, v. 54, … | `Zago - 2013 - O método dialético e a análise do real.pdf` |
+| Referência citada | PDF em literatura/ | Base / obs. |
+|---|---|---|
+| BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. Revista Marx e o Marx… | `5_543.+Artigo_Borja (3).pdf` | verificado 1ª pág. |
+| CURY, Carlos Roberto Jamil. Educação e contradição: elementos metodológicos para uma teoria crí… | `316785219-Educacao-e-Contradicao-Carlos-Jamil-Cury.pdf` | autor,titulo(4) |
+| ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. Lua Nova, São Paulo, n. 2… | `Esping-Andersen - 1991 - As três economias políticas do welfare state.pdf` | autor,ano,titulo(5) |
+| FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In:… | `844960381-Artigo-Frigotto-O-Enfoque-Da-Dialetica-Materialista-Historica-Na-Pesquisa-Educacional.pdf` | autor,titulo(6) |
+| GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. In: DENZIN, Norm… | `Guba et al. - s.d. - Competing Paradigms in Qualitative Research.pdf` | autor,titulo(4) |
+| JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2… | `Jannuzzi - 2021 - Economia política e avaliação em políticas públicas no Brasil pós-2014.pdf` | autor,ano,titulo(3) |
+| KERSTENETZKY, Celia Lessa. O Estado de Bem-Estar Social na Idade da Razão. Rio de Janeiro: Else… | `Kerstenetzky - 2016 - O Estado do Bem-Estar Social na Idade da Razão.pdf` | autor,ano,titulo(4) |
+| LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas anal… | `Lima et al. - 2013 - Implementação de políticas públicas perspectivas analíticas.pdf` | autor,ano,titulo(3) |
+| MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno… | `Dialnet-AIncansavelLutaDaEscolaPublicaContraODiaboAsPortas-4710549 (1).pdf` | verificado 1ª pág. |
+| MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica: elementos didáticos p… | `Maciel - 2023 - O MÉTODO HISTÓRICO-CRÍTICO DE PRODUÇÃO ACADÊMICA Elementos didáticos para o trabalho pedagógic.pdf` | autor,ano,titulo(9) |
+| MARX, Karl. Contribuição à crítica da economia política. Tradução de Florestan Fernandes. 2. ed… | `2022 - Contribuição À Critica Da Economia Política.pdf` | verificado 1ª pág. |
+| MASCARO, Alysson Leandro. Estado e forma política. São Paulo: Boitempo, 2013. | `Mascaro - s.d. - Estado e forma política.pdf` | verificado 1ª pág. — ⚠️ e-book eLivros: paginação pode não coincidir com a ed. impressa Boitempo 2013 |
+| NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011. | `2022 - Introdução ao estudo do método de Marx.pdf` | verificado 1ª pág. |
+| SILVA, Cintia Adélia da. Trabalho e educação: o sistema estadual de educação integral frente às… | `TESE_CINTIAL.pdf` | verificado 1ª pág. |
+| SOUZA, Celina. Políticas públicas: uma revisão da literatura. Sociologias, Porto Alegre, ano 8,… | `Souza - 2006 - Políticas públicas uma revisão da literatura.pdf` | autor,ano,titulo(3) |
+| ZAGO, Luis Henrique. O método dialético e a análise do real. Kriterion, Belo Horizonte, v. 54, … | `Zago - 2013 - O método dialético e a análise do real.pdf` | autor,ano,titulo(2) |
 
 ## 🔎 PDF provável — abrir o arquivo e confirmar que é a mesma obra
 
 | Referência citada | PDF candidato | Base |
 |---|---|---|
-| BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. Revista Marx e o Marx… | `5_543.+Artigo_Borja (3).pdf` | autor,titulo(1) |
-| MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno… | `Dialnet-AIncansavelLutaDaEscolaPublicaContraODiaboAsPortas-4710549 (1).pdf` | ajuste manual |
-| MARX, Karl. Contribuição à crítica da economia política. Tradução de Florestan Fernandes. 2. ed… | `2022 - Contribuição À Critica Da Economia Política.pdf` | ajuste manual |
-| MASCARO, Alysson Leandro. Estado e forma política. São Paulo: Boitempo, 2013. | `Mascaro - s.d. - Estado e forma política.pdf` | autor,titulo(2) |
-| NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011. | `2022 - Introdução ao estudo do método de Marx.pdf` | titulo(3) |
-| SILVA, Cintia Adélia da. Trabalho e educação: o sistema estadual de educação integral frente às… | `TESE_CINTIAL.pdf` | ajuste manual |
 
 ## ❌ Sem PDF na pasta — fonte citada sem arquivo para conferir página
 
