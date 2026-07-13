@@ -26,10 +26,13 @@ Fonte original de tudo que já está escrito: `dissertacao_completa_cap2-5 (1).d
 - **"Quadro Cintia"** (tabela comparativa de concepções de Estado) ainda não incorporado.
 - Toda citação de página precisa ser conferida no PDF de `literatura/` (skill `citar-com-pagina`) — os rascunhos importados trazem páginas que valem reconferir.
 
-## Infra do projeto (próximos passos opcionais)
+## Infra do projeto
 
-- ⬜ **poppler / pdftotext** não instalado — sem ele as skills não extraem página dos PDFs nem consigo ler os PDFs de `literatura/`.
-- ⬜ **git** não instalado — sem versionamento local ainda.
+- ✅ **poppler / pdftotext 25.07** instalado — skills extraem página dos PDFs e leitura de PDF habilitada.
+- ✅ **git 2.55** instalado — repositório iniciado (branch `main`). PDFs ficam fora do versionamento (ver `.gitignore`); versiona-se o texto.
+- ✅ **Acervo migrado do Zotero** — 118 PDFs importados para `literatura/` (total: 132 PDFs), nomeados no padrão `Autor - Ano - Título.pdf` a partir do banco `zotero.sqlite`. Zotero permanece intacto.
+  - 8 arquivos ficaram como `[sem-metadados] <chave>.pdf` (anexos soltos no Zotero, sem item-pai) — renomear depois.
+  - 11 itens do Zotero têm o PDF ausente no disco (não baixados/linked) — reimportar do Zotero se forem necessários.
 
 ## Fluxo (do CLAUDE.md)
 

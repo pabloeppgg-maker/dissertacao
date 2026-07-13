@@ -2,6 +2,10 @@
 ~$*
 *.tmp
 
+# Acervo de PDFs da literatura (binários pesados; não versionar no git).
+# Os arquivos continuam no disco, apenas fora do controle de versão.
+literatura/*.pdf
+
 # Sistema
 Thumbs.db
 desktop.ini
