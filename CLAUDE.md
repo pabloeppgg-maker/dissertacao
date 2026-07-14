@@ -46,6 +46,12 @@ Qualquer trecho escrito deve deixar explícito em qual desses três polos um aut
 /.claude/agents/ buscador-artigos
 ```
 
+## Estilo de redação
+
+- **Travessões com parcimônia.** Evite o uso excessivo de travessões (—) como recurso de aposto ou ênfase. Não use travessões como muleta para encaixar orações intercaladas; prefira reescrever a frase, ou usar vírgulas, parênteses ou dois-pontos. Como regra prática, evite mais de um par de travessões por parágrafo e nunca empilhe incisos entre travessões numa mesma frase. Reserve o travessão para os casos em que ele é de fato a melhor pontuação.
+- **Parágrafos de tamanho controlado.** Não escreva parágrafos muito longos. Cada parágrafo deve sustentar uma ideia central; quando começar a acumular várias afirmações ou mediações distintas, quebre em parágrafos menores. Em regra, evite parágrafos que passem de ~8 linhas / uma frase que ocupe o parágrafo inteiro.
+- **Citações diretas com o recuo correto (ABNT/NBR 10520):** citação direta com até 3 linhas fica no corpo do texto, entre aspas. Citação direta com **mais de 3 linhas** deve ser formatada como **citação longa** — em Markdown, use bloco de citação (`>`), que no `.docx` recebe recuo de 4 cm, fonte menor e espaço simples. Não deixe citação longa embutida no parágrafo entre aspas.
+
 ## Como escrever comigo
 
 Não escreva um capítulo inteiro de uma vez. Para cada trecho novo:
