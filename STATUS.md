@@ -4,7 +4,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Título:** Políticas Públicas e Sustentabilidade Social: um estudo comparativo entre os custos do Bolsa Família e o investimento em Educação Integral no Estado de Rondônia (PPGPP/UNIR).
 
-Fonte original de tudo que já está escrito: `dissertacao_completa_cap2-5 (1).docx` (mantida intacta). Os `.md` em `capitulos/` são cópias editáveis importadas em 13/07/2026.
+**Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
 ## Capítulos
 
