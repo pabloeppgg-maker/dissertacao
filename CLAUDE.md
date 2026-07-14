@@ -24,7 +24,7 @@ O projeto passou por um pivô teórico importante: a proposta inicial (QCA/quant
 - **Base:** materialismo histórico-dialético
 - **Método central:** método histórico-crítico de Maciel (2023) — a estatística descritiva em R segue válida, mas apenas como *momento empírico dentro do método dialético*, nunca como método autônomo ou conclusivo por si
 - **Autores-chave:** Marx, Gramsci, Poulantzas, Offe, Jessop, Coutinho, Virgínia Fontes
-- **Espinha dorsal do Capítulo 2:** tipologia de três polos de sustentabilidade social — **neoliberal**, **Welfare State**, **anti-hegemônica/Maciel**
+- **Espinha dorsal do Capítulo 2:** tipologia de três polos de sustentabilidade social — **neoliberal**, **Welfare State**, **contra-hegemônica/Maciel**
 - **Framework analítico:** três mediações — **econômica**, **política**, **ideológica** (substituem o antigo framework QCA de quatro categorias)
 
 Qualquer trecho escrito deve deixar explícito em qual desses três polos um autor/argumento se posiciona, e como isso se relaciona com as três mediações. Dados quantitativos (municípios, IPS, ISS) devem estar subordinados a essa leitura, nunca apresentados como conclusão isolada.

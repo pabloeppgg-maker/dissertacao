@@ -12,7 +12,7 @@ Objetivo: revisar um trecho já escrito em três camadas, nesta ordem. Não pule
 Verifique, nesta ordem de prioridade:
 
 1. **O texto subordina o empírico/quantitativo ao método histórico-crítico, ou o trata como método autônomo?** Este é o ponto que o orientador já rejeitou uma vez neste projeto (a virada de QCA/quantitativo para materialismo histórico-dialético). Qualquer trecho que apresente estatística descritiva, dados em R, ou análise QCA como conclusão em si — sem estar explicitamente a serviço da mediação econômica/política/ideológica — deve ser sinalizado.
-2. **O texto usa a tipologia correta?** (neoliberal / Welfare State / anti-hegemônica-Maciel). Verifique se o autor citado está sendo posicionado no polo certo e se essa classificação não está sendo tratada como neutra quando deveria estar sendo criticada a partir do referencial gramsciano.
+2. **O texto usa a tipologia correta?** (neoliberal / Welfare State / contra-hegemônica-Maciel). Verifique se o autor citado está sendo posicionado no polo certo e se essa classificação não está sendo tratada como neutra quando deveria estar sendo criticada a partir do referencial gramsciano.
 3. **As três mediações (econômica, política, ideológica) estão de fato mobilizadas**, ou o texto menciona os termos sem desenvolver a mediação?
 4. **Autoria correta**: Capítulo 1 é de João Pablo (políticas públicas), Capítulo 2 é do Abner (sustentabilidade social) — sinalize se o tom ou o argumento de um trecho parece ter migrado de escopo.
 
