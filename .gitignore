@@ -4,7 +4,8 @@
 
 # Acervo de PDFs da literatura (binários pesados; não versionar no git).
 # Os arquivos continuam no disco, apenas fora do controle de versão.
-literatura/*.pdf
+# ** cobre também as subpastas (artigos citados/capN, artigos não citados).
+literatura/**/*.pdf
 
 # Sistema
 Thumbs.db
