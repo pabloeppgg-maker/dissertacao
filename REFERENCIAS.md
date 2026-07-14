@@ -14,6 +14,8 @@ BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601
 
 BUCCI, Maria Paula Dallari. Fundamentos para uma teoria jurídica das políticas públicas. São Paulo: Saraiva, 2013.
 
+CARVALHO, Francisco Roberto da Silva de. Educação integral no município de Ariquemes: uma leitura curricular do Programa Escola do Novo Tempo — Ensino Médio em Tempo Integral. 2018. Dissertação (Mestrado em Educação) — Universidade Federal de Rondônia, Porto Velho, 2018.
+
 CAVALIERE, Ana Maria. Tempo de escola e qualidade na educação pública. Educação & Sociedade, Campinas, v. 28, n. 100, p. 1015-1035, out. 2007.
 
 CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qualitativa: enfoques epistemológicos e metodológicos. 4. ed. Petrópolis: Vozes, 2014. p. 295-316.
@@ -48,6 +50,8 @@ JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públ
 
 KERSTENETZKY, Celia Lessa. O Estado de Bem-Estar Social na Idade da Razão. Rio de Janeiro: Elsevier, 2016.
 
+LIMA, Glaucilene Sebastiana Nogueira; COLARES, Maria Lília Imbiriba Sousa. Pedagogia histórico-crítica e educação integral: reflexões sobre a formação humana emancipatória. Acta Scientiarum. Education, Maringá, v. 45, e60501, 2023. DOI: 10.4025/actascieduc.v45i1.60501.
+
 LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas analíticas. Revista de Sociologia e Política, Curitiba, v. 21, n. 48, p. 101-110, dez. 2013.
 
 MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno. Revista Educamazônia, Manaus, ano 6, v. 11, n. 2, p. 74-106, jul./dez. 2013.
@@ -56,11 +60,15 @@ MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica:
 
 MANACORDA, Mario Alighiero. Marx e a pedagogia moderna. 2. ed. Campinas: Alínea, 2007.
 
+MARTINS, Marcos Francisco. Gramsci, educação e escola unitária. Educação e Pesquisa, São Paulo, v. 47, e226099, 2021. DOI: 10.1590/S1678-4634202147226099.
+
 MARX, Karl. Contribuição à crítica da economia política. Tradução de Florestan Fernandes. 2. ed. São Paulo: Expressão Popular, 2008.
 
 MASCARO, Alysson Leandro. Estado e forma política. São Paulo: Boitempo, 2013.
 
 MASSON, Gisele. A importância dos fundamentos ontológicos nas pesquisas sobre políticas educacionais: contribuições do materialismo histórico-dialético. In: CUNHA, Célio; SOUSA, José Vieira de; SILVA, Maria Abádia da (org.). O método dialético na pesquisa em educação. Campinas: Autores Associados, 2014. p. 201-226.
+
+MESSA, Elaine Cristina Panini; BAIOCCHI, Juliana Cristina Chaves Buldrin; NUNES, Renato Horta; FERNANDES, Simone Cecilia. Escola de tempo integral versus formação humana integral: experiências de uma escola do município de Campinas, São Paulo. Cadernos CEDES, Campinas, v. 39, n. 108, p. 193-208, maio/ago. 2019. DOI: 10.1590/CC0101-32622019219113.
 
 MINAYO, Maria Cecília de Souza (org.). Pesquisa social: teoria, método e criatividade. 21. ed. Petrópolis: Vozes, 2002.
 
@@ -69,6 +77,8 @@ MINAYO, Maria Cecília de Souza; ASSIS, Simone Gonçalves de; SOUZA, Edinilsa Ra
 MOLL, Jaqueline (org.). Caminhos da educação integral no Brasil: direito a outros tempos e espaços educativos. Porto Alegre: Penso, 2012.
 
 MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. Ciência & Saúde Coletiva, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
+
+MUSIAU, Paulo Malicka. Escola do Novo Tempo: o ensino de período integral no estado de Rondônia, uma parceria público-privada (de 2017 a 2022). 2025. Tese (Doutorado em Educação) — Universidade do Vale do Rio dos Sinos (Unisinos), São Leopoldo, 2025.
 
 NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011.
 
