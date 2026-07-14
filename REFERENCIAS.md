@@ -20,6 +20,8 @@ CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qual
 
 COELHO, Lígia Martha C. da Costa (org.). Educação integral em tempo integral: estudos e experiências em processo. Petrópolis: DP et Alii, 2009.
 
+CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliberalismo, biopolítica e renda universal. Revista Katálysis, Florianópolis, v. 22, n. 1, p. 151-160, jan./abr. 2019.
+
 CRESWELL, John W. Projeto de pesquisa: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
 
 CURY, Carlos Roberto Jamil. Educação e contradição: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
@@ -66,6 +68,8 @@ MINAYO, Maria Cecília de Souza; ASSIS, Simone Gonçalves de; SOUZA, Edinilsa Ra
 
 MOLL, Jaqueline (org.). Caminhos da educação integral no Brasil: direito a outros tempos e espaços educativos. Porto Alegre: Penso, 2012.
 
+MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. Ciência & Saúde Coletiva, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
+
 NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011.
 
 NUSSBAUM, Martha C. Creating capabilities: the human development approach. Cambridge: Harvard University Press, 2011.
@@ -97,5 +101,7 @@ SILVA, Cintia Adélia da. Trabalho e educação: o sistema estadual de educaçã
 SOUZA, Celina. Políticas públicas: uma revisão da literatura. Sociologias, Porto Alegre, ano 8, n. 16, p. 20-45, jul./dez. 2006.
 
 TEIXEIRA, Anísio. Educação não é privilégio. 5. ed. Rio de Janeiro: Editora UFRJ, 1994.
+
+TROVÃO, Cassiano José Bezerra Marques; DEDECCA, Cláudio Salvadori. O Programa Bolsa Família em uma década de estagnação econômica e social. Revista Brasileira de Economia Social e do Trabalho, Campinas, v. 7, 2025. DOI: 10.69296/rbest.v7i00.20862.
 
 ZAGO, Luis Henrique. O método dialético e a análise do real. Kriterion, Belo Horizonte, v. 54, n. 127, p. 109-124, jun. 2013.
