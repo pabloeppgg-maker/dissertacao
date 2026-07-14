@@ -10,13 +10,13 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 | Cap. | Arquivo | Autoria | Situação |
 |------|---------|---------|----------|
-| 1 — Introdução | *(a criar)* | Co-autoria | ⬜ Pendente — não está no .docx |
+| 1 — Introdução | *(a criar)* | João Pablo | ⬜ Pendente — não está no .docx |
 | 2 — Políticas Públicas e a Natureza do Estado | `capitulos/02-politicas-publicas-natureza-do-estado.md` | João Pablo | 🟨 Rascunho importado |
-| 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | Abner | 🟨 Rascunho importado |
-| 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | Co-autoria | 🟨 Rascunho importado |
-| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | Co-autoria | 🟨 Rascunho importado |
-| 6 — Resultados (mediações econômica/política/ideológica) | *(a criar)* | Co-autoria | ⬜ Pendente — depende dos dados reais dos 52 municípios |
-| 7 — Considerações Finais | *(a criar)* | Co-autoria | ⬜ Pendente |
+| 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | João Pablo | 🟨 Rascunho importado |
+| 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | João Pablo | 🟨 Rascunho importado |
+| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟨 Rascunho importado |
+| 6 — Resultados (mediações econômica/política/ideológica) | *(a criar)* | João Pablo | ⬜ Pendente — depende dos dados reais dos 52 municípios |
+| 7 — Considerações Finais | *(a criar)* | João Pablo | ⬜ Pendente |
 | — | `REFERENCIAS.md` | — | 🟨 ~48 entradas importadas |
 
 ## Pendências conhecidas (ver também `CLAUDE.md`)

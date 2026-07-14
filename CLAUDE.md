@@ -4,18 +4,13 @@ Este arquivo é carregado em toda sessão. Contém o que não pode ser esquecido
 
 ## Sobre o projeto
 
-Dissertação de mestrado em Políticas Públicas (PPGPP/UNIR), de João Pablo Claudino Lima, co-autoria com Abner, sob orientação compartilhada.
+Dissertação de mestrado em Políticas Públicas (PPGPP/UNIR), de autoria exclusiva de João Pablo Claudino Lima.
 
 **Título:** "Políticas Públicas e Sustentabilidade Social: Um Estudo Comparativo entre os Custos do Bolsa Família e o Investimento em Educação Integral no Estado de Rondônia."
 
 **Comparação central:** Programa Bolsa Família (federal, transferência de renda) x Programa de Educação Integral — PEI (estadual, institucionalizado pela Lei Complementar nº 1.214/2023), aplicado nos 52 municípios de Rondônia.
 
-**Divisão de autoria:**
-- Capítulo 1 (políticas públicas): João Pablo
-- Capítulo 2 (sustentabilidade social): Abner
-- Demais capítulos: co-autoria
-
-Se um trecho de um capítulo parecer estar migrando para o escopo/tom do outro autor, sinalize antes de prosseguir.
+**Autoria:** a obra é de autoria única de João Pablo Claudino Lima. Todos os capítulos são de sua responsabilidade — não há mais divisão de autoria nem co-autoria (atualizado em 14/07/2026; antes havia co-autoria com Abner, agora encerrada).
 
 ## Referencial teórico (não negociável — já foi validado pelo orientador)
 

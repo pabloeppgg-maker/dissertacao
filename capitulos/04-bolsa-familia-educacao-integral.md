@@ -1,4 +1,4 @@
-<!-- Autoria: Co-autoria | Status: rascunho importado de dissertacao_completa_cap2-5.docx em 13/07/2026 -->
+<!-- Autoria: João Pablo | Status: rascunho importado de dissertacao_completa_cap2-5.docx em 13/07/2026 -->
 <!-- Fonte original preservada em ../dissertacao_completa_cap2-5 (1).docx -->
 
 # 4 BOLSA FAMÍLIA E EDUCAÇÃO INTEGRAL: TRAJETÓRIA E DESENHO INSTITUCIONAL
