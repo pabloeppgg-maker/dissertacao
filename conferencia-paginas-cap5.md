@@ -17,7 +17,7 @@ Data: 15/07/2026 · Skill: `citar-com-pagina` · Método: extração de texto po
 | ZAGO, 2013, p. 116 | p. 116 | p. 116 | ✔ Confirmada |
 | MACIEL, 2023, p. 19-20 (dois momentos) | p. 19-20 | p. 19-20 (Apresentação) | ✔ Confirmada |
 | MACIEL, 2023, p. 22-23 (sistematização) | p. 22-23 | p. 22-23 (Introdução/arquitetura) | ✔ Plausível |
-| MACIEL, 2023, p. 22-24 (mediações não a priori) | p. 22-24 | passagem em **p. 19** | ⚠ A revisar (ver abaixo) |
+| MACIEL, 2023, p. 22-24 (mediações não a priori) | p. 22-24 | passagem em **p. 19** | ✳ CORRIGIDA + reescrita (ver abaixo) |
 | MACIEL, 2023, p. 36-39 (leitura analítica) | p. 36-39 | p. 36-39 | ✔ Confirmada |
 | MACIEL, 2013, p. 74 (duplo caráter) | p. 74 | p. 74 | ✔ Confirmada |
 
@@ -27,7 +27,7 @@ Data: 15/07/2026 · Skill: `citar-com-pagina` · Método: extração de texto po
 
 **FRIGOTTO (2010) — quantidade/qualidade, p. 77 → p. 82.** A p. 77 trata das "categorias básicas: totalidade, contradição, mediação". O argumento parafraseado ("falsa contraposição entre qualidade e quantidade... senso comum de que o método dialético trabalha só com análises qualitativas") está na **p. 82**. Corrigido no texto. As outras duas citações de Frigotto conferem: p. 79 ("a dialética materialista, ao mesmo tempo como uma postura, um método de investigação e uma práxis... tríplice movimento: de crítica, de construção do conhecimento 'novo', e da nova síntese no plano do conhecimento e da ação") e p. 80 (mediações/determinações fundamentais, não "todos os infinitos aspectos").
 
-**MACIEL (2023, p. 22-24) — a revisar.** A seção 5.4 atribui a p. 22-24 a ideia de que "as mediações não são categorias construídas a priori". A crítica às "categorias a priori" ("construam um sistema conceitual a priori — que chamam indevidamente de categoria") está na **p. 19** (Apresentação); as pp. 22-24 são a Introdução (framing geral + diagrama da arquitetura do método). Além disso, o termo "mediação" **não aparece** no texto extraível do livro — o framework das mediações se apoia em Netto e Cury, não em Maciel. Sugestão: reancorar em **p. 19** e/ou rever a atribuição da ideia de "mediação" a Maciel. **Não corrigido automaticamente — decisão do autor.**
+**MACIEL (2023, p. 22-24) → p. 19 + reescrita (resolvido em 15/07/2026).** A seção 5.4 atribuía a p. 22-24 a ideia de que "as mediações não são categorias construídas a priori". Dois problemas: (1) a crítica às "categorias a priori" ("construam um sistema conceitual a priori, que chamam indevidamente de categoria") está na **p. 19** (Apresentação), não nas pp. 22-24 (Introdução, framing geral + diagrama); (2) o termo "mediação" **não aparece** no texto extraível do livro — o framework das mediações se apoia em Netto e Cury, não em Maciel. Correção aplicada: reancorada em **p. 19** e a frase foi reescrita para que Maciel sustente apenas a recusa da construção conceitual a priori (fiel à p. 19), deixando o vocabulário de "mediação" ancorado em Cury (p. 24) e Netto (p. 55-57), como já fazia o restante do parágrafo.
 
 ## Não verificáveis / fontes ausentes
 
@@ -41,4 +41,4 @@ CRESWELL (2010); MINAYO (2002); GIL (2019); CELLARD (2014); SOUZA (2006, PDF pre
 
 ## Resumo
 
-2 páginas corrigidas (Netto p.21→22; Frigotto p.77→82), 9 confirmadas, 2 plausíveis, 1 a revisar pelo autor (Maciel 2023 p.22-24), 3 não verificáveis por ausência de PDF/OCR (Cury, Masson, Minayo-Assis-Souza).
+3 correções aplicadas (Netto p.21→22; Frigotto p.77→82; Maciel 2023 p.22-24→p.19 com reescrita da atribuição), 9 confirmadas, 2 plausíveis, 3 não verificáveis por ausência de PDF/OCR (Cury, Masson, Minayo-Assis-Souza).
