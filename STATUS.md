@@ -25,6 +25,10 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 - **Triangulação IPS × ISS** ainda não confirmada com o orientador.
 - **"Quadro Cintia"** (tabela comparativa de concepções de Estado) ainda não incorporado.
 - Toda citação de página precisa ser conferida no PDF de `literatura/` (skill `citar-com-pagina`) — os rascunhos importados trazem páginas que valem reconferir.
+- **Conferências feitas:** Cap. 2 (`conferencia-paginas-cap2.md`), Cap. 4 (`conferencia-paginas-cap4.md`) e Cap. 5 (`conferencia-paginas-cap5.md`, 15/07/2026: Netto p.21→22 e Frigotto p.77→82 corrigidas). Falta conferir o **Cap. 3**.
+- **A revisar pelo autor (Cap. 5):** Maciel 2023 p.22-24 — a ideia de "mediações não a priori" tem apoio na p.19, e Maciel não usa o termo "mediação" (ver conferência).
+- **PDFs ausentes/sem OCR:** Cury 2000 (scan sem texto), Masson 2014, Minayo/Assis/Souza 2010 — impedem conferência de páginas no Cap. 5.
+- **Ferramenta:** poppler/pdftotext saiu do PATH; conferência de PDF passou a usar **PyMuPDF (fitz)** via Python 3.12.
 
 ## Infra do projeto
 
