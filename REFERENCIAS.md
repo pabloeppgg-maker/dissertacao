@@ -56,6 +56,8 @@ LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas
 
 MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno. Revista Educamazônia, Manaus, ano 6, v. 11, n. 2, p. 74-106, jul./dez. 2013.
 
+MACIEL, Antônio Carlos. Trabalho e educação entre a economia clássica e a neoclássica: os disfarces das políticas neoliberais da socialdemocracia brasileira. Palestra proferida no Seminário 20 Anos de CIEPES. Porto Velho, 25 mar. 2022.
+
 MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica: elementos didáticos para o trabalho pedagógico em sala de aula. Teresina: Alumia, 2023.
 
 MANACORDA, Mario Alighiero. Marx e a pedagogia moderna. 2. ed. Campinas: Alínea, 2007.

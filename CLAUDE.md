@@ -35,7 +35,7 @@ Qualquer trecho escrito deve deixar explícito em qual desses três polos um aut
 
 - **R**: pacote VIS Data 3 (dados Bolsa Família), pacote QCA de Dușa (uso descontinuado como método principal, mantido só como referência histórica do projeto)
 - **Índices em discussão:** IPS (Índice de Progresso Social, Porter & Stern) como possível medida principal, com ISS (Índice de Sustentabilidade Social) como verificação auxiliar — estratégia de triangulação ainda não confirmada com o orientador
-- **Pendência conhecida:** "Quadro Cintia" (tabela comparativa de concepções de Estado) — ainda não incorporado
+- **"Quadro Cintia":** incorporado em 15/07/2026 como **Quadro 1** (Cap. 2, seção 2.1), adaptado aos três polos a partir de Silva (2023, p. 193 — Cintia Adélia da Silva é a "Silva (2023)" já citada no Cap. 2) e Maciel (2022).
 
 ## Estrutura de pastas
 
