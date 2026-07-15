@@ -14,7 +14,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 | 2 — Políticas Públicas e a Natureza do Estado | `capitulos/02-politicas-publicas-natureza-do-estado.md` | João Pablo | 🟨 Rascunho importado |
 | 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | João Pablo | 🟨 Rascunho importado |
 | 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | João Pablo | 🟨 Rascunho importado |
-| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟨 Rascunho importado |
+| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟩 Rascunho + revisado (estilo/parágrafos, 15/07/2026) |
 | 6 — Resultados (mediações econômica/política/ideológica) | *(a criar)* | João Pablo | ⬜ Pendente — depende dos dados reais dos 52 municípios |
 | 7 — Considerações Finais | *(a criar)* | João Pablo | ⬜ Pendente |
 | — | `REFERENCIAS.md` | — | 🟨 ~48 entradas importadas |
