@@ -10,7 +10,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 | Cap. | Arquivo | Autoria | Situação |
 |------|---------|---------|----------|
-| 1 — Introdução | *(a criar)* | João Pablo | ⬜ Pendente — não está no .docx |
+| 1 — Introdução | `capitulos/01-introducao.md` | João Pablo | 🟩 Escrito em 20/07/2026 (contextualização, problema, objetivos, hipótese, justificativa, síntese do método, estrutura) — falta revisão `revisar-texto` |
 | 2 — Políticas Públicas e a Natureza do Estado | `capitulos/02-politicas-publicas-natureza-do-estado.md` | João Pablo | 🟨 Rascunho importado |
 | 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | João Pablo | 🟨 Rascunho importado |
 | 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | João Pablo | 🟨 Rascunho importado |
