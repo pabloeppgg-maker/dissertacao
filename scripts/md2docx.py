@@ -12,16 +12,19 @@ folha de aprovação, resumo, abstract, listas e sumário. O texto do resumo, do
 abstract e da lista de siglas vem de capitulos/00-pre-textuais.md; as listas de
 ilustrações e de tabelas são extraídas das legendas dos capítulos.
 
-Sumário e listas são campos do Word: abra o arquivo, selecione tudo (Ctrl+A) e
-pressione F9 para o Word preencher os números de página.
+O sumário é MANUAL, com os números de página já escritos (o orientador recusou o
+campo TOC em 07/09/2026). Depois de editar os capítulos, reapure as páginas com
+`python scripts/paginar_sumario.py`, que mede tudo no Word e regera o arquivo.
+As listas de ilustrações e tabelas continuam sendo campos: Ctrl+A e F9 no Word.
 
 Uso:  python scripts/md2docx.py [AAAA-MM-DD]
       (sem argumento, usa a data de hoje no nome do arquivo de saída)
 """
-import re, os, sys, datetime, urllib.parse
+import re, os, sys, json, datetime, urllib.parse
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING, WD_BREAK
+from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.enum.section import WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
@@ -465,12 +468,80 @@ def lista_por_campo(titulo, entradas, estilo):
     campo(p, ' TOC \\h \\z \\t "%s;1" ' % estilo, provisorio)
 
 
+def titulos_dos_capitulos():
+    """Títulos numerados na ordem do texto, para montar o sumário à mão.
+
+    Devolve tuplas (numero, titulo, nivel). Um título sem numeração, como
+    'Referências', vem com numero vazio e entra no nível 1.
+    """
+    entradas = []
+    for rel, _ in FILES:
+        path = os.path.join(BASE, rel.replace("/", os.sep))
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            for ln in f:
+                m = re.match(r"^(#{1,3}) +(.*\S)\s*$", ln)
+                if not m:
+                    continue
+                nivel = len(m.group(1))
+                texto = m.group(2)
+                mn = re.match(r"^(\d+(?:\.\d+)*) +(.*)$", texto)
+                if mn:
+                    entradas.append((mn.group(1), mn.group(2), nivel))
+                else:
+                    entradas.append(("", texto, 1))
+    return entradas
+
+
+def paginas_do_sumario():
+    """Números de página apurados no Word por scripts/paginar_sumario.py.
+
+    Sem o arquivo, o sumário sai com '00' no lugar da página: o texto e a
+    quebra de linhas ficam idênticos, de modo que a paginação medida depois
+    continua valendo.
+    """
+    caminho = os.path.join(BASE, "scripts", "paginas-sumario.json")
+    if not os.path.exists(caminho):
+        print("  AVISO: paginas-sumario.json ausente; sumário sai com '00'.")
+        print("         Rode: python scripts/paginar_sumario.py")
+        return {}
+    with open(caminho, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def sumario():
+    """Sumário manual (NBR 6027), no formato do modelo enviado pelo orientador.
+
+    Ele recusou o campo TOC do Word. Cada entrada é um parágrafo com recuo
+    deslocado: o número na margem, o título recuado (e alinhado quando quebra
+    em mais de uma linha) e a página encostada à direita por tabulação com
+    preenchimento pontilhado. Seções primária e secundária em negrito;
+    terciária sem negrito, como no modelo.
+    """
     titulo_pre_textual("Sumário")
-    p = doc.add_paragraph()
-    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
-    campo(p, ' TOC \\o "1-3" \\h \\z \\u ',
-          "[Selecione tudo (Ctrl+A) e pressione F9 para o Word montar o sumário.]")
+    paginas = paginas_do_sumario()
+    recuo = Cm(1.6)          # onde começa o título
+    direita = Cm(16)         # área útil: 21 - 3 (esq.) - 2 (dir.)
+
+    for numero, texto, nivel in titulos_dos_capitulos():
+        p = doc.add_paragraph()
+        pf = p.paragraph_format
+        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        pf.space_after = Pt(6)
+        if numero:
+            pf.left_indent = recuo
+            pf.first_line_indent = -recuo
+            pf.tab_stops.add_tab_stop(recuo, WD_TAB_ALIGNMENT.LEFT)
+        pf.tab_stops.add_tab_stop(direita, WD_TAB_ALIGNMENT.RIGHT,
+                                  WD_TAB_LEADER.DOTS)
+        pagina = str(paginas.get(numero or texto, "00"))
+        # Seção sem número (Referências) começa na margem, sem a coluna vazia.
+        corpo = "%s\t%s" % (numero, texto) if numero else texto
+        r = p.add_run("%s\t%s" % (corpo, pagina))
+        r.font.name = FONTE
+        r.font.size = CORPO
+        r.bold = nivel <= 2
 
 
 # =========================================================== montagem ======
@@ -562,5 +633,5 @@ for idx, (rel, is_chapter) in enumerate(FILES):
 out = os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % DATA)
 doc.save(out)
 print("SALVO:", out)
-print("Abra no Word, selecione tudo (Ctrl+A) e pressione F9 para preencher "
-      "sumário e listas.")
+print("Sumário manual já paginado. Abra no Word, Ctrl+A e F9 apenas para as "
+      "listas de ilustrações e tabelas.")
