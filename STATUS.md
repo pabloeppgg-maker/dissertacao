@@ -70,7 +70,7 @@ Transcrição automática: conferir no áudio antes de citar como fala literal d
 - **Sumário manual** no lugar do campo do Word (ver nota do `.docx` de conferência, acima).
 - **Substituir o termo "desenho"** — "não é um termo apropriado para esse tipo de coisa, depois eu vou dizer porquê".
   Ele já deu a troca no título do Cap. 4 ("natureza institucional"), mas **não deu o critério geral**. A palavra
-  permanece em ~18 pontos, entre eles os títulos 4.1.2, 4.3, 6.3.1 e 6.3.2. **Não mexer antes de ele explicar.**
+  permanece em 42 pontos (27 só no Cap. 6), entre eles os títulos 4.1.2, 4.3, 6.3.1 e 6.3.2. **Não mexer antes de ele explicar.**
 - **Mediações política e ideológica:** ele quer discutir as duas antes de fechar.
 - **Cap. 6 na qualificação:** indicar o conteúdo de cada item que não estiver escrito, em vez de escrevê-lo.
 
