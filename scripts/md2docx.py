@@ -42,11 +42,28 @@ TITULO = ("POLÍTICAS PÚBLICAS E SUSTENTABILIDADE SOCIAL: UM ESTUDO COMPARATIVO
 AUTOR = "JOÃO PABLO CLAUDINO LIMA"
 INSTITUICAO = "FUNDAÇÃO UNIVERSIDADE FEDERAL DE RONDÔNIA"
 PROGRAMA = "PROGRAMA DE PÓS-GRADUAÇÃO EM POLÍTICAS PÚBLICAS"
+FACULDADE = "FACULDADE DE CIÊNCIAS HUMANAS"
+CURSO = "CURSO DE CIÊNCIAS SOCIAIS"
 ORIENTADOR = "Prof. Dr. Antônio Carlos Maciel"
-AREA = "[Área de concentração — preencher]"
-LINHA = "[Linha de pesquisa — preencher]"
-LOCAL = "PORTO VELHO"
+AREA = "Ciência Política"
+LINHA = "Políticas públicas, indicadores e desigualdades sociais"
+LOCAL = "PORTO VELHO – RONDÔNIA"
 ANO = "2026"
+
+# Logos do topo da capa, 4 cm de largura cada (medida tirada do .docx do autor).
+LOGOS = ("imagens/logo-unir.png", "imagens/logo-ppgpp.png")
+
+# O texto vai à banca como QUALIFICAÇÃO, não como defesa final (decisão de 07/09/2026).
+NATUREZA = ("como requisito parcial para qualificação ao título de Mestre "
+            "em Políticas Públicas")
+
+BANCA = [(ORIENTADOR + " (Orientador)", "PPGPP/UNIR"),
+         ("Prof. Dr. Tomas Daniel Menendez Rodriguez (Membro Interno)", "PPGPP/UNIR"),
+         ("Prof. Dr. Evaldo Piolli (Membro Externo)", "PPGE/UNICAMP"),
+         ("Profa. Dra. Maria Berenice Alho da Costa Tourinho (Membro Interno Suplente)",
+          "PPGPP/UNIR"),
+         ("Profa. Dra. Mara Regina Martins Jacomeli (Membro Externo Suplente)",
+          "PPGE/UNICAMP")]
 
 PRE_TEXTUAIS = "capitulos/00-pre-textuais.md"
 
@@ -341,8 +358,24 @@ def legendas_dos_capitulos():
     return ilustracoes, tabelas
 
 
+def logo(rel, largura_cm=4):
+    caminho = os.path.join(BASE, rel.replace("/", os.sep))
+    if not os.path.exists(caminho):
+        print("  AVISO: logo ausente ->", caminho)
+        return
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(0)
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+    p.add_run().add_picture(caminho, width=Cm(largura_cm))
+
+
 def capa():
+    for rel in LOGOS:
+        logo(rel)
     centralizado(INSTITUICAO, negrito=True)
+    centralizado(FACULDADE, negrito=True)
+    centralizado(CURSO, negrito=True)
     centralizado(PROGRAMA, negrito=True)
     vazio(6)
     centralizado(AUTOR, negrito=True)
@@ -363,8 +396,7 @@ def folha_de_rosto():
 
     nota = ("Dissertação apresentada ao Programa de Pós-Graduação em Políticas "
             "Públicas (PPGPP) da Fundação Universidade Federal de Rondônia "
-            "(UNIR), como requisito parcial para a obtenção do título de Mestre "
-            "em Políticas Públicas.")
+            "(UNIR), " + NATUREZA + ".")
     for texto in (nota, "Área de concentração: " + AREA,
                   "Linha de pesquisa: " + LINHA, "Orientador: " + ORIENTADOR):
         p = doc.add_paragraph()
@@ -388,22 +420,18 @@ def folha_de_aprovacao():
 
     nota = ("Dissertação apresentada ao Programa de Pós-Graduação em Políticas "
             "Públicas (PPGPP) da Fundação Universidade Federal de Rondônia "
-            "(UNIR), como requisito parcial para a obtenção do título de Mestre "
-            "em Políticas Públicas, aprovada pela banca examinadora constituída "
-            "pelos seguintes membros:")
+            "(UNIR), " + NATUREZA + ", aprovada pela banca examinadora "
+            "constituída pelos seguintes membros:")
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     p.paragraph_format.left_indent = Cm(8)
     p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
     p.add_run(nota)
     vazio(2)
-    centralizado("Aprovada em ______ de __________________ de ______.")
+    centralizado("Qualificação aprovada em ______ de __________________ de ______.")
     vazio(2)
 
-    banca = [(ORIENTADOR + " (Orientador)", "PPGPP/UNIR"),
-             ("[Prof.(a) Dr.(a) — membro interno]", "PPGPP/UNIR"),
-             ("[Prof.(a) Dr.(a) — membro externo]", "[Instituição]")]
-    for nome, vinculo in banca:
+    for nome, vinculo in BANCA:
         centralizado("_" * 45)
         centralizado(nome)
         centralizado(vinculo, espaco_depois=18)
@@ -466,7 +494,7 @@ folha_de_rosto()
 doc.add_page_break()
 folha_de_aprovacao()
 
-for nome in ("RESUMO", "ABSTRACT"):
+for nome in ("RESUMO", "RESUMEN", "ABSTRACT"):
     doc.add_page_break()
     titulo_pre_textual(nome)
     renderizar_pre_textual(secoes.get(nome, []))

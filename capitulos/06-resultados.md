@@ -1,15 +1,25 @@
 <!-- Autoria: João Pablo | Status: em redação (iniciado em 23/07/2026) -->
-<!-- Cap. 6 — Resultados, organizado pelas três mediações (econômica, política, ideológica) do Cap. 5 -->
+<!-- Cap. 6 — Conceitos analíticos (6.1, vindos do antigo 5.4 por decisão do orientador em 07/09/2026) e resultados organizados pelas três mediações. -->
 <!-- Recorte 2019–2025. Série consolidada de transferência de renda federal em 3 fases, toda do VIS Data 3/SAGI-MDS: Bolsa Família + Auxílio Brasil (nov/2021–fev/2023). Deflação IPCA base dez/2025 (IBGE, SIDRA t1737 v2266). Lacuna assumida: Auxílio Emergencial (abr/2020–out/2021), não coberto. Gráfico 1 em Dados pesquisa/graficos_bf/08_serie_consolidada_valor_medio.png. -->
-<!-- 6.1.2: empenhos da UG 160001 (SEDUC) no Portal da Transparência/RO, 2019-2025, deflacionados pelo IPCA mês a mês pela dataNE, base dez/2025. Gasto identificado por dicionário sobre o histórico das notas (o PEI não tem ação orçamentária própria a partir de 2024), validado por amostra estratificada de 260 registros: precisão 91,9% [IC95% 86,9-96,0]; furo medido 3,9%. Distinção NÚCLEO (gasto próprio do programa) x ESCOLA (repasse ordinário a unidades do programa), regra aferida em 96,3% de concordância por valor. Regra única em regra_pei.py (importada pelos demais scripts) — inclui as 8 NE de aquisição para a rede estadual excluídas nominalmente, revisadas uma a uma na lista completa dos empenhos de capital do núcleo. Scripts: regra_pei.py, serie_pei_deflacionada.py, validacao_*.py, grafico_pei_composicao.py. Dados em Dados pesquisa/serie_pei_real_dez2025.csv. -->
+<!-- 6.2.2: empenhos da UG 160001 (SEDUC) no Portal da Transparência/RO, 2019-2025, deflacionados pelo IPCA mês a mês pela dataNE, base dez/2025. Gasto identificado por dicionário sobre o histórico das notas (o PEI não tem ação orçamentária própria a partir de 2024), validado por amostra estratificada de 260 registros: precisão 91,9% [IC95% 86,9-96,0]; furo medido 3,9%. Distinção NÚCLEO (gasto próprio do programa) x ESCOLA (repasse ordinário a unidades do programa), regra aferida em 96,3% de concordância por valor. Regra única em regra_pei.py (importada pelos demais scripts) — inclui as 8 NE de aquisição para a rede estadual excluídas nominalmente, revisadas uma a uma na lista completa dos empenhos de capital do núcleo. Scripts: regra_pei.py, serie_pei_deflacionada.py, validacao_*.py, grafico_pei_composicao.py. Dados em Dados pesquisa/serie_pei_real_dez2025.csv. -->
 
 # 6 AS TRÊS MEDIAÇÕES: BOLSA FAMÍLIA E EDUCAÇÃO INTEGRAL EM RONDÔNIA
 
-## 6.1 A MEDIAÇÃO ECONÔMICA
+## 6.1 Conceitos analíticos: as mediações
+A análise comparativa será organizada em torno de três conceitos, formulados como mediações no sentido do método histórico-crítico. Como adverte Maciel (2023, p. 19), o materialismo histórico-dialético não constrói um sistema conceitual a priori para aplicá-lo mecanicamente ao real, recurso próprio do estruturalismo; as categorias de análise não são dadas de antemão, mas emergem da articulação entre o referencial teórico e o que se observa nas fontes. É nesse sentido que as três mediações desta pesquisa se constituem: não como molduras fixas, mas como sínteses parciais dessa articulação. Cury (2000, p. 24) esclarece que a mediação é a categoria que permite articular o particular ao universal sem anular nenhum dos dois. Netto (2011, p. 55-57), por sua vez, denomina totalidade, contradição e mediação as categorias nucleares da concepção teórico-metodológica de Marx, lembrando que as relações entre os processos sociais nunca são diretas: são mediadas pelos distintos níveis de complexidade e pela estrutura peculiar de cada totalidade (Netto, 2011, p. 57).
+### 6.1.1 A mediação econômica
+A primeira mediação examina a materialidade orçamentária de cada política: o volume de recursos executados em Rondônia ao longo do período, em valores absolutos e relativos, deflacionados pelo IPCA; a regularidade do financiamento; a relação entre o volume de recursos e o número de beneficiários ou estudantes atendidos; e a distribuição territorial entre os municípios. A pergunta orientadora é: quanto o Estado efetivamente destina a cada política, e o que isso revela sobre suas prioridades materiais? Trata-se, aqui, do confronto entre o valor investido na manutenção da vida, no caso do Bolsa Família, e o valor investido na transformação da vida, no caso da educação integral.
+### 6.1.2 A mediação política
+A segunda mediação examina os arranjos institucionais de cada política: sua estrutura formal, seus mecanismos de governança, suas condicionalidades ou critérios de adesão e as correlações de força que se expressam em seu desenho. No Bolsa Família, isso inclui as condicionalidades de educação e saúde, o papel do Cadastro Único como instrumento de focalização e a relação entre União e municípios. Na educação integral, inclui os critérios de adesão das escolas, a gratificação de incentivo, a relação entre SEDUC e Coordenadorias Regionais de Educação e a regulação da carga horária e da matriz curricular. Essa mediação mobiliza Souza (2006), sobre tipologias de políticas públicas, e Lima e D'Ascenzi (2013), sobre implementação, e permite perguntar: que arranjos de poder se materializam em cada política, e quem participa de sua gestão?
+### 6.1.3 A mediação ideológica
+A terceira mediação examina qual concepção de sustentabilidade social se encontra implícita ou explícita em cada política. Conforme se discutiu no capítulo teórico, ao menos três concepções disputam o sentido desse conceito: a neoliberal, centrada na autonomia individual e na formação de capital humano; a do Estado de bem-estar, centrada na inclusão social por meio de direitos universais; e a contra-hegemônica, centrada na capacidade de manutenção satisfatória das necessidades básicas, desdobradas em reprodução material, biológica e simbólica. A pergunta aqui é: qual dessas concepções cada política materializa em seu desenho, e o que isso revela sobre o projeto de sociedade subjacente à ação do Estado?
+Essas três mediações não serão tratadas isoladamente. No momento da exposição dos resultados, pretende-se articulá-las, mostrando como as dimensões econômica, política e ideológica se condicionam mutuamente. Importa observar que a comparação não opera por equivalência: o Bolsa Família é transferência de renda com condicionalidades; a educação integral é ampliação de jornada com reorganização curricular. Compará-las não significa tratá-las como alternativas excludentes, mas examinar como cada uma se posiciona diante da reprodução intergeracional das desigualdades: o Bolsa Família atua sobre a privação imediata por meio da renda; a educação integral atua, em sua formulação mais ambiciosa, sobre as condições de formação dos sujeitos.
 
-A primeira mediação examina a materialidade orçamentária de cada política. Trata-se de perguntar, conforme anunciado no percurso metodológico, quanto o Estado efetivamente destina a cada uma e o que esse volume revela sobre suas prioridades materiais. Os dados quantitativos aqui mobilizados não constituem, todavia, um fim em si: são o momento empírico do percurso dialético, expressão material de relações sociais que só se tornam inteligíveis quando remetidas às mediações política e ideológica examinadas nas seções seguintes.
+## 6.2 A mediação econômica
 
-### 6.1.1 O custo da política federal de transferência de renda em Rondônia (2019–2025)
+A primeira mediação examina a materialidade orçamentária de cada política. Trata-se de perguntar, conforme anunciado na seção anterior, quanto o Estado efetivamente destina a cada uma e o que esse volume revela sobre suas prioridades materiais. Os dados quantitativos aqui mobilizados não constituem, todavia, um fim em si: são o momento empírico do percurso dialético, expressão material de relações sociais que só se tornam inteligíveis quando remetidas às mediações política e ideológica examinadas nas seções seguintes.
+
+### 6.2.1 O custo da política federal de transferência de renda pelo Bolsa Família em Rondônia (2019–2025)
 
 Os dados de custo foram extraídos do painel VIS Data 3, da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI), do então Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, que disponibiliza tanto a série do Bolsa Família quanto a do Auxílio Brasil, programa que substituiu aquele entre novembro de 2021 e fevereiro de 2023. Os dados cobrem a totalidade dos 52 municípios do Estado, em série mensal. Os valores nominais foram deflacionados pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), do IBGE, e são apresentados em reais de dezembro de 2025.
 
@@ -51,7 +61,7 @@ Recolocada nesse movimento, a tendência inversa informa algo sobre o modo como 
 
 Considerada isoladamente, a mediação econômica autoriza uma constatação e recusa uma conclusão. Autoriza afirmar que o Estado, por meio da política de transferência de renda, ampliou de forma real e substantiva os recursos destinados à manutenção imediata da vida das famílias mais pobres de Rondônia. Recusa, porém, decidir se esse esforço configura sustentabilidade social efetiva ou permanência na sustentabilidade de sobrevivência, pois essa é uma questão que o volume de recursos, por si, não responde. Para enfrentá-la, é preciso examinar os arranjos institucionais que conformam o programa e a concepção de sustentabilidade que nele se materializa, objeto das duas mediações seguintes.
 
-### 6.1.2 O investimento no Programa de Educação Integral em Rondônia (2019–2025)
+### 6.2.2 O investimento no Programa de Educação Integral em Rondônia (2019–2025)
 
 Os dados de investimento no Programa de Educação Integral foram extraídos dos registros de execução orçamentária da Unidade Gestora 160001, correspondente à Secretaria de Estado da Educação, no Portal da Transparência do Estado de Rondônia, para os exercícios de 2019 a 2025. O universo compreende 1,13 milhão de registros de movimentação de empenho. Adotou-se como medida o empenho líquido, isto é, o valor empenhado acrescido dos reforços e deduzidas as anulações, e os valores nominais foram deflacionados pelo IPCA, do IBGE, mês a mês pela data da nota de empenho, sendo apresentados em reais de dezembro de 2025, na mesma base da série examinada na seção anterior.
 
@@ -103,13 +113,13 @@ A coincidência temporal é o que confere força à leitura. Não se trata de um
 
 A mediação econômica autoriza, quanto ao PEI, uma constatação simétrica à formulada a respeito da transferência de renda, e de sinal oposto. Enquanto a política federal de manutenção imediata da vida ampliou de forma real e substantiva os recursos destinados às famílias mais pobres do Estado, a política estadual de potencial formativo expandiu-se em norma e em número de escolas ao mesmo tempo em que contraía, em termos reais, o investimento que lhe é próprio. O confronto direto entre as duas grandezas, agora expressas na mesma moeda, é o objeto da seção seguinte.
 
-<!-- 6.1.3 Confronto: manutenção da vida x transformação da vida — PENDENTE: depende de 6.1.2 -->
+<!-- 6.2.3 Confronto: manutenção da vida x transformação da vida — PENDENTE: depende de 6.2.2 -->
 
-## 6.2 A MEDIAÇÃO POLÍTICA
+## 6.3 A mediação política
 
-Se a mediação econômica pergunta quanto o Estado destina, a mediação política pergunta como esse recurso é organizado e quem participa de sua gestão. Um mesmo volume orçamentário pode materializar desenhos de poder muito distintos, e é o exame dos arranjos institucionais que permite ler, para além do montante, as correlações de força inscritas em cada política. A pergunta orientadora, formulada no percurso metodológico, é: que arranjos de poder se materializam em cada política, e quem participa de sua gestão?
+Se a mediação econômica pergunta quanto o Estado destina, a mediação política pergunta como esse recurso é organizado e quem participa de sua gestão. Um mesmo volume orçamentário pode materializar desenhos de poder muito distintos, e é o exame dos arranjos institucionais que permite ler, para além do montante, as correlações de força inscritas em cada política. A pergunta orientadora, formulada na seção 6.1, é: que arranjos de poder se materializam em cada política, e quem participa de sua gestão?
 
-### 6.2.1 O desenho institucional do Bolsa Família
+### 6.3.1 O desenho institucional do Bolsa Família
 
 O Bolsa Família é um programa federal de gestão descentralizada. Instituído pela Lei nº 10.836, de 2004, e recriado pela Lei nº 14.601, de 2023, ele conjuga o financiamento pela União à execução pelos municípios, aos quais cabe cadastrar as famílias, ofertar os serviços de educação e saúde e monitorar o cumprimento das exigências do programa. Essa arquitetura federativa produz uma separação característica: quem financia não é quem executa. O ente que aporta os recursos, a União, transfere aos municípios a responsabilidade operacional, induzindo-os por mecanismos como o Índice de Gestão Descentralizada, que vincula repasses ao desempenho na gestão local do cadastro e das condicionalidades.
 
@@ -127,7 +137,7 @@ Esses arranjos podem ser tipificados. Na tipologia de políticas públicas de Lo
 
 A mediação política revela, assim, um programa cujo arranjo combina financiamento centralizado e execução descentralizada, focalização como critério e condicionalidade como forma. Esses elementos não são neutros: eles configuram um modo específico de o Estado relacionar-se com a pobreza, que reconhece a família pobre como beneficiária mediante contrapartida, e não como titular incondicional de um direito. Resta saber que concepção de sustentabilidade social esse arranjo materializa, questão que só a mediação ideológica permite enfrentar.
 
-### 6.2.2 O desenho institucional da Educação Integral
+### 6.3.2 O desenho institucional da Educação Integral
 
 Se o arranjo do Bolsa Família é federal e opera por transferência monetária, o do Programa de Educação Integral é estadual e opera por oferta de serviço educacional. A comparação entre os dois desenhos não é entre coisas equivalentes, mas entre duas formas distintas de o Estado agir sobre a reprodução da vida. A caracterização do arranjo do PEI apoia-se nos marcos legais que o instituem e regulamentam, a Lei Complementar estadual nº 1.214, de 2023, e a Portaria SEDUC nº 1.861, de 2024, articulados às análises de Musiau (2025) e Carvalho (2018), que examinaram sua implantação em Rondônia.
 
@@ -145,11 +155,11 @@ Esses arranjos podem ser tipificados por contraste com o Bolsa Família. Se este
 
 A mediação política revela, assim, dois arranjos de natureza distinta. O Bolsa Família é uma política pública de transferência de renda, de execução estatal e alcance redistributivo, ainda que condicionada. O Programa de Educação Integral é uma política de oferta educacional que, em seu desenho rondoniense, incorpora um ente privado na definição do que e de como se ensina, e opera por adesão seletiva de escolas e docentes. Resta saber que concepção de sustentabilidade social cada um desses arranjos materializa, questão que só a mediação ideológica permite enfrentar.
 
-## 6.3 A MEDIAÇÃO IDEOLÓGICA
+## 6.4 A mediação ideológica
 
 As mediações econômica e política descreveram quanto o Estado destina a cada política e como cada uma se organiza. Resta a pergunta que as atravessa: que concepção de sustentabilidade social cada política materializa em seu desenho, e o que isso revela sobre o projeto de sociedade subjacente à ação estatal? A resposta mobiliza a tipologia construída no capítulo teórico, segundo a qual ao menos três concepções disputam o sentido da sustentabilidade social: a neoliberal, centrada na formação de capital humano e na responsabilização individual; a do Estado de bem-estar, centrada nos direitos universais e na desmercadorização; e a contra-hegemônica, centrada na reprodução social plena e na emancipação dos sujeitos. Classificar cada política nesses polos não é rotulá-la, mas explicitar o projeto de sociedade que seu desenho põe em movimento.
 
-### 6.3.1 O Bolsa Família entre a focalização neoliberal e o piso redistributivo
+### 6.4.1 O Bolsa Família entre a focalização neoliberal e o piso redistributivo
 
 O desenho do Bolsa Família, examinado na mediação política, opera na gramática neoliberal. A focalização na extrema pobreza, a seleção pela renda per capita e, sobretudo, a condicionalidade que exige contrapartidas em educação e saúde inscrevem o programa em uma concepção que responsabiliza o beneficiário pela superação de sua própria condição. Nesse registro, a transferência não é reconhecida como direito incondicional de cidadania, mas concedida mediante conduta vigiada, o que aproxima o programa do polo em que a proteção social se subordina à lógica da corresponsabilização individual.
 
@@ -157,7 +167,7 @@ Seria apressado, contudo, encerrar aí a classificação. A mediação econômic
 
 O Bolsa Família materializa, portanto, uma concepção contraditória de sustentabilidade social: neoliberal em sua forma, focalizada e condicionada, mas redistributiva em seu efeito material. O que ele não realiza é o polo contra-hegemônico. A transferência de renda atua sobre a privação imediata, garantindo a manutenção da vida, mas não sobre as determinações estruturais que reproduzem a pobreza, nem sobre as condições de formação e autonomia dos sujeitos. É, na formulação adotada por esta pesquisa, uma sustentabilidade de sobrevivência, e não de emancipação, o que confirma, no plano ideológico, a hipótese que orienta a investigação.
 
-### 6.3.2 A educação integral: a ideia emancipatória e sua captura neoliberal
+### 6.4.2 A educação integral: a ideia emancipatória e sua captura neoliberal
 
 Com a educação integral, a mediação ideológica encontra sua tensão mais aguda, e ela exige distinguir dois planos que não coincidem: a educação integral como ideia e o Programa de Educação Integral como ele se materializou em Rondônia.
 

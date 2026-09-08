@@ -1,7 +1,7 @@
 <!-- Autoria: João Pablo | Status: rascunho importado de dissertacao_completa_cap2-5.docx em 13/07/2026 -->
 <!-- Fonte original preservada em ../dissertacao_completa_cap2-5 (1).docx -->
 
-# 4 BOLSA FAMÍLIA E EDUCAÇÃO INTEGRAL: TRAJETÓRIA E DESENHO INSTITUCIONAL
+# 4 BOLSA FAMÍLIA E EDUCAÇÃO INTEGRAL: TRAJETÓRIA E NATUREZA INSTITUCIONAL DAS POLÍTICAS
 Estabelecidos os pressupostos sobre a natureza do Estado e as concepções em disputa sobre sustentabilidade social, este capítulo apresenta os dois objetos cuja comparação constitui o problema central da pesquisa: o Programa Bolsa Família, política federal de transferência de renda, e a educação integral, examinada em suas diferentes concepções e em sua materialização no Programa de Educação Integral do Estado de Rondônia. O objetivo não é, ainda, confrontar os custos e os efeitos das duas políticas, tarefa reservada aos capítulos de resultados, mas descrever sua trajetória, seu desenho institucional e a concepção de sustentabilidade social que cada uma incorpora. A descrição obedece à mesma lógica das três mediações: examina-se a materialidade econômica de cada política, seus arranjos institucionais e a concepção de sociedade que nelas se inscreve.
 ## 4.1 O Programa Bolsa Família
 ### 4.1.1 Trajetória: do Bolsa Família ao Auxílio Brasil e a recriação em 2023

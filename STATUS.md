@@ -6,7 +6,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
-**.docx de conferência:** `dissertacao_para_conferencia_2026-09-02.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página.
+**.docx de conferência:** `dissertacao_para_conferencia_2026-09-08.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **PENDENTE (áudios de 07/09/2026):** ele rejeitou o sumário automático ("não vai acertar nunca") e quer sumário **manual**, no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): tabela de três colunas, número | título com pontilhado | página.
 
 **Pasta de dados:** `dados pesquisa/` (criada em 23/07/2026) — dados reais dos 52 municípios de RO que destravam o Cap. 6. Nunca usar dado simulado como real.
 
@@ -47,17 +47,44 @@ Arquivos em `orientações/`: bilhete (`orientações professor maciel 01-09.txt
 - **Geral:** "sete capítulos" → "sete seções"; atenção à grafia dos autores entre parênteses.
 - **Resolve pendência antiga:** usar **Lasswell no original**, não `apud` Souza — alinhar Caps. 1 e 5 ao Cap. 6.
 
+## Retorno do orientador (07/09/2026) — áudios de WhatsApp
+
+14 áudios em `orientações/`, transcritos offline em `orientações/transcricao-audios-2026-09-07.md` por
+`python scripts/transcrever_audios.py "orientações" --modelo small` (faster-whisper; nada sai da máquina).
+Transcrição automática: conferir no áudio antes de citar como fala literal dele.
+
+**✔ APLICADO em 08/09/2026:**
+- **Renumeração:** 5.4 → **6.1**, com cascata no Cap. 6 (6.1→6.2, 6.2→6.3, 6.3→6.4). Continuam sete seções.
+  Remissões órfãs corrigidas nos Caps. 1, 5 e 6 (o "conforme anunciado no percurso metodológico" virou "na seção anterior").
+- **Títulos:** 5.2 → "A abordagem histórico-crítica"; 5.3 → "Procedimentos técnicos de investigação" (a forma que ele
+  ditou, não a do `.docx` do autor); Cap. 4 → "Trajetória e natureza institucional das políticas";
+  6.1 → "Conceitos analíticos: as mediações".
+- **Caixa alta:** subseção não vai em maiúscula ("o 4.1 está correto, o 5.1, 5.2, 5.3 estão errados"). Corrigidas as
+  8 subseções dos Caps. 5 e 6. Só a seção primária (1, 2, 3...) fica em caixa alta.
+- **"Categorias analíticas" → "conceitos analíticos"** também nas remissões dos Caps. 1, 5 e 6, por coerência com o título.
+- **6.2.1 nomeia o programa:** ele notou que o título não dizia a que política se referia; virou "O custo da política
+  federal de transferência de renda **pelo Bolsa Família** em Rondônia (2019–2025)".
+- **Pré-textuais** completados a partir do `dissertacao_revisada_v3.docx` (edições do autor de 07/09, ver acima).
+
+**⬜ PENDENTE dos mesmos áudios:**
+- **Sumário manual** no lugar do campo do Word (ver nota do `.docx` de conferência, acima).
+- **Substituir o termo "desenho"** — "não é um termo apropriado para esse tipo de coisa, depois eu vou dizer porquê".
+  Ele já deu a troca no título do Cap. 4 ("natureza institucional"), mas **não deu o critério geral**. A palavra
+  permanece em ~18 pontos, entre eles os títulos 4.1.2, 4.3, 6.3.1 e 6.3.2. **Não mexer antes de ele explicar.**
+- **Mediações política e ideológica:** ele quer discutir as duas antes de fechar.
+- **Cap. 6 na qualificação:** indicar o conteúdo de cada item que não estiver escrito, em vez de escrevê-lo.
+
 ## Capítulos
 
 | Cap. | Arquivo | Autoria | Situação |
 |------|---------|---------|----------|
-| — | `capitulos/00-pre-textuais.md` | João Pablo | 🟩 Resumo, abstract e lista de siglas escritos (02/09/2026). Capa, folha de rosto, folha de aprovação, listas de ilustrações/tabelas e sumário são gerados pelo `md2docx.py`. **Falta preencher:** área de concentração, linha de pesquisa e os dois membros da banca |
+| — | `capitulos/00-pre-textuais.md` | João Pablo | 🟩 Resumo, **resumen** (espanhol) e abstract, mais lista de siglas. Capa, folha de rosto, folha de aprovação, listas e sumário são gerados pelo `md2docx.py`. **Completo em 08/09/2026:** área (Ciência Política), linha (Políticas públicas, indicadores e desigualdades sociais), banca com titulares e suplentes, logos UNIR e PPGPP na capa, e o texto passou a ir à banca como **qualificação** (não como defesa) |
 | 1 — Introdução | `capitulos/01-introducao.md` | João Pablo | 🟩 Escrito + revisado (20/07/2026); citações conferidas (`conferencia-paginas-cap1.md`) |
 | 2 — Políticas Públicas e a Natureza do Estado | `capitulos/02-politicas-publicas-natureza-do-estado.md` | João Pablo | 🟨 Rascunho importado |
 | 3 — Sustentabilidade Social: concepções em disputa | `capitulos/03-sustentabilidade-social.md` | João Pablo | 🟨 Rascunho importado |
 | 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | João Pablo | 🟨 Rascunho importado |
-| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟩 Rascunho + revisado (estilo/parágrafos, 15/07/2026) |
-| 6 — Resultados (mediações econômica/política/ideológica) | `capitulos/06-resultados.md` | João Pablo | 🟨 Em redação (23/07/2026): 6.1.1 (custo da transferência de renda, série consolidada BF+Auxílio Brasil, Gráfico 1), 6.2.1 (BF), 6.2.2 (PEI: PPP/ICE) e 6.3 (ideológica: BF=sobrevivência neoliberal/redistributivo; PEI=ideia contra-hegemônica capturada por desenho neoliberal) escritos. Citações diretas de Lowi (1972) e Lasswell (1984), sem apud. 6.2.2 e 6.3.2 corrigidos (23/07/2026) com as leis reais (LC 940/17, LC 1.214/23, Portaria 1.861/24): genealogia, PPP via art. 28, GIEI e jornada — [VERIFICAR NA LEI] resolvidos. **6.1.2 escrito em 10/08/2026** (investimento no PEI: fonte e validação do dado, Tabela 1, Gráfico 3, retração real de 71,7% desde 2021, retirada do custeio federal, desaparecimento da rubrica própria). Falta: **6.1.3** (confronto entre as duas políticas — agora desbloqueado, as duas séries estão em R$ dez/2025) e **6.4** (síntese) |
+| 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟩 Rascunho + revisado (15/07/2026). **Reorganizado em 08/09/2026** pelos áudios: ficou com quatro seções (5.1 Pressupostos; 5.2 A abordagem histórico-crítica; 5.3 Procedimentos técnicos de investigação; 5.4 Limites do estudo e questões éticas). O antigo 5.4 (mediações) foi para 6.1 |
+| 6 — Resultados (mediações econômica/política/ideológica) | `capitulos/06-resultados.md` | João Pablo | 🟨 Em redação (23/07/2026): 6.1.1 (custo da transferência de renda, série consolidada BF+Auxílio Brasil, Gráfico 1), 6.2.1 (BF), 6.2.2 (PEI: PPP/ICE) e 6.3 (ideológica: BF=sobrevivência neoliberal/redistributivo; PEI=ideia contra-hegemônica capturada por desenho neoliberal) escritos. Citações diretas de Lowi (1972) e Lasswell (1984), sem apud. 6.2.2 e 6.3.2 corrigidos (23/07/2026) com as leis reais (LC 940/17, LC 1.214/23, Portaria 1.861/24): genealogia, PPP via art. 28, GIEI e jornada — [VERIFICAR NA LEI] resolvidos. **6.1.2 escrito em 10/08/2026** (investimento no PEI: fonte e validação do dado, Tabela 1, Gráfico 3, retração real de 71,7% desde 2021, retirada do custeio federal, desaparecimento da rubrica própria). **Renumerado em 08/09/2026** (áudios do orientador): o antigo 5.4 entrou como **6.1 Conceitos analíticos: as mediações** e tudo desceu um nível — a mediação econômica é 6.2, a política 6.3, a ideológica 6.4. Falta: **6.2.3** (confronto entre as duas políticas — desbloqueado, as duas séries estão em R$ dez/2025) e **6.5** (síntese). **Para a qualificação ele dispensou o Cap. 6 pronto:** basta indicar o que entra em cada item, mas 6.2.1 e 6.2.2 devem ter "bastante gráficos e tabelas" |
 | 7 — Considerações Finais | *(a criar)* | João Pablo | ⬜ Pendente |
 | — | `REFERENCIAS.md` | — | 🟨 ~48 entradas importadas |
 
