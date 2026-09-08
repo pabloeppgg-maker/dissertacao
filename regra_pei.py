@@ -1,0 +1,74 @@
+# -*- coding: utf-8 -*-
+"""Regra única de classificação do gasto com o PEI nos empenhos da SEDUC/RO.
+
+Centralizada aqui para que os scripts da série, do gráfico e da validação não
+divirjam. Três classes:
+
+  NUCLEO  gasto que só existe porque o programa existe (gratificação PENT/GIEI,
+          formação no modelo, material e equipamento das escolas do programa)
+  ESCOLA  repasse ordinário (PNAE, PEALE, PROAFI, Excelência, alimentação,
+          transporte) dirigido a unidade que é EEEMTI — a escola o receberia
+          sendo de ensino regular
+  —       não é gasto do programa
+
+Duas correções vieram da verificação do pico de 2021:
+
+1. As siglas de repasse aparecem GRUDADAS no texto publicado ("PNAE2021",
+   "FINANCEIROPROAFI"), então o padrão não pode exigir fronteira de palavra:
+   com \\b esses repasses vazavam para o NUCLEO e o inflavam.
+
+2. O projeto-atividade do programa também abriga aquisições para a rede estadual
+   inteira. Como o critério é "só existe porque o programa existe", essas notas
+   são excluídas nominalmente. São poucas, de valor alto, e foram revisadas uma a
+   uma na lista completa dos empenhos de capital do núcleo.
+"""
+import re
+import unicodedata
+import numpy as np
+
+PA_NUCLEO = ["2228", "2371"]
+
+# nomes do programa ao longo do tempo; tolerante à supressão de acentuados feita
+# pelo portal (EDUCACAO -> EDUCAO)
+DICIONARIO = (r"NOVO ?TEMPO|EDUCA\w{0,4} INTEGRAL|ENSINO INTEGRAL|TEMPO INTEGRAL|\bPEI\b|EEEMTI|"
+              r"\bPENT\b|EDUAC\w* INTEGRAL|ESCOLA DA ESCOLHA")
+
+# SEM \b: as siglas vêm grudadas no texto do portal
+REPASSE_ORDINARIO = r"PNAE|PEALE|PROAFI|EXCELENCIA|EXCELNCIA|TRANSPORTE ESCOLAR|ALIMENTACAO ESCOLAR"
+
+# unidades fora da rede estadual do programa
+FORA_DA_REDE = (r"\bEMEF\b|\bEMEIEF\b|\bEMEIEE\b|\bEMEI\b|ESCOLA MUNICIPAL|\bAPAE\b|"
+                r"FAMILIA AGRICOLA|POLICIA MILITAR|COLEGIO MILITAR|\bCTPM\b")
+
+# aquisições que atendem a rede estadual em geral ou a área administrativa,
+# ainda que empenhadas no projeto-atividade do programa (revisadas uma a uma)
+NE_REDE_GERAL = {
+    "2019NE06097",   # monitores de vídeo — área administrativa e gerência
+    "2019NE06098",   # idem
+    "2020NE04132",   # conjunto aluno — unidades escolares da rede pública estadual
+    "2021NE008501",  # mobiliário — demanda do NEJA e da Subgerência, para a rede
+    "2021NE012128",  # microcomputadores — unidades administrativas e educacionais da rede
+    "2022NE007444",  # mobiliário — unidades vinculadas à SEDUC, via coordenadorias
+    "2023NE003925",  # mobiliário — unidades educacionais vinculadas à SEDUC
+    "2023NE006725",  # bebedouros — unidades educacionais, sem vínculo com o programa
+}
+
+
+def normalizar(serie):
+    """maiúsculas sem acento, para casar com o texto publicado pelo portal."""
+    return serie.fillna("").map(
+        lambda s: "".join(c for c in unicodedata.normalize("NFKD", str(s))
+                          if not unicodedata.combining(c)).upper())
+
+
+def classificar(df, col_hist="historico", col_pa="PA", col_ne="empenho"):
+    """Devolve a Series de classes ('NUCLEO' | 'ESCOLA' | '—') para o DataFrame."""
+    H = normalizar(df[col_hist])
+    pa = df[col_pa].astype(str)
+    ne = df[col_ne].astype(str)
+
+    do_programa = H.str.contains(DICIONARIO, regex=True) | pa.isin(PA_NUCLEO)
+    excluir = H.str.contains(FORA_DA_REDE, regex=True) | ne.isin(NE_REDE_GERAL)
+    ordinario = H.str.contains(REPASSE_ORDINARIO, regex=True)
+
+    return np.where(~do_programa | excluir, "—", np.where(ordinario, "ESCOLA", "NUCLEO"))

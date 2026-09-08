@@ -1,0 +1,9 @@
+CORRELAÇÃO: % tempo integral (básica) x cobertura Bolsa Família por 1.000 hab.
+n = 52 municípios de Rondônia (2025)
+
+Pearson:  r = -0.3377 | p = 0.0144 | *
+Spearman: rho = -0.3060 | p = 0.0274 | *
+Regressão: y = -0.0551x + 10.8525 | R2 = 0.1140 | erro padrão(slope) = 0.0217
+
+Legenda: *** p<0,001 | ** p<0,01 | * p<0,05 | n.s. não significativo
+Obs.: análise ecológica (município); correlação não é causalidade.

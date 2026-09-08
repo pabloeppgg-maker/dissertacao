@@ -12,6 +12,8 @@ BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Famíl
 
 BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família. Diário Oficial da União: seção 1, Brasília, DF, 18 jun. 2024.
 
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. VIS Data 3: painel de indicadores da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI) — Programa Bolsa Família e Programa Auxílio Brasil. Brasília, DF: MDS, 2026. Disponível em: https://aplicacoes.mds.gov.br/sagi/vis/data3/. Acesso em: 15 maio 2026.
+
 BUCCI, Maria Paula Dallari. Fundamentos para uma teoria jurídica das políticas públicas. São Paulo: Saraiva, 2013.
 
 CARVALHO, Francisco Roberto da Silva de. Educação integral no município de Ariquemes: uma leitura curricular do Programa Escola do Novo Tempo — Ensino Médio em Tempo Integral. 2018. Dissertação (Mestrado em Educação) — Universidade Federal de Rondônia, Porto Velho, 2018.
@@ -46,13 +48,19 @@ GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. I
 
 HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalismo. Lua Nova, São Paulo, n. 58, p. 193-223, 2003.
 
+IBGE — INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. Índice Nacional de Preços ao Consumidor Amplo (IPCA): número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
+
 JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2014. Cadernos Saúde Coletiva, Rio de Janeiro, v. 29, n. esp., p. 102-114, 2021.
 
 KERSTENETZKY, Celia Lessa. O Estado de Bem-Estar Social na Idade da Razão. Rio de Janeiro: Elsevier, 2016.
 
+LASSWELL, Harold D. Política: quem ganha o quê, quando, como. Tradução de Marco Aurélio dos Santos Chaudon. Brasília: Editora Universidade de Brasília, 1984. (Coleção Pensamento Político).
+
 LIMA, Glaucilene Sebastiana Nogueira; COLARES, Maria Lília Imbiriba Sousa. Pedagogia histórico-crítica e educação integral: reflexões sobre a formação humana emancipatória. Acta Scientiarum. Education, Maringá, v. 45, e60501, 2023. DOI: 10.4025/actascieduc.v45i1.60501.
 
 LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas analíticas. Revista de Sociologia e Política, Curitiba, v. 21, n. 48, p. 101-110, dez. 2013.
+
+LOWI, Theodore J. Four systems of policy, politics, and choice. Public Administration Review, v. 32, n. 4, p. 298-310, 1972.
 
 MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno. Revista Educamazônia, Manaus, ano 6, v. 11, n. 2, p. 74-106, jul./dez. 2013.
 
@@ -92,7 +100,9 @@ PEREIRA, Potyara A. P. Necessidades humanas: subsídios à crítica dos mínimos
 
 RIBEIRO, Darcy. O livro dos CIEPs. Rio de Janeiro: Bloch, 1986.
 
-RONDÔNIA. Lei Complementar nº 1.214, de 22 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia. Diário Oficial do Estado de Rondônia, Porto Velho, 22 dez. 2023.
+RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. Diário Oficial do Estado de Rondônia, Porto Velho, 10 abr. 2017.
+
+RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. Diário Oficial do Estado de Rondônia, Porto Velho, 21 dez. 2023.
 
 RONDÔNIA. Secretaria de Estado da Educação. Portaria nº 1.861, de 15 de fevereiro de 2024. Regulamenta o Programa de Educação Integral. Porto Velho: SEDUC, 2024.
 

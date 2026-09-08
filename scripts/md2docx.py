@@ -1,18 +1,28 @@
 # -*- coding: utf-8 -*-
 """Gera o .docx de conferência a partir dos .md de capitulos/.
 
-Substitui o pandoc (não disponível nesta máquina). Reproduz a formatação
-esperada: Times New Roman 12, entrelinha 1,5, justificado, recuo de 1,25 cm
-na primeira linha; citação longa com recuo de 4 cm, fonte 10 e espaço simples;
-quadros como tabela.
+Substitui o pandoc (não disponível nesta máquina). Formatação conforme
+orientação de 01/09/2026: Arial 12 no corpo, 11 na citação longa, 10 na nota
+de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita);
+entrelinha 1,5, justificado, recuo de 1,25 cm na primeira linha; citação longa
+com recuo de 4 cm e espaço simples; quadros como tabela.
+
+Monta também os elementos pré-textuais (NBR 14724): capa, folha de rosto,
+folha de aprovação, resumo, abstract, listas e sumário. O texto do resumo, do
+abstract e da lista de siglas vem de capitulos/00-pre-textuais.md; as listas de
+ilustrações e de tabelas são extraídas das legendas dos capítulos.
+
+Sumário e listas são campos do Word: abra o arquivo, selecione tudo (Ctrl+A) e
+pressione F9 para o Word preencher os números de página.
 
 Uso:  python scripts/md2docx.py [AAAA-MM-DD]
       (sem argumento, usa a data de hoje no nome do arquivo de saída)
 """
-import re, os, sys, datetime
+import re, os, sys, datetime, urllib.parse
 from docx import Document
-from docx.shared import Pt, Cm
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
+from docx.shared import Pt, Cm, RGBColor
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING, WD_BREAK
+from docx.enum.section import WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
@@ -21,26 +31,138 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 DATA = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
 
+FONTE = "Arial"
+CORPO = Pt(12)
+CITACAO = Pt(11)
+RODAPE = Pt(10)
+
+TITULO = ("POLÍTICAS PÚBLICAS E SUSTENTABILIDADE SOCIAL: UM ESTUDO COMPARATIVO "
+          "ENTRE OS CUSTOS DO BOLSA FAMÍLIA E O INVESTIMENTO EM EDUCAÇÃO "
+          "INTEGRAL NO ESTADO DE RONDÔNIA")
+AUTOR = "JOÃO PABLO CLAUDINO LIMA"
+INSTITUICAO = "FUNDAÇÃO UNIVERSIDADE FEDERAL DE RONDÔNIA"
+PROGRAMA = "PROGRAMA DE PÓS-GRADUAÇÃO EM POLÍTICAS PÚBLICAS"
+ORIENTADOR = "Prof. Dr. Antônio Carlos Maciel"
+AREA = "[Área de concentração — preencher]"
+LINHA = "[Linha de pesquisa — preencher]"
+LOCAL = "PORTO VELHO"
+ANO = "2026"
+
+PRE_TEXTUAIS = "capitulos/00-pre-textuais.md"
+
 FILES = [
     ("capitulos/01-introducao.md", True),
     ("capitulos/02-politicas-publicas-natureza-do-estado.md", True),
     ("capitulos/03-sustentabilidade-social.md", True),
     ("capitulos/04-bolsa-familia-educacao-integral.md", True),
     ("capitulos/05-percurso-metodologico.md", True),
+    ("capitulos/06-resultados.md", True),
     ("REFERENCIAS.md", False),
 ]
 
+LARGURA_IMG = Cm(15.5)   # área útil com margens ABNT (esq. 3 cm, dir. 2 cm)
+
 doc = Document()
 
-normal = doc.styles["Normal"]
-normal.font.name = "Times New Roman"
-normal.font.size = Pt(12)
-rpr = normal.element.get_or_add_rPr()
-rf = rpr.find(qn('w:rFonts'))
-if rf is None:
-    rf = OxmlElement('w:rFonts'); rpr.append(rf)
-rf.set(qn('w:ascii'), "Times New Roman"); rf.set(qn('w:hAnsi'), "Times New Roman")
 
+# ----------------------------------------------------------------- estilos ---
+
+def aplicar_fonte(estilo, tamanho):
+    estilo.font.name = FONTE
+    estilo.font.size = tamanho
+    rpr = estilo.element.get_or_add_rPr()
+    rf = rpr.find(qn('w:rFonts'))
+    if rf is None:
+        rf = OxmlElement('w:rFonts'); rpr.append(rf)
+    for attr in ('w:ascii', 'w:hAnsi', 'w:cs'):
+        rf.set(qn(attr), FONTE)
+
+
+aplicar_fonte(doc.styles["Normal"], CORPO)
+
+for nome in ("Footnote Text", "footnote text"):
+    try:
+        aplicar_fonte(doc.styles[nome], RODAPE)
+        break
+    except KeyError:
+        continue
+
+# Os títulos usam os estilos internos do Word para que o campo do sumário os
+# reconheça; a aparência é reajustada para o padrão do texto (Arial 12, preto).
+for nivel in (1, 2, 3):
+    est = doc.styles["Heading %d" % nivel]
+    aplicar_fonte(est, CORPO)
+    est.font.bold = True
+    est.font.italic = False
+    est.font.color.rgb = RGBColor(0, 0, 0)
+
+# Estilos das legendas: dão ao Word a âncora para montar as listas.
+for nome in ("Legenda-Ilustracao", "Legenda-Tabela"):
+    est = doc.styles.add_style(nome, 1)   # 1 = WD_STYLE_TYPE.PARAGRAPH
+    est.base_style = doc.styles["Normal"]
+    aplicar_fonte(est, RODAPE)
+    est.font.bold = True
+    est.quick_style = False
+
+
+def margens_abnt(section):
+    section.page_width = Cm(21)
+    section.page_height = Cm(29.7)
+    section.top_margin = Cm(3)
+    section.left_margin = Cm(3)
+    section.bottom_margin = Cm(2)
+    section.right_margin = Cm(2)
+    section.header_distance = Cm(2)
+    section.footer_distance = Cm(1.25)
+
+
+def iniciar_numeracao(section, valor):
+    """Faz a seção reiniciar a contagem de páginas em `valor`."""
+    sectPr = section._sectPr
+    pg = sectPr.find(qn('w:pgNumType'))
+    if pg is None:
+        pg = OxmlElement('w:pgNumType'); sectPr.append(pg)
+    pg.set(qn('w:start'), str(valor))
+
+
+def continuar_numeracao(section):
+    """Remove o reinício de contagem herdado da seção anterior.
+
+    `add_section` clona o sectPr precedente, de modo que a parte textual herdava
+    o w:start=1 dos pré-textuais e recomeçava a numeração em 1.
+    """
+    sectPr = section._sectPr
+    pg = sectPr.find(qn('w:pgNumType'))
+    if pg is not None:
+        sectPr.remove(pg)
+
+
+def campo(par, codigo, provisorio):
+    """Insere um campo do Word (PAGE, TOC) que será calculado na abertura."""
+    r = par.add_run()
+    ini = OxmlElement('w:fldChar'); ini.set(qn('w:fldCharType'), 'begin')
+    instr = OxmlElement('w:instrText'); instr.set(qn('xml:space'), 'preserve')
+    instr.text = codigo
+    sep = OxmlElement('w:fldChar'); sep.set(qn('w:fldCharType'), 'separate')
+    for el in (ini, instr, sep):
+        r._r.append(el)
+    par.add_run(provisorio)
+    fim = OxmlElement('w:fldChar'); fim.set(qn('w:fldCharType'), 'end')
+    par.add_run()._r.append(fim)
+
+
+def numerar_paginas(section):
+    section.header.is_linked_to_previous = False
+    p = section.header.paragraphs[0]
+    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    p.paragraph_format.space_after = Pt(0)
+    campo(p, ' PAGE ', '1')
+    for run in p.runs:
+        run.font.name = FONTE
+        run.font.size = RODAPE
+
+
+# ------------------------------------------------------------- parágrafos ---
 
 def add_runs(par, text):
     for i, part in enumerate(re.split(r"\*\*(.+?)\*\*", text)):
@@ -71,34 +193,32 @@ def longquote(text):
     pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
     pf.space_before = Pt(6); pf.space_after = Pt(6)
     r = p.add_run(text)
-    r.font.size = Pt(10)
+    r.font.size = CITACAO
     return p
 
 
 def heading(text, level):
-    p = doc.add_paragraph()
+    p = doc.add_paragraph(style="Heading %d" % min(level, 3))
     pf = p.paragraph_format
     pf.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
     pf.space_before = Pt(12); pf.space_after = Pt(6)
-    r = p.add_run(text)
-    r.bold = True
-    r.font.size = Pt(12)
-    r.font.name = "Times New Roman"
+    pf.keep_with_next = True
+    p.add_run(text)
     return p
 
 
-def small_caption(text):
-    p = doc.add_paragraph()
+def small_caption(text, estilo=None):
+    p = doc.add_paragraph(style=estilo) if estilo else doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
     pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
     pf.space_after = Pt(0)
-    r = p.add_run(text); r.font.size = Pt(10)
+    r = p.add_run(text); r.font.size = RODAPE
     return p
 
 
-def centered_bold(text):
-    p = doc.add_paragraph()
+def centered_bold(text, estilo=None):
+    p = doc.add_paragraph(style=estilo) if estilo else doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     pf = p.paragraph_format
     pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
@@ -107,10 +227,55 @@ def centered_bold(text):
     return p
 
 
-def make_table(rows):
+def centralizado(text, tamanho=CORPO, negrito=False, espaco_depois=0):
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    pf = p.paragraph_format
+    pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+    pf.space_after = Pt(espaco_depois)
+    r = p.add_run(text); r.font.size = tamanho; r.bold = negrito
+    return p
+
+
+def vazio(n=1):
+    for _ in range(n):
+        p = doc.add_paragraph()
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+
+
+def titulo_pre_textual(texto):
+    """Título de elemento pré-textual: centralizado, maiúsculo, sem numeração."""
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    pf = p.paragraph_format
+    pf.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    pf.space_after = Pt(12)
+    r = p.add_run(texto.upper()); r.bold = True
+    return p
+
+
+def imagem(caminho_md, origem_rel):
+    """Insere a figura referenciada em markdown, resolvendo o caminho relativo
+    a partir da pasta do arquivo que a cita."""
+    rel = urllib.parse.unquote(caminho_md)
+    base_dir = os.path.dirname(os.path.join(BASE, origem_rel.replace("/", os.sep)))
+    caminho = os.path.normpath(os.path.join(base_dir, rel))
+    if not os.path.exists(caminho):
+        small_caption("[FIGURA NÃO ENCONTRADA: %s]" % rel)
+        print("  AVISO: imagem ausente ->", caminho)
+        return
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(3); p.paragraph_format.space_after = Pt(3)
+    p.add_run().add_picture(caminho, width=LARGURA_IMG)
+    print("  imagem embutida ->", os.path.basename(caminho))
+
+
+def make_table(rows, com_borda=True):
     ncol = max(len(r) for r in rows)
     t = doc.add_table(rows=len(rows), cols=ncol)
-    t.style = "Table Grid"
+    if com_borda:
+        t.style = "Table Grid"
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for ri, row in enumerate(rows):
         for ci in range(ncol):
@@ -123,28 +288,15 @@ def make_table(rows):
             txt = row[ci] if ci < len(row) else ""
             add_runs(p, txt)
             for run in p.runs:
-                run.font.size = Pt(10)
-                if ri == 0:
+                run.font.size = RODAPE
+                if ri == 0 and com_borda:
                     run.bold = True
-            if ri == 0:
+            if ri == 0 and com_borda:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     return t
 
 
-title = ("Políticas Públicas e Sustentabilidade Social: um estudo comparativo entre os custos "
-         "do Bolsa Família e o investimento em Educação Integral no Estado de Rondônia")
-h = doc.add_paragraph(); h.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = h.add_run(title); r.bold = True; r.font.size = Pt(13)
-sub = doc.add_paragraph(); sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = sub.add_run("João Pablo Claudino Lima")
-r.font.size = Pt(12)
-sub2 = doc.add_paragraph(); sub2.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = sub2.add_run("Versão para conferência — %s (Caps. 1 a 5 + Referências)" % DATA)
-r.italic = True; r.font.size = Pt(11)
-doc.add_paragraph()
-
-
-def flush_table(buf):
+def flush_table(buf, com_borda=True):
     rows = []
     for ln in buf:
         if re.match(r"^\s*\|?\s*[-:]+\s*(\|\s*[-:]+\s*)+\|?\s*$", ln):
@@ -152,8 +304,190 @@ def flush_table(buf):
         cells = [c.strip() for c in ln.strip().strip('|').split('|')]
         rows.append(cells)
     if rows:
-        make_table(rows)
+        make_table(rows, com_borda=com_borda)
 
+
+# ---------------------------------------------------------- pré-textuais ---
+
+def ler_secoes(rel):
+    """Divide um .md em {título da seção: [linhas]} pelos cabeçalhos de nível 2."""
+    path = os.path.join(BASE, rel.replace("/", os.sep))
+    secoes, atual = {}, None
+    with open(path, encoding="utf-8") as f:
+        for ln in f.read().split("\n"):
+            s = ln.strip()
+            if s.startswith("## "):
+                atual = s[3:].strip()
+                secoes[atual] = []
+            elif atual is not None:
+                secoes[atual].append(ln)
+    return secoes
+
+
+def legendas_dos_capitulos():
+    """Extrai as legendas de ilustrações e tabelas na ordem em que aparecem."""
+    ilustracoes, tabelas = [], []
+    for rel, _ in FILES:
+        path = os.path.join(BASE, rel.replace("/", os.sep))
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            for ln in f:
+                m = re.match(r"^\*\*(Quadro|Tabela|Gráfico|Figura)\b(.*?)\*\*\s*$", ln.strip())
+                if not m:
+                    continue
+                texto = (m.group(1) + m.group(2)).strip()
+                (tabelas if m.group(1) == "Tabela" else ilustracoes).append(texto)
+    return ilustracoes, tabelas
+
+
+def capa():
+    centralizado(INSTITUICAO, negrito=True)
+    centralizado(PROGRAMA, negrito=True)
+    vazio(6)
+    centralizado(AUTOR, negrito=True)
+    vazio(6)
+    p = centralizado(TITULO, negrito=True)
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    vazio(10)
+    centralizado(LOCAL)
+    centralizado(ANO)
+
+
+def folha_de_rosto():
+    centralizado(AUTOR, negrito=True)
+    vazio(8)
+    p = centralizado(TITULO, negrito=True)
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    vazio(6)
+
+    nota = ("Dissertação apresentada ao Programa de Pós-Graduação em Políticas "
+            "Públicas (PPGPP) da Fundação Universidade Federal de Rondônia "
+            "(UNIR), como requisito parcial para a obtenção do título de Mestre "
+            "em Políticas Públicas.")
+    for texto in (nota, "Área de concentração: " + AREA,
+                  "Linha de pesquisa: " + LINHA, "Orientador: " + ORIENTADOR):
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        pf = p.paragraph_format
+        pf.left_indent = Cm(8)
+        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        pf.space_after = Pt(6)
+        p.add_run(texto)
+    vazio(8)
+    centralizado(LOCAL)
+    centralizado(ANO)
+
+
+def folha_de_aprovacao():
+    centralizado(AUTOR, negrito=True)
+    vazio(3)
+    p = centralizado(TITULO, negrito=True)
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    vazio(2)
+
+    nota = ("Dissertação apresentada ao Programa de Pós-Graduação em Políticas "
+            "Públicas (PPGPP) da Fundação Universidade Federal de Rondônia "
+            "(UNIR), como requisito parcial para a obtenção do título de Mestre "
+            "em Políticas Públicas, aprovada pela banca examinadora constituída "
+            "pelos seguintes membros:")
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    p.paragraph_format.left_indent = Cm(8)
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+    p.add_run(nota)
+    vazio(2)
+    centralizado("Aprovada em ______ de __________________ de ______.")
+    vazio(2)
+
+    banca = [(ORIENTADOR + " (Orientador)", "PPGPP/UNIR"),
+             ("[Prof.(a) Dr.(a) — membro interno]", "PPGPP/UNIR"),
+             ("[Prof.(a) Dr.(a) — membro externo]", "[Instituição]")]
+    for nome, vinculo in banca:
+        centralizado("_" * 45)
+        centralizado(nome)
+        centralizado(vinculo, espaco_depois=18)
+
+
+def renderizar_pre_textual(linhas):
+    """Corpo de um elemento pré-textual: sem recuo de primeira linha."""
+    tbuf = []
+    for ln in linhas:
+        s = ln.strip()
+        if s.startswith("|") and s.endswith("|"):
+            tbuf.append(ln); continue
+        elif tbuf:
+            flush_table(tbuf, com_borda=False); tbuf = []
+        if s == "" or s.startswith("<!--"):
+            continue
+        body(s, first_indent=False)
+    if tbuf:
+        flush_table(tbuf, com_borda=False)
+
+
+def lista_por_campo(titulo, entradas, estilo):
+    """Lista de ilustrações/tabelas: um campo TOC ancorado no estilo da legenda."""
+    titulo_pre_textual(titulo)
+    if not entradas:
+        body("Não há entradas.", first_indent=False)
+        return
+    p = doc.add_paragraph()
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    provisorio = "\n".join(entradas)
+    campo(p, ' TOC \\h \\z \\t "%s;1" ' % estilo, provisorio)
+
+
+def sumario():
+    titulo_pre_textual("Sumário")
+    p = doc.add_paragraph()
+    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    campo(p, ' TOC \\o "1-3" \\h \\z \\u ',
+          "[Selecione tudo (Ctrl+A) e pressione F9 para o Word montar o sumário.]")
+
+
+# =========================================================== montagem ======
+
+sec = doc.sections[0]
+margens_abnt(sec)
+
+# --- capa (não entra na contagem de páginas) ---
+capa()
+
+# --- demais pré-textuais: contagem começa na folha de rosto ---
+sec = doc.add_section(WD_SECTION.NEW_PAGE)
+margens_abnt(sec)
+iniciar_numeracao(sec, 1)
+sec.header.is_linked_to_previous = False   # contados, porém sem número visível
+
+secoes = ler_secoes(PRE_TEXTUAIS)
+ilustracoes, tabelas = legendas_dos_capitulos()
+
+folha_de_rosto()
+doc.add_page_break()
+folha_de_aprovacao()
+
+for nome in ("RESUMO", "ABSTRACT"):
+    doc.add_page_break()
+    titulo_pre_textual(nome)
+    renderizar_pre_textual(secoes.get(nome, []))
+
+doc.add_page_break()
+lista_por_campo("Lista de ilustrações", ilustracoes, "Legenda-Ilustracao")
+doc.add_page_break()
+lista_por_campo("Lista de tabelas", tabelas, "Legenda-Tabela")
+
+doc.add_page_break()
+titulo_pre_textual("Lista de abreviaturas e siglas")
+renderizar_pre_textual(secoes.get("LISTA DE ABREVIATURAS E SIGLAS", []))
+
+doc.add_page_break()
+sumario()
+
+# --- parte textual: numeração visível a partir daqui ---
+sec = doc.add_section(WD_SECTION.NEW_PAGE)
+margens_abnt(sec)
+continuar_numeracao(sec)
+numerar_paginas(sec)
 
 for idx, (rel, is_chapter) in enumerate(FILES):
     path = os.path.join(BASE, rel.replace("/", os.sep))
@@ -173,6 +507,10 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             continue
         if s == "":
             continue
+        m = re.match(r"^!\[[^\]]*\]\(([^)]+)\)$", s)
+        if m:
+            imagem(m.group(1), rel)
+            continue
         if s.startswith("### "):
             heading(s[4:], 3)
         elif s.startswith("## "):
@@ -181,8 +519,10 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             heading(s[2:], 1)
         elif s.startswith(">"):
             longquote(s.lstrip(">").strip())
-        elif s.startswith("**Quadro"):
-            centered_bold(s)
+        elif re.match(r"^\*\*Tabela\b", s):
+            centered_bold(s, estilo="Legenda-Tabela")
+        elif re.match(r"^\*\*(Quadro|Gráfico|Figura)\b", s):
+            centered_bold(s, estilo="Legenda-Ilustracao")
         elif s.startswith("Fonte:") or s.startswith("Legenda:"):
             small_caption(s)
         else:
@@ -194,3 +534,5 @@ for idx, (rel, is_chapter) in enumerate(FILES):
 out = os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % DATA)
 doc.save(out)
 print("SALVO:", out)
+print("Abra no Word, selecione tudo (Ctrl+A) e pressione F9 para preencher "
+      "sumário e listas.")
