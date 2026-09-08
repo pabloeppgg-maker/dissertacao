@@ -25,6 +25,24 @@ Os dados de custo foram extraídos do painel VIS Data 3, da Secretaria de Avalia
 
 Trata-se, na verdade, de uma única política federal de transferência de renda examinada em três fases sucessivas: o Bolsa Família até 2021, o Auxílio Brasil entre novembro de 2021 e fevereiro de 2023, e o Bolsa Família recriado a partir de março de 2023. Tomá-las como série consolidada, e não como programas estanques, é a leitura fiel ao objeto, pois a mesma população beneficiária transita de um desenho ao outro sem solução de continuidade. A única lacuna remanescente refere-se ao Auxílio Emergencial da pandemia, programa emergencial distinto, não captado por nenhuma das duas bases e assumido, aqui, como limite explícito do estudo.
 
+A Tabela 1 reúne a série anual consolidada no recorte da pesquisa. Ela permite acompanhar, simultaneamente, as três grandezas que compõem a materialidade da política: quantas famílias o Estado alcança, quanto transfere no conjunto do exercício e quanto cabe, em média, a cada família.
+
+**Tabela 1 — Transferência de renda federal em Rondônia: cobertura, volume e valor médio (2019–2025, em R$ de dezembro de 2025)**
+
+| Ano | Famílias atendidas por mês | Valor real transferido | Valor médio real por família |
+|---|---|---|---|
+| 2019 | 77.406 | R$ 202,8 milhões | R$ 218 |
+| 2020 | 80.247 | R$ 58,6 milhões | R$ 61 |
+| 2021 | 84.097 | R$ 124,9 milhões | R$ 124 |
+| 2022 | 111.978 | R$ 607,6 milhões | R$ 452 |
+| 2023 | 126.963 | R$ 1,147 bilhão | R$ 753 |
+| 2024 | 130.095 | R$ 1,144 bilhão | R$ 733 |
+| 2025 | 131.168 | R$ 1,079 bilhão | R$ 686 |
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS (Bolsa Família) e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: o número de famílias é a média mensal do exercício, e o valor médio é ponderado pelo total transferido, e não a média das médias municipais. Os exercícios de 2020 e 2021 estão sob a lacuna do Auxílio Emergencial descrita adiante: os valores existem nos registros, mas subestimam a transferência efetivamente recebida pelas famílias no período.
+
 No exercício de 2019, tomado como referência do desenho anterior, o Bolsa Família repassou às famílias rondonienses cerca de R$ 202,8 milhões, atendendo em média 77,4 mil famílias por mês, com benefício médio de R$ 218 por família. Esse nível exprime a lógica do programa em sua configuração original: uma transferência de renda de baixo valor unitário, ainda que de larga cobertura, coerente com a concepção de focalização na extrema pobreza que presidiu sua formulação. A evolução do benefício médio real ao longo de todo o recorte, com suas três fases, está representada no Gráfico 1.
 
 **Gráfico 1 — Valor médio real por família da transferência de renda federal em Rondônia, por fase institucional (2019–2025, em R$ de dezembro de 2025)**
@@ -43,13 +61,57 @@ Esse deslocamento é justamente o que a leitura por anos fechados tenderia a apa
 
 O Bolsa Família recriado, em 2023, herdou e consolidou esse patamar. Ainda em valores de dezembro de 2025, o programa repassou cerca de R$ 1,15 bilhão no período de março a dezembro de 2023, R$ 1,14 bilhão em 2024 e R$ 1,08 bilhão em 2025, com benefício médio de R$ 753, R$ 733 e R$ 686 por família, respectivamente. O confronto entre o desenho de 2019 e o atual, em reais constantes, dimensiona a mudança acumulada: o benefício médio real por família passou de R$ 218, em 2019, para R$ 733, em 2024, aumento de 236%; a cobertura cresceu de 77,4 mil para 130,1 mil famílias, expansão de 68%; e o custo real da política quintuplicou, alcançando cerca de 5,6 vezes o valor de 2019.
 
+Convém decompor esse crescimento, porque suas duas parcelas têm pesos muito distintos. O Gráfico 2 põe as três grandezas da Tabela 1 num mesmo índice, com 2019 igual a 100, o que torna comparável o que os valores absolutos mantêm separado.
+
+**Gráfico 2 — Decomposição do crescimento da transferência de renda federal em Rondônia: volume, valor médio e cobertura (2019–2025, índice 2019 = 100)**
+
+![Índice do valor real total, do valor médio por família e do número de famílias atendidas pela transferência de renda federal em Rondônia entre 2019 e 2025, com base 2019 igual a 100](../Dados%20pesquisa/graficos_bf/09_indice_cobertura_e_valor.png)
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O afastamento entre as curvas é o dado. O volume real transferido chega a 532 em 2025, e o valor médio por família, a 314, enquanto a cobertura alcança apenas 169. Dito de outro modo, o Estado passou a gastar cinco vezes mais em termos reais, mas atende menos do que o dobro das famílias de 2019. O crescimento do dispêndio deve-se, em sua maior parte, à elevação do que cabe a cada família, e não à incorporação de novos beneficiários.
+
+O achado qualifica a leitura da política. Uma expansão de gasto pode significar tanto o alargamento do público protegido quanto o aprofundamento da proteção de quem já estava dentro. Aqui é predominantemente a segunda. A focalização, como critério de acesso, permanece: o programa elevou o piso de quem já era elegível sem alterar de modo correspondente a fronteira de quem entra. É uma inflexão de intensidade, não de abrangência, e essa distinção será decisiva quando se examinar, na mediação ideológica, a que concepção de sustentabilidade social a transferência responde.
+
 Esse movimento não é apenas de magnitude, mas de concepção do próprio benefício. A transferência reconfigurada eleva de forma expressiva o valor unitário, aproximando-se de um piso mínimo por família e afastando-se do desenho de complementação marginal da renda que caracterizava o programa original. A materialidade orçamentária registra, portanto, uma inflexão na política federal de transferência de renda, cujo sentido, todavia, só se decidirá quando examinada a concepção de sustentabilidade social que a orienta.
 
-A distribuição territorial dos recursos completa o quadro da mediação econômica. Do desenho de 2019 ao de 2024, os repasses concentram-se de modo acentuado: Porto Velho respondeu por 32,8% do valor real transferido no Estado em 2019 e por 35,3% em 2024, e os cinco maiores municípios reuniram, respectivamente, 50,0% e 55,4% do total. A concentração não é anomalia, mas expressão da própria distribuição desigual da população e da pobreza no território rondoniense. Ela remete ao que Maciel (2013, p. 74) descreve como o duplo caráter das desigualdades brasileiras, que se reproduzem tanto entre as regiões quanto no interior de cada uma delas, de modo que a capital concentra simultaneamente a maior massa de beneficiários e as maiores carências.
+A distribuição territorial dos recursos completa o quadro da mediação econômica. A Tabela 2 acompanha, ano a ano, a parcela do valor real transferido que se concentra nos maiores municípios do Estado.
+
+**Tabela 2 — Concentração territorial da transferência de renda federal em Rondônia (2019–2025, em % do valor real transferido no Estado)**
+
+| Ano | Porto Velho | Cinco maiores municípios | Dez maiores municípios |
+|---|---|---|---|
+| 2019 | 32,8 | 50,0 | 63,3 |
+| 2020 | 31,9 | 49,7 | 63,2 |
+| 2021 | 30,9 | 50,2 | 63,3 |
+| 2022 | 36,4 | 53,7 | 66,0 |
+| 2023 | 37,0 | 55,3 | 67,8 |
+| 2024 | 35,3 | 55,4 | 68,8 |
+| 2025 | 38,0 | 57,8 | 70,9 |
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: a composição dos cinco e dos dez maiores é recalculada em cada exercício, de modo que a série acompanha a concentração e não um conjunto fixo de municípios. A tabela completa dos 52 municípios consta do Apêndice A.
+
+A concentração não apenas é alta, como aumenta em todos os cortes. Porto Velho passa de 32,8% para 38,0% do valor transferido no Estado, os cinco maiores municípios de 50,0% para 57,8% e os dez maiores de 63,3% para 70,9%. O movimento é contínuo a partir de 2022 e coincide, no tempo, com a elevação do benefício examinada acima.
+
+Há aqui uma articulação que o dado agregado não mostra. A mesma inflexão que elevou o valor por família tornou a distribuição territorial mais desigual, porque o benefício maior incidiu sobre uma base de beneficiários já concentrada nos municípios de maior porte. A política ampliou a proteção sem redistribuí-la no território, e a expansão do gasto reproduziu, em escala maior, a geografia da pobreza que encontrou.
+
+Essa concentração não é anomalia, mas expressão da própria distribuição desigual da população e da pobreza no território rondoniense. Ela remete ao que Maciel (2013, p. 74) descreve como o duplo caráter das desigualdades brasileiras, que se reproduzem tanto entre as regiões quanto no interior de cada uma delas, de modo que a capital concentra simultaneamente a maior massa de beneficiários e as maiores carências.
+
+O Gráfico 3 desce ao detalhe municipal e mostra que o movimento não é uniforme entre os maiores.
+
+**Gráfico 3 — Participação dos dez maiores municípios no valor real transferido pela política federal de transferência de renda em Rondônia (2019 e 2025)**
+
+![Participação dos dez maiores municípios de Rondônia no valor real transferido pela política federal de transferência de renda, comparando 2019 e 2025](../Dados%20pesquisa/graficos_bf/10_concentracao_municipios.png)
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O contraste interno ao grupo é instrutivo. Ji-Paraná mais que dobra sua participação, de 2,7% para 5,6%, e Ariquemes e Cacoal também avançam. Em sentido inverso, Candeias do Jamari recua de 4,0% para 2,8%, Vilhena de 4,0% para 3,6% e Guajará-Mirim de 4,6% para 4,3%. Não se trata, portanto, de um deslocamento geral rumo à capital, mas de uma recomposição em que alguns polos regionais ganham peso enquanto outros municípios, inclusive alguns de forte presença do programa em 2019, perdem posição relativa.
 
 Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica dessa relação, tomaram-se, nos 52 municípios rondonienses, a cobertura da transferência de renda, medida em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, medida pela proporção de matrículas em jornada integral na educação básica, segundo os microdados do Censo Escolar de 2025. Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial do PEI, a ser precisada quando incorporados os dados de investimento da Secretaria de Estado da Educação. A relação entre as duas grandezas está representada no Gráfico 2.
 
-**Gráfico 2 — Cobertura da transferência de renda e oferta de educação em tempo integral nos municípios de Rondônia (2025)**
+**Gráfico 4 — Cobertura da transferência de renda e oferta de educação em tempo integral nos municípios de Rondônia (2025)**
 
 ![Dispersão entre a cobertura do Bolsa Família por mil habitantes e a proporção de matrículas em tempo integral nos 52 municípios de Rondônia em 2025](../dispersao_integral_bf_ro.png)
 
@@ -75,7 +137,7 @@ A verificação revelou, contudo, algo que a mera soma dos empenhos ocultava. O 
 
 A distinção não é um refinamento técnico, mas uma exigência analítica. Tomar as duas naturezas como uma só equivale a imputar ao programa o custeio ordinário da escola pública, superestimando o esforço específico do Estado na política que se examina. Por essa razão, adota-se como medida principal o gasto específico do programa, e apresenta-se a leitura ampla como referência complementar, na Tabela 1 e no Gráfico 3.
 
-**Tabela 1 — Investimento no Programa de Educação Integral em Rondônia, por natureza do dispêndio (2019–2025, em R$ de dezembro de 2025)**
+**Tabela 3 — Investimento no Programa de Educação Integral em Rondônia, por natureza do dispêndio (2019–2025, em R$ de dezembro de 2025)**
 
 | Exercício | Gasto específico do programa | Repasse ordinário às escolas | Total | Gasto específico / total empenhado pela SEDUC |
 |---|---|---|---|---|
@@ -89,7 +151,7 @@ A distinção não é um refinamento técnico, mas uma exigência analítica. To
 
 Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-**Gráfico 3 — Composição do investimento no Programa de Educação Integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
+**Gráfico 5 — Composição do investimento no Programa de Educação Integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
 
 ![Composição do gasto com o Programa de Educação Integral em Rondônia entre 2019 e 2025, distinguindo o gasto específico do programa do repasse ordinário às escolas participantes](../Dados%20pesquisa/graficos_pei/composicao_gasto_pei_2019_2025.png)
 
@@ -99,7 +161,7 @@ O primeiro traço a reter é a ordem de grandeza. Em nenhum exercício do perío
 
 O segundo traço é o movimento. Entre 2019 e 2023 o investimento específico mantém-se num patamar relativamente estável, entre R$ 9,90 milhões e R$ 13,98 milhões, com máximo em 2022. A partir de 2024 esse patamar se rompe: o gasto cai para R$ 10,79 milhões e, em 2025, para R$ 6,75 milhões, retração real de 47,1% em relação a 2023. Em valores constantes, o Estado destinou ao programa, no último exercício examinado, cerca de dois terços do que lhe destinava em 2019, quando a educação em tempo integral ainda constituía experiência restrita ao Ensino Médio sob a Lei Complementar nº 940, de 10 de abril de 2017. A participação no orçamento da Secretaria declina de modo mais contínuo, de 0,50% em 2019 para 0,21% em 2025.
 
-O terceiro traço é a inversão de composição que o Gráfico 3 evidencia. Enquanto o gasto específico recua, o repasse ordinário às escolas do programa cresce de R$ 1,70 milhão para R$ 10,69 milhões, movimento coerente com a ampliação do número de unidades participantes. A proporção entre os dois se inverte por completo: em 2019 o gasto próprio respondia por 85,3% do total identificado, ao passo que em 2025 é o repasse ordinário que responde por 61,3%. No último exercício, portanto, o Estado transfere às escolas do programa mais recursos a título de custeio comum da rede do que investe no que o programa tem de próprio.
+O terceiro traço é a inversão de composição que o Gráfico 5 evidencia. Enquanto o gasto específico recua, o repasse ordinário às escolas do programa cresce de R$ 1,70 milhão para R$ 10,69 milhões, movimento coerente com a ampliação do número de unidades participantes. A proporção entre os dois se inverte por completo: em 2019 o gasto próprio respondia por 85,3% do total identificado, ao passo que em 2025 é o repasse ordinário que responde por 61,3%. No último exercício, portanto, o Estado transfere às escolas do programa mais recursos a título de custeio comum da rede do que investe no que o programa tem de próprio.
 
 O total, tomado sem distinção de natureza, oscilaria entre R$ 17 milhões e R$ 23 milhões e sugeriria uma trajetória de suave declínio. É essa aparência que a decomposição desfaz: o que sustenta o agregado nos últimos exercícios não é o investimento no programa, mas o custeio ordinário de uma rede que se ampliou.
 

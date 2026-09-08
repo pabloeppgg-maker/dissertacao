@@ -33,7 +33,7 @@ DADOS = os.path.join(PROJ, "Dados pesquisa")
 DEST = os.path.join(DADOS, "graficos_bf")
 os.makedirs(DEST, exist_ok=True)
 
-AZUL, LARANJA = "#2a78d6", "#eb6834"
+AZUL, LARANJA, VERDE = "#2a78d6", "#eb6834", "#1baf7a"
 TINTA, TINTA2, MUTED = "#0b0b0b", "#52514e", "#898781"
 GRID, EIXO = "#e1e0d9", "#c3c2b7"
 
@@ -71,43 +71,52 @@ def eixos_limpos(ax):
 
 
 def grafico_a(sintese):
+    """Decomposicao do crescimento: total = cobertura x valor por familia.
+
+    Tudo indexado a 2019 = 100, o que poe as tres series no MESMO eixo (um
+    eixo duplo tornaria a inclinacao relativa um artefato das escalas) e deixa
+    ver o que o Grafico 1, em reais e mensal, nao mostra: o gasto cresce muito
+    mais pelo valor unitario do que pela cobertura.
+    """
     anos = sintese["ano"].tolist()
-    familias = (sintese["familias_media_mes"] / 1000).tolist()
-    medio = sintese["valor_medio_real"].tolist()
+    base = sintese[sintese.ano == 2019].iloc[0]
+    series = [
+        ("Valor real total", AZUL,
+         (100 * sintese["valor_real_ano"] / base["valor_real_ano"]).tolist()),
+        ("Valor médio por família", LARANJA,
+         (100 * sintese["valor_medio_real"] / base["valor_medio_real"]).tolist()),
+        ("Famílias atendidas", VERDE,
+         (100 * sintese["familias_media_mes"] / base["familias_media_mes"]).tolist()),
+    ]
 
-    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(8.6, 6.4), dpi=300, sharex=True)
+    fig, ax = plt.subplots(figsize=(8.6, 5.0), dpi=300)
     fig.patch.set_facecolor("white")
+    eixos_limpos(ax)
 
-    for ax, valores, cor, titulo, fmt in (
-        (ax1, familias, AZUL,
-         "Famílias atendidas por mês (mil)", "%.1f"),
-        (ax2, medio, LARANJA,
-         "Valor médio real por família (R$ de dezembro de 2025)", "%.0f"),
-    ):
-        eixos_limpos(ax)
-        ax.plot(anos, valores, color=cor, linewidth=2, zorder=3)
-        ax.scatter(anos, valores, s=34, color=cor, zorder=4,
+    ax.axhline(100, color=EIXO, linewidth=1, zorder=2)
+    ax.axvspan(LACUNA[0] - 0.5, LACUNA[1] + 0.5, color=MUTED, alpha=0.10, zorder=1)
+
+    for nome, cor, valores in series:
+        ax.plot(anos, valores, color=cor, linewidth=2, zorder=3, label=nome)
+        ax.scatter(anos, valores, s=30, color=cor, zorder=4,
                    edgecolor="white", linewidth=1.4)
-        ax.set_title(titulo, fontsize=10.5, color=TINTA, loc="left", pad=8)
-        # Rótulo direto só nos pontos que sustentam a leitura: extremos e inflexão.
-        for x, y in zip(anos, valores):
-            if x in (2019, 2022, 2023, 2025):
-                ax.annotate(virgula(fmt % y), (x, y), textcoords="offset points",
-                            xytext=(0, 9), ha="center", fontsize=8.5, color=TINTA2)
-        ax.margins(y=0.22)
+        # Rotulo direto no fim de cada linha: alem de dispensar a busca na
+        # legenda, e' o "relief" que o validador exige para o verde, cujo
+        # contraste contra o fundo claro fica abaixo de 3:1.
+        ax.annotate(" %s (%s)" % (nome, virgula("%.0f" % valores[-1])),
+                    (anos[-1], valores[-1]), textcoords="offset points",
+                    xytext=(6, 0), va="center", fontsize=9, color=TINTA2)
 
-    # A lacuna do Auxílio Emergencial marcada nos dois painéis.
-    for ax in (ax1, ax2):
-        ax.axvspan(LACUNA[0] - 0.5, LACUNA[1] + 0.5, color=MUTED, alpha=0.10, zorder=1)
-    ax2.annotate("Auxílio Emergencial:\ndado subestima a transferência",
-                 xy=(2020.5, ax2.get_ylim()[1]), xytext=(0, -6),
-                 textcoords="offset points", ha="center", va="top",
-                 fontsize=8, color=MUTED)
+    ax.annotate("Auxílio Emergencial:\ndado subestima a transferência",
+                xy=(2020.5, 560), ha="center", va="center",
+                fontsize=8, color=MUTED)
 
-    ax2.set_xticks(anos)
-    ax2.xaxis.set_major_formatter(FuncFormatter(lambda v, _: "%d" % v))
+    ax.set_xticks(anos)
+    ax.set_xlim(2018.85, 2026.9)
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: "%d" % v))
+    ax.set_ylabel("Índice: 2019 = 100", fontsize=9.5, color=TINTA2, labelpad=8)
     fig.tight_layout()
-    saida = os.path.join(DEST, "09_cobertura_e_valor_medio_real.png")
+    saida = os.path.join(DEST, "09_indice_cobertura_e_valor.png")
     fig.savefig(saida, facecolor="white", bbox_inches="tight")
     plt.close(fig)
     return saida

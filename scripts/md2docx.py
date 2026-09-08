@@ -78,6 +78,7 @@ FILES = [
     ("capitulos/05-percurso-metodologico.md", True),
     ("capitulos/06-resultados.md", True),
     ("REFERENCIAS.md", False),
+    ("APENDICES.md", True),
 ]
 
 LARGURA_IMG = Cm(15.5)   # área útil com margens ABNT (esq. 3 cm, dir. 2 cm)
@@ -622,7 +623,7 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             centered_bold(s, estilo="Legenda-Tabela")
         elif re.match(r"^\*\*(Quadro|Gráfico|Figura)\b", s):
             centered_bold(s, estilo="Legenda-Ilustracao")
-        elif s.startswith("Fonte:") or s.startswith("Legenda:"):
+        elif s.startswith(("Fonte:", "Legenda:", "Nota:")):
             small_caption(s)
         else:
             fi = False if rel == "REFERENCIAS.md" else True
