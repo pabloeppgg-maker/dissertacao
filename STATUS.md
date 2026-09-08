@@ -6,7 +6,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
-**.docx de conferência:** `dissertacao_para_conferencia_2026-09-08.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **PENDENTE (áudios de 07/09/2026):** ele rejeitou o sumário automático ("não vai acertar nunca") e quer sumário **manual**, no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): tabela de três colunas, número | título com pontilhado | página.
+**.docx de conferência:** `dissertacao_para_conferencia_2026-09-08.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
 
 **Pasta de dados:** `dados pesquisa/` (criada em 23/07/2026) — dados reais dos 52 municípios de RO que destravam o Cap. 6. Nunca usar dado simulado como real.
 
@@ -54,6 +54,7 @@ Arquivos em `orientações/`: bilhete (`orientações professor maciel 01-09.txt
 Transcrição automática: conferir no áudio antes de citar como fala literal dele.
 
 **✔ APLICADO em 08/09/2026:**
+- **Sumário manual**, no formato do modelo dele, com as páginas apuradas no Word (ver a nota do `.docx` de conferência, acima).
 - **Renumeração:** 5.4 → **6.1**, com cascata no Cap. 6 (6.1→6.2, 6.2→6.3, 6.3→6.4). Continuam sete seções.
   Remissões órfãs corrigidas nos Caps. 1, 5 e 6 (o "conforme anunciado no percurso metodológico" virou "na seção anterior").
 - **Títulos:** 5.2 → "A abordagem histórico-crítica"; 5.3 → "Procedimentos técnicos de investigação" (a forma que ele
@@ -67,7 +68,6 @@ Transcrição automática: conferir no áudio antes de citar como fala literal d
 - **Pré-textuais** completados a partir do `dissertacao_revisada_v3.docx` (edições do autor de 07/09, ver acima).
 
 **⬜ PENDENTE dos mesmos áudios:**
-- **Sumário manual** no lugar do campo do Word (ver nota do `.docx` de conferência, acima).
 - **Substituir o termo "desenho"** — "não é um termo apropriado para esse tipo de coisa, depois eu vou dizer porquê".
   Ele já deu a troca no título do Cap. 4 ("natureza institucional"), mas **não deu o critério geral**. A palavra
   permanece em 42 pontos (27 só no Cap. 6), entre eles os títulos 4.1.2, 4.3, 6.3.1 e 6.3.2. **Não mexer antes de ele explicar.**
