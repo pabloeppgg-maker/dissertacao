@@ -28,8 +28,6 @@ CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qual
 
 CHAGAS, Marcos Antonio Macedo das. CIEPs: referência de educação integral em meio às ações neoliberais. Educação em Revista, Marília, v. 24, e023012, 2023. DOI: 10.36311/2236-5192.2023.v24.e023012.
 
-COELHO, Lígia Martha C. da Costa (org.). Educação integral em tempo integral: estudos e experiências em processo. Petrópolis: DP et Alii, 2009.
-
 CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliberalismo, biopolítica e renda universal. Revista Katálysis, Florianópolis, v. 22, n. 1, p. 151-160, jan./abr. 2019.
 
 CRESWELL, John W. Projeto de pesquisa: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
@@ -93,8 +91,6 @@ MESSA, Elaine Cristina Panini; BAIOCCHI, Juliana Cristina Chaves Buldrin; NUNES,
 MINAYO, Maria Cecília de Souza (org.). Pesquisa social: teoria, método e criatividade. 21. ed. Petrópolis: Vozes, 2002.
 
 MINAYO, Maria Cecília de Souza; ASSIS, Simone Gonçalves de; SOUZA, Edinilsa Ramos de (org.). Avaliação por triangulação de métodos: abordagem de programas sociais. Rio de Janeiro: Editora Fiocruz, 2010.
-
-MOLL, Jaqueline (org.). Caminhos da educação integral no Brasil: direito a outros tempos e espaços educativos. Porto Alegre: Penso, 2012.
 
 MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. Ciência & Saúde Coletiva, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
 
