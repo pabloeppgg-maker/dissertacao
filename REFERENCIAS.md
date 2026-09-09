@@ -1,5 +1,7 @@
 # Referências
 
+BARCELOS, Renata Gerhardt de; MOLL, Jaqueline. Educação integral e democracia: contextos, referências e conceitos em um campo em disputas. Revista da FAEEBA: Educação e Contemporaneidade, Salvador, v. 32, n. 70, p. 17-31, abr./jun. 2023.
+
 BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de Bem-Estar Social e o neoliberalismo: uma reflexão sobre a ruptura da evolução dos direitos humanos e do processo de (des)mercadorização das sociedades capitalistas. Revista Direitos Humanos e Democracia, Ijuí, v. 12, n. 23, p. 1-16, jan./jun. 2024.
 
 BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. Revista Marx e o Marxismo, Niterói, v. 11, n. 21, p. 79-93, jul./dez. 2023.
@@ -21,6 +23,8 @@ CARVALHO, Francisco Roberto da Silva de. Educação integral no município de Ar
 CAVALIERE, Ana Maria. Tempo de escola e qualidade na educação pública. Educação & Sociedade, Campinas, v. 28, n. 100, p. 1015-1035, out. 2007.
 
 CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qualitativa: enfoques epistemológicos e metodológicos. 4. ed. Petrópolis: Vozes, 2014. p. 295-316.
+
+CHAGAS, Marcos Antonio Macedo das. CIEPs: referência de educação integral em meio às ações neoliberais. Educação em Revista, Marília, v. 24, e023012, 2023. DOI: 10.36311/2236-5192.2023.v24.e023012.
 
 COELHO, Lígia Martha C. da Costa (org.). Educação integral em tempo integral: estudos e experiências em processo. Petrópolis: DP et Alii, 2009.
 
@@ -70,6 +74,8 @@ MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica:
 
 MANACORDA, Mario Alighiero. Marx e a pedagogia moderna. 2. ed. Campinas: Alínea, 2007.
 
+MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. Revista de Estudos Interdisciplinares, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
+
 MARTINS, Marcos Francisco. Gramsci, educação e escola unitária. Educação e Pesquisa, São Paulo, v. 47, e226099, 2021. DOI: 10.1590/S1678-4634202147226099.
 
 MARX, Karl. Contribuição à crítica da economia política. Tradução de Florestan Fernandes. 2. ed. São Paulo: Expressão Popular, 2008.
@@ -89,6 +95,10 @@ MOLL, Jaqueline (org.). Caminhos da educação integral no Brasil: direito a out
 MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. Ciência & Saúde Coletiva, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
 
 MUSIAU, Paulo Malicka. Escola do Novo Tempo: o ensino de período integral no estado de Rondônia, uma parceria público-privada (de 2017 a 2022). 2025. Tese (Doutorado em Educação) — Universidade do Vale do Rio dos Sinos (Unisinos), São Leopoldo, 2025.
+
+MOURA, Dante Henrique; LIMA FILHO, Domingos Leite; SILVA, Mônica Ribeiro. Politecnia e formação integrada: confrontos conceituais, projetos políticos e contradições históricas da educação brasileira. Revista Brasileira de Educação, Rio de Janeiro, v. 20, n. 63, p. 1057-1080, out./dez. 2015. DOI: 10.1590/S1413-24782015206313.
+
+NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para além da formação politécnica. Revista Brasileira de Educação, Rio de Janeiro, v. 12, n. 34, p. 137-151, jan./abr. 2007.
 
 NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011.
 
