@@ -20,6 +20,8 @@ BUCCI, Maria Paula Dallari. Fundamentos para uma teoria jurídica das políticas
 
 CARVALHO, Francisco Roberto da Silva de. Educação integral no município de Ariquemes: uma leitura curricular do Programa Escola do Novo Tempo — Ensino Médio em Tempo Integral. 2018. Dissertação (Mestrado em Educação) — Universidade Federal de Rondônia, Porto Velho, 2018.
 
+CAVALIERE, Ana Maria. Anísio Teixeira e a educação integral. Paidéia, Ribeirão Preto, v. 20, n. 46, p. 249-259, maio/ago. 2010. DOI: 10.1590/S0103-863X2010000200012.
+
 CAVALIERE, Ana Maria. Tempo de escola e qualidade na educação pública. Educação & Sociedade, Campinas, v. 28, n. 100, p. 1015-1035, out. 2007.
 
 CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qualitativa: enfoques epistemológicos e metodológicos. 4. ed. Petrópolis: Vozes, 2014. p. 295-316.
@@ -49,6 +51,8 @@ GRAMSCI, Antonio. Concepção dialética da história. Rio de Janeiro: Civiliza�
 GRAMSCI, Antonio. Os intelectuais e a organização da cultura. Rio de Janeiro: Civilização Brasileira, 1982.
 
 GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. In: DENZIN, Norman K.; LINCOLN, Yvonna S. (ed.). Handbook of qualitative research. Thousand Oaks: Sage, 1994. p. 105-117.
+
+GUIMARÃES, Keila Roberta Cavalheiro; SOUZA, Maria de Fátima Matos de. Educação integral em tempo integral no Brasil: algumas lições do passado refletidas no presente. Revista Exitus, Santarém, v. 8, n. 3, p. 143-169, set./dez. 2018.
 
 HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalismo. Lua Nova, São Paulo, n. 58, p. 193-223, 2003.
 
@@ -105,6 +109,8 @@ NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expre
 NUSSBAUM, Martha C. Creating capabilities: the human development approach. Cambridge: Harvard University Press, 2011.
 
 OCCHI, Bruno et al. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. Anais [...]. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15.
+
+PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a construção dos Centros Educacionais Unificados em São Paulo. Psicologia Política, São Paulo, v. 11, n. 22, p. 329-343, jul./dez. 2011.
 
 PEREIRA, Potyara A. P. Necessidades humanas: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
 
