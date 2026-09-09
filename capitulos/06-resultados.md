@@ -167,7 +167,55 @@ O total, tomado sem distinção de natureza, oscilaria entre R$ 17 milhões e R$
 
 Reencontra-se aqui a advertência já formulada nesta mediação. O dado agregado, tomado isoladamente, indicaria continuidade do esforço estatal; recolocado em seu movimento e decomposto segundo a natureza do dispêndio, revela o oposto. Vale a lição de que na perspectiva dialética a quantidade é uma qualidade, e o número só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82). A totalidade, neste caso, é o descompasso entre a trajetória normativa do programa e sua trajetória orçamentária.
 
-Esse descompasso se completa quando se examina a origem dos recursos. Em 2019 e 2020, a parcela do custeio identificável como transferência federal vinculada, oriunda do Programa de Fomento às Escolas de Ensino Médio em Tempo Integral, respondia por 71,7% e 63,2% do gasto, respectivamente. Essa participação declina para 42,5% em 2023, 17,0% em 2024 e 11,9% em 2025. Nos exercícios de 2021 e 2022, o detalhamento da fonte não é informado nos registros publicados, razão pela qual não se computa participação federal nesses anos, o que constitui omissão do dado e não ausência de recurso.
+Esse descompasso se completa quando se examina a origem dos recursos. O portal publica, em cada nota, o código da fonte, o que permite distinguir o que veio da União do que veio do tesouro estadual. A classificação adotada é deliberadamente conservadora: considera federal apenas o que o código identifica sem ambiguidade, isto é, as transferências do FNDE e os convênios com especificação informada.
+
+**Tabela 4 — Origem do gasto próprio com o Programa de Educação Integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
+
+| Exercício | Federal | Estadual | Sem detalhamento | Total | Federal (%) |
+|---|---|---|---|---|---|
+| 2019 | R$ 9,68 milhões | R$ 0,16 milhão | R$ 0,06 milhão | R$ 9,90 milhões | 97,8 |
+| 2020 | R$ 11,56 milhões | R$ 0,10 milhão | R$ 0,04 milhão | R$ 11,70 milhões | 98,8 |
+| 2021 | R$ 3,36 milhões | R$ 0,71 milhão | R$ 8,85 milhões | R$ 12,93 milhões | 26,0 |
+| 2022 | — | R$ 4,99 milhões | R$ 8,99 milhões | R$ 13,98 milhões | 0,0 |
+| 2023 | R$ 8,02 milhões | R$ 4,74 milhões | — | R$ 12,76 milhões | 62,9 |
+| 2024 | R$ 3,38 milhões | R$ 6,13 milhões | R$ 1,28 milhão | R$ 10,79 milhões | 31,4 |
+| 2025 | R$ 2,14 milhões | R$ 4,61 milhões | — | R$ 6,75 milhões | 31,7 |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: a coluna “sem detalhamento” reúne as notas cujo código de fonte é genérico e não informa a especificação, de modo que a origem não é decidível pelo dado publicado. Ela é exibida, e não suprimida, porque em 2021 e 2022 responde por cerca de dois terços do gasto e impede afirmar o que ocorreu com o financiamento federal justamente naqueles anos.
+
+**Gráfico 6 — Composição do gasto próprio com o Programa de Educação Integral segundo a origem da fonte (2019–2025, em R$ de dezembro de 2025)**
+
+![Composição do gasto próprio com o Programa de Educação Integral em Rondônia entre 2019 e 2025, segundo a origem federal, estadual ou não detalhada da fonte de recurso](../Dados%20pesquisa/graficos_pei/origem_fonte_pei.png)
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O que a decomposição revela é uma substituição de fonte dentro de um total que encolhe. Em 2019 e 2020, o gasto próprio do programa era quase inteiramente federal, com 97,8% e 98,8% de participação. A partir de 2023, quando o detalhamento volta a ser informado, a participação federal cai para 62,9% e, em seguida, para 31,4% e 31,7%. O tesouro estadual passa a responder pela maior parte do custeio.
+
+A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte estadual cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 9,68 milhões para R$ 2,14 milhões. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
+
+Convém explicitar o limite do dado. Nos exercícios de 2021 e 2022, o código genérico impede decidir a origem de cerca de dois terços do gasto, o que torna impossível afirmar em que momento exato se deu a retirada federal. A tabela registra essa indeterminação em coluna própria, em vez de distribuí-la entre as duas origens conhecidas, procedimento que produziria uma série aparentemente completa ao preço de uma imputação sem respaldo no dado.
+
+Resta justificar a confiança no procedimento que identificou esse gasto. Como o programa não dispõe de ação orçamentária própria a partir de 2024, sua identificação depende de um classificador aplicado ao histórico das notas de empenho, e um classificador precisa ser aferido. Sorteou-se, para isso, uma amostra estratificada de 260 históricos distintos, julgados um a um.
+
+**Tabela 5 — Amostra estratificada de validação do classificador do gasto com o Programa de Educação Integral**
+
+| Estrato | Descrição | Históricos no estrato | Sorteados | Confirmados como gasto do programa | Repasse ordinário | Não é gasto do programa | Duvidosos |
+|---|---|---|---|---|---|---|---|
+| P_alto | Classificados como programa, maior valor | 118 | 60 | 45 | 5 | 2 | 8 |
+| P_med | Classificados como programa, valor médio | 472 | 50 | 4 | 42 | — | 4 |
+| P_baixo | Classificados como programa, menor valor | 590 | 40 | 6 | 29 | 1 | 4 |
+| N_susp | Não classificados, com termo correlato ao programa | 571 | 70 | 3 | 1 | 65 | 1 |
+| N_resto | Demais não classificados | 42.794 | 40 | — | — | 40 | — |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO).
+
+Nota: a unidade amostral é o histórico distinto, e não a nota individual, porque a decisão de classificação depende apenas do texto e do projeto-atividade. Os estratos P aferem a precisão do classificador; os estratos N são necessários para o recall, já que um falso negativo só pode aparecer entre os registros não classificados.
+
+O desenho da amostra merece registro. Ela não é aleatória simples sobre o conjunto dos empenhos, o que concentraria os sorteios nos registros irrelevantes e diria pouco sobre os casos difíceis. A estratificação por valor, no lado dos classificados, e a criação de um estrato de suspeitos, no lado dos não classificados, dirigem o esforço de julgamento para onde os erros efetivamente moram. O estrato N_susp é o que permite afirmar algo sobre o que o classificador possa ter deixado de fora: dos 70 registros sorteados entre os não classificados que continham termo correlato ao programa, 65 confirmaram-se corretamente excluídos.
+
+Aplicados os pesos dos estratos, a precisão estimada é de 91,9%, com intervalo de confiança de 95% entre 86,9% e 96,0%, e o furo medido é de 3,9%. A distinção entre gasto próprio e repasse ordinário, que sustenta a Tabela 3, apresenta 96,3% de concordância por valor. São margens que não comprometem a leitura das ordens de grandeza aqui discutidas, e que ficam registradas para que o leitor as considere.
 
 Quatro movimentos, portanto, convergem no mesmo biênio. O programa é institucionalizado e ampliado pela Lei Complementar nº 1.214, de 21 de dezembro de 2023, que o estende aos Anos Finais do Ensino Fundamental. O incentivo federal que o sustentara em sua origem se retrai, e o Estado assume a maior parte do custeio, inclusive da gratificação de incentivo, nos termos dos artigos 19 a 22 da mesma lei. O gasto específico, em valores reais, cai 47,1% entre a promulgação da lei e o último exercício examinado. E o programa deixa de dispor de ação orçamentária própria, de modo que o Estado amplia formalmente a política ao mesmo tempo em que perde a capacidade de demonstrar, na peça orçamentária, quanto nela investe.
 

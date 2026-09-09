@@ -182,3 +182,53 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ----------------------------------------------------------------- PEI ---
+# Mantido aqui por reaproveitar a paleta e os helpers de eixo; o dado vem de
+# tabelas_pei_cap6.py.
+
+def grafico_origem_pei():
+    """Origem do gasto proprio do PEI, empilhado por ano.
+
+    Empilhado, e nao linhas: a mensagem e' a SUBSTITUICAO da fonte dentro de um
+    total que encolhe. O cinza nao e' uma terceira categoria, e' ausencia de
+    informacao no dado publicado, e por isso nao recebe cor categorica.
+    """
+    d = pd.read_csv(os.path.join(DADOS, "pei_tabela_origem_fonte.csv"),
+                    sep=";", decimal=",", index_col=0)
+    anos = d.index.astype(int).tolist()
+    fed = (d["Federal"] / 1e6).tolist()
+    est = (d["Estadual"] / 1e6).tolist()
+    sem = (d["Sem detalhamento"] / 1e6).tolist()
+
+    fig, ax = plt.subplots(figsize=(8.6, 5.0), dpi=300)
+    fig.patch.set_facecolor("white")
+    eixos_limpos(ax)
+
+    L = 0.62
+    b1 = ax.bar(anos, fed, width=L, color=AZUL, zorder=3, label="Federal")
+    b2 = ax.bar(anos, est, width=L, bottom=fed, color=LARANJA, zorder=3,
+                label="Estadual")
+    b3 = ax.bar(anos, sem, width=L, bottom=[f + e for f, e in zip(fed, est)],
+                color="#d5d4cc", zorder=3, label="Sem detalhamento na fonte")
+    for barras in (b1, b2, b3):
+        for b in barras:
+            b.set_edgecolor("white"); b.set_linewidth(1.6)
+
+    for x, f, e, s in zip(anos, fed, est, sem):
+        total = f + e + s
+        ax.annotate(virgula("%.1f" % total), (x, total), textcoords="offset points",
+                    xytext=(0, 6), ha="center", fontsize=9, color=TINTA2)
+
+    ax.set_xticks(anos)
+    ax.set_ylabel("R$ milhões de dezembro de 2025", fontsize=9.5, color=TINTA2, labelpad=8)
+    ax.margins(y=0.16)
+    leg = ax.legend(frameon=False, fontsize=9, loc="upper right", ncols=3)
+    for t in leg.get_texts():
+        t.set_color(TINTA2)
+    fig.tight_layout()
+    saida = os.path.join(DADOS, "graficos_pei", "origem_fonte_pei.png")
+    fig.savefig(saida, facecolor="white", bbox_inches="tight")
+    plt.close(fig)
+    return saida
