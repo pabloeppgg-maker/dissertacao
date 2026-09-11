@@ -6,7 +6,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
-**.docx de conferência:** `dissertacao_para_conferencia_2026-09-08.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
+**.docx de conferência:** `dissertacao_para_conferencia_2026-09-11-rev3.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
 
 **Pasta de dados:** `dados pesquisa/` (criada em 23/07/2026) — dados reais dos 52 municípios de RO que destravam o Cap. 6. Nunca usar dado simulado como real.
 
@@ -71,12 +71,90 @@ Transcrição automática: conferir no áudio antes de citar como fala literal d
   federal de transferência de renda **pelo Bolsa Família** em Rondônia (2019–2025)".
 - **Pré-textuais** completados a partir do `dissertacao_revisada_v3.docx` (edições do autor de 07/09, ver acima).
 
+**✔ APLICADO em 11/09/2026 (preparação para a qualificação de 23/09):**
+- **Gráficos e tabelas da 6.2** ("os 6.1.1 e 6.1.2 têm que ter bastante gráficos e tabelas"): três gráficos novos gerados por `python graficos_cap6_qualificacao.py` a partir das tabelas já publicadas, sem número novo: **Gráfico 1** (volume real anual e famílias, dois painéis; `graficos_bf/11_volume_anual_e_familias.png`), **Gráfico 4** (série da concentração: Porto Velho, 5 e 10 maiores; `graficos_bf/12_concentracao_serie.png`) e **Gráfico 8** (gasto específico do PEI / total da SEDUC, com marca da LC 1.214/2023; `graficos_pei/participacao_pei_seduc.png`). A 6.2 ficou com **9 gráficos e 5 tabelas**. Os demais gráficos foram renumerados (antigos 1→2, 2→3, 3→5, 4→6, 5→7, 6→9) e as 13 remissões do texto acompanharam.
+- **Duas remissões erradas corrigidas** no Cap. 6 (numeração anterior à inclusão do lado BF): a dispersão era citada como "Gráfico 2" e a leitura ampla do PEI como "Tabela 1 e Gráfico 3"; agora Gráfico 6 e "Tabela 3 e Gráfico 7".
+- **Indicação dos itens pendentes do Cap. 6**, em texto visível (não mais em comentário), como ele pediu para a qualificação: **6.2.3** (confronto econômico BF × PEI: tabela comparativa e gráfico em índice), **6.5** (articulação das mediações) e **Cap. 7** (`capitulos/07-consideracoes-finais.md`, novo, já incluído no `md2docx.py` e no sumário). Cada um tem um parágrafo dizendo o que entrará ali, com a marca "a ser desenvolvida após a qualificação".
+- **Cap. 5:** delimitação do conceito de retorno social inserida logo após o problema (item 1 do `orientações/Plano operacional de revisão da dissertação.md`; os demais itens do plano ficaram para depois da qualificação ou para decisão dele, ver o parecer de 11/09).
+- **Conferido no `.docx` gerado:** Arial 12/11/10, margens 3-3-2-2, 11 imagens, 8 tabelas, subseções em caixa baixa, sumário manual repaginado (48 títulos).
+
+**✔ ACHADO NOVO em 11/09/2026 — a continuidade nominal Novo Tempo → PEI (`evidencia_pent_cap6.py`):**
+- A LC 1.214/2023 cria, no **art. 19**, a **GIEI** (Gratificação de Incentivo Educacional Integral). Essa sigla **não aparece em nenhum histórico de empenho** da UG 160001 em todo o recorte 2019–2025.
+- O que a SEDUC continua empenhando, mês a mês, é a gratificação do programa anterior: *"Gratificação do PENT, Programa Escola do Novo Tempo"*, **até a competência de outubro de 2025** (2025NE011100).
+- Peso no gasto específico (R$ dez/2025, mesma rotina de `serie_pei_deflacionada.py`, reproduz a coluna do núcleo da Tabela 3): **94,3% (2019), 98,3% (2020), 96,6% (2021), 83,2% (2022), 65,4% (2023), 90,0% (2024), 86,1% (2025)**. Notas distintas: 36 em 2024, 16 em 2025. PA migra de 2371 (100% até 2023) para 4039 (98,4% em 2025).
+- **Reuso literal de texto legal:** 10,7% das janelas de 12 palavras da LC 1.214/2023 aparecem na LC 940/2017, em 45 trechos contínuos. Os maiores: 76 palavras (art. 14 → art. 17, seleção de gestores), 67 e 55 (art. 4º → art. 11, **artigo de definições**), 43 e 29 (art. 8º → art. 8º).
+- **A LC 940/2017 nunca foi revogada.** O art. 33 da LC 1.214/2023 revoga apenas a **Lei nº 4.202/2017**. A lei de 2023 também não menciona o Novo Tempo em nenhum dispositivo, e nem ela, nem a LC 940, nem a Portaria 1.861/2024 nomeiam o ICE ou a Escola da Escolha.
+- **Limite da bibliografia:** Musiau (2025) fecha em 2022 e **não alcança o PEI**; Carvalho (2018) é anterior. Nenhuma fonte do acervo documenta a passagem Novo Tempo → PEI. A filiação é **demonstração própria da dissertação**, e 4.2.4 foi reancorado nesse sentido (antes atribuía a afirmação a `(Musiau, 2025)` sem página).
+- Escrito em 6.2.2 (4 parágrafos, no padrão dado → magnitude → interpretação → limite) e ajustado em 4.2.4. Saída em `Dados pesquisa/pei_continuidade_pent.csv`.
+
 **⬜ PENDENTE dos mesmos áudios:**
 - **Substituir o termo "desenho"** — "não é um termo apropriado para esse tipo de coisa, depois eu vou dizer porquê".
   Ele já deu a troca no título do Cap. 4 ("natureza institucional"), mas **não deu o critério geral**. A palavra
   permanece em 42 pontos (27 só no Cap. 6), entre eles os títulos 4.1.2, 4.3, 6.3.1 e 6.3.2. **Não mexer antes de ele explicar.**
 - **Mediações política e ideológica:** ele quer discutir as duas antes de fechar.
-- **Cap. 6 na qualificação:** indicar o conteúdo de cada item que não estiver escrito, em vez de escrevê-lo.
+- ~~**Cap. 6 na qualificação:** indicar o conteúdo de cada item que não estiver escrito, em vez de escrevê-lo.~~ ✔ feito em 11/09/2026 (6.2.3, 6.5 e Cap. 7).
+
+## ⚠️ Resposta da Gerência de Educação Integral (SEDUC/GEI) — 11/09/2026
+
+Em `Dados pesquisa/dados_educao_integral_seduc/`: PDF da thread do Gmail (resposta de Ivone Neta, GEI) e 4 anexos
+(`RESUMO EDUCAÇÃO INTEGRAL.pdf`, `IINFORMAÇÕES EDUCAÇÃO INTEGRAL RO.docx`, `SAERO 2025 PEI.xlsx`,
+`PENT-GRÁFICOS IDEB (2017-2023) E SAERO (2023-2024-2025)).xlsx`). Atende os itens 2, 3 e 6 do pedido via LAI;
+itens 1 (orçamento), 4 (RH) e 5 (indicadores) ficaram "aguardando devolutiva do setor".
+
+**O documento DESMENTE a premissa de sucessão adotada nos Caps. 4 e 6.** PENT e PEI **não** são o mesmo programa
+renomeado: são **dois programas que coexistem** sob a mesma Gerência.
+
+- **PENT** (Programa Escola do Novo Tempo, LC 940/2017): **Ensino Médio** em tempo integral. **Continua vigente e em operação.**
+- **PEI** (LC 1.214/2023): **Ensino Fundamental 6º ao 9º + Ensino Médio**.
+- **Projeto Guaporé** (Lei nº 4.202/2017): Educação Integral no **Ensino Fundamental 6º-9º**. **É esta a lei que a LC 1.214/2023 revogou** (art. 33), e não a do Novo Tempo. Carvalho (2018) já tratava do Guaporé (criado por volta de 2012/2013).
+- **ETI** (Lei federal nº 14.640/2023): programa federal de fomento, ao qual RO aderiu em 2023.
+- **Rede atual: 20 escolas, 5.407 estudantes.** 7 só PEI; 5 mistas (EF-PEI + EM-PENT); 8 só PENT. Lista com código INEP nas tabelas do `.docx`.
+
+**Consequência para o Cap. 6 (a resolver antes da versão final).** O dicionário de `regra_pei.py` trata `NOVO TEMPO|PENT`
+como marcador do PEI. Medido em R$ dez/2025, o que a Tabela 3 chama de "gasto específico do PEI" é, por histórico:
+
+| Ano | PENT/Novo Tempo | PEI explícito | sem nome de programa |
+|---|---|---|---|
+| 2019 | 94,3% | 0,0% | 4,6% |
+| 2020 | 98,3% | 0,0% | 1,4% |
+| 2021 | 96,6% | 0,0% | 3,3% |
+| 2022 | 83,2% | 0,0% | 16,8% |
+| 2023 | 65,4% | 0,7% | 33,9% |
+| 2024 | 90,0% | 1,5% | 8,5% |
+| 2025 | 86,1% | 0,9% | 12,8% |
+
+Ou seja, **a série é predominantemente PENT (Ensino Médio), não PEI**. A retração de 47,1% desde 2023 é, em sua maior
+parte, retração do **PENT**. Duas saídas possíveis, a decidir com o orientador: (a) manter as duas no agregado e
+**renomear** a série para "educação integral em tempo integral (PENT e PEI)", o que é coerente com o objeto declarado
+da dissertação; ou (b) tentar separar, o que o dado publicado **não permite**, já que o PEI é nomeado em menos de 2%
+do valor em qualquer exercício.
+
+**✔ APLICADO em 11/09/2026 — segmentação exposta, política tratada como uma só.** Decisão adotada: os dois
+programas são **momentos de uma única política estadual de educação integral**, porque é assim que a SEDUC os
+administra e porque o orçamento não os separa; a **segmentação fica visível** onde o dado permite.
+
+- **Cap. 4 (4.2.4) reescrito:** genealogia em **dois trilhos**. Ensino Médio → LC 940/2017 (PENT, **ainda vigente**);
+  Ensino Fundamental → Lei 4.202/2017 (Projeto Guaporé, **criado em 2012**, revogado em 2023). A LC 1.214/2023
+  intervém só no segundo trilho e cria sobreposição no Ensino Médio. Acrescentados a declaração da GEI (20 escolas,
+  5.407 estudantes, 13 municípios) e o declínio do Guaporé (20 escolas em 2013 → 9 em 2017, queda de 78% nas
+  matrículas, Carvalho, 2018, p. 101). **Citação corrigida:** Carvalho p. 15 → **p. 14** (o fólio impresso é o índice do arquivo menos 1).
+- **Cap. 6 (6.2.2):** título passa a "O investimento **na política estadual de educação integral**". Nova abertura
+  apresenta os dois programas e a **Tabela 3 (rede por programa)**. Todos os rótulos de medida convertidos de
+  "Programa de Educação Integral/PEI" para "política estadual de educação integral" (12 legendas, textos
+  alternativos e trechos de corpo).
+- **Nova Tabela 7:** gasto específico segundo o programa nomeado na nota. O fecho da subseção foi reescrito: sai a
+  leitura de "reinstitucionalização sob nova denominação" e a hipótese de "inércia administrativa" (ambas erradas);
+  entra a explicação correta, de que **o programa de 2017 não foi extinto**. Mantido o parágrafo de limite.
+- **Renumeração:** Tabela 3→4, 4→5, 5→6 no Cap. 6; Apêndice 6→**8**. Série final: Tabelas 1–7 no Cap. 6, Tabela 8 no Apêndice; Gráficos 1–9.
+- **6.3.2 (mediação política)** corrigido: a LC 1.214/2023 não renomeou o programa de 2017; revogou a lei do Guaporé.
+- **`regra_pei.py`:** docstring agora declara que a regra capta **os dois programas** e que **não serve como medida do PEI isolado**.
+- **`REFERENCIAS.md`:** entrada da resposta da GEI/SEDUC (11 set. 2026, via LAI).
+**Dados novos utilizáveis:** IDEB por escola PENT (2017, 2019, 2021, 2023) e SAERO 2023-2025 (LP e Matemática:
+proficiência média e distribuição por nível) por escola, mais o comparativo estadual. Abrem a possibilidade de
+indicadores educacionais no Cap. 6, hoje inexistentes. **Não conferidos um a um ainda.**
+
+**Link não aberto:** o `.docx` traz uma URL do Google Drive da GEI (item 5). Veio por e-mail e **não foi acessada** —
+confirmar com o autor antes de baixar qualquer coisa de lá.
 
 ## Capítulos
 
@@ -89,7 +167,7 @@ Transcrição automática: conferir no áudio antes de citar como fala literal d
 | 4 — Bolsa Família e Educação Integral | `capitulos/04-bolsa-familia-educacao-integral.md` | João Pablo | 🟩 **Reescrito em 08-09/09/2026** para atender aos quatro pedidos da revisão de 01/09. Estrutura de 4.2: 4.2.1 três experiências (Cavaliere 2010, Chagas 2023, Pacheco 2011, Guimarães e Souza 2018); 4.2.2 disputa conceitual, com a tipologia de quatro concepções de Cavaliere (2007) e Barcelos e Moll (2023); 4.2.3 politecnia (Saviani 2007, Nosella 2007, Moura, Lima Filho e Silva 2015); 4.2.4 do Projeto Burareiro ao PEI (Maciel et al. 2024); 4.2.5 e 4.3 reescritos para recolher o percurso. **Achado:** o conceito de sustentabilidade social, que organiza a dissertação, tem origem empírica no balanço do Burareiro (Maciel et al., 2024, p. 17). Título de 4.3 mudou para "duas políticas", evitando o termo "desenho" sem antecipar o critério dele |
 | 5 — Percurso Metodológico | `capitulos/05-percurso-metodologico.md` | João Pablo | 🟩 Rascunho + revisado (15/07/2026). **Reorganizado em 08/09/2026** pelos áudios: ficou com quatro seções (5.1 Pressupostos; 5.2 A abordagem histórico-crítica; 5.3 Procedimentos técnicos de investigação; 5.4 Limites do estudo e questões éticas). O antigo 5.4 (mediações) foi para 6.1 |
 | 6 — Resultados (mediações econômica/política/ideológica) | `capitulos/06-resultados.md` | João Pablo | 🟨 Em redação (23/07/2026): 6.1.1 (custo da transferência de renda, série consolidada BF+Auxílio Brasil, Gráfico 1), 6.2.1 (BF), 6.2.2 (PEI: PPP/ICE) e 6.3 (ideológica: BF=sobrevivência neoliberal/redistributivo; PEI=ideia contra-hegemônica capturada por desenho neoliberal) escritos. Citações diretas de Lowi (1972) e Lasswell (1984), sem apud. 6.2.2 e 6.3.2 corrigidos (23/07/2026) com as leis reais (LC 940/17, LC 1.214/23, Portaria 1.861/24): genealogia, PPP via art. 28, GIEI e jornada — [VERIFICAR NA LEI] resolvidos. **6.1.2 escrito em 10/08/2026** (investimento no PEI: fonte e validação do dado, Tabela 1, Gráfico 3, retração real de 71,7% desde 2021, retirada do custeio federal, desaparecimento da rubrica própria). **Renumerado em 08/09/2026** (áudios do orientador): o antigo 5.4 entrou como **6.1 Conceitos analíticos: as mediações** e tudo desceu um nível — a mediação econômica é 6.2, a política 6.3, a ideológica 6.4. Falta: **6.2.3** (confronto entre as duas políticas — desbloqueado, as duas séries estão em R$ dez/2025) e **6.5** (síntese). **Para a qualificação ele dispensou o Cap. 6 pronto:** basta indicar o que entra em cada item, mas 6.2.1 e 6.2.2 devem ter "bastante gráficos e tabelas". **6.2.1 ampliado em 08/09/2026:** Tabela 1 (síntese anual), Tabela 2 (concentração territorial), Gráfico 2 (decomposição indexada do crescimento) e Gráfico 3 (dez maiores municípios). O capítulo passou de 1 tabela e 3 gráficos para 3 tabelas e 5 gráficos, mais a Tabela 4 no Apêndice A com os 52 municípios |
-| 7 — Considerações Finais | *(a criar)* | João Pablo | ⬜ Pendente |
+| 7 — Considerações Finais | `capitulos/07-consideracoes-finais.md` | João Pablo | 🟨 Só a indicação de conteúdo para a qualificação (11/09/2026); redação após a banca |
 | — | `REFERENCIAS.md` | — | 🟨 ~48 entradas importadas |
 | — | `APENDICES.md` | João Pablo | 🟩 Apêndice A criado em 08/09/2026: Tabela 4 com os 52 municípios (famílias/mês e valor real em 2019 e 2025, variação e participação). Gerado a partir de `bf_tabela_municipios.csv` |
 

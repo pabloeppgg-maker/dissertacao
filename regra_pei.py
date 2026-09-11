@@ -1,5 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Regra única de classificação do gasto com o PEI nos empenhos da SEDUC/RO.
+"""Regra única de classificação do gasto com a educação integral nos empenhos da SEDUC/RO.
+
+ATENÇÃO AO ESCOPO (revisto em 11/09/2026). O dicionário capta DOIS programas que
+coexistem: o Programa Escola do Novo Tempo (PENT, LC 940/2017, Ensino Médio) e o
+Programa de Educação Integral (PEI, LC 1.214/2023, Fundamental Anos Finais e Médio).
+A Gerência de Educação Integral da SEDUC confirmou, em resposta de 11/09/2026, que
+ambos seguem vigentes e convivem nas mesmas escolas. A agregação é DELIBERADA: a
+política é administrada como uma só e o orçamento não separa os programas — o PENT
+responde por 65% a 98% do gasto nomeado, e o PEI por menos de 2% em qualquer
+exercício. Não usar esta regra como medida do PEI isoladamente.
 
 Centralizada aqui para que os scripts da série, do gráfico e da validação não
 divirjam. Três classes:

@@ -3,7 +3,7 @@
 
 # APÊNDICE A — Transferência de renda federal por município de Rondônia (2019 e 2025)
 
-**Tabela 6 — Famílias atendidas e valor real transferido pela política federal de transferência de renda nos 52 municípios de Rondônia (2019 e 2025, em R$ de dezembro de 2025)**
+**Tabela 8 — Famílias atendidas e valor real transferido pela política federal de transferência de renda nos 52 municípios de Rondônia (2019 e 2025, em R$ de dezembro de 2025)**
 
 | Município | Famílias/mês 2019 | R$ mil 2019 | Famílias/mês 2025 | R$ mil 2025 | Var. real (%) | Part. 2025 (%) |
 |---|---|---|---|---|---|---|

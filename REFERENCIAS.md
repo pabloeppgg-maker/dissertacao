@@ -116,6 +116,8 @@ RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa
 
 RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. Diário Oficial do Estado de Rondônia, Porto Velho, 21 dez. 2023.
 
+RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. Resposta à solicitação de acesso às informações e aos dados: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
+
 RONDÔNIA. Secretaria de Estado da Educação. Portaria nº 1.861, de 15 de fevereiro de 2024. Regulamenta o Programa de Educação Integral. Porto Velho: SEDUC, 2024.
 
 RONDÔNIA. Secretaria de Estado da Educação. Portaria nº 2.038, de 20 de fevereiro de 2024. Substitui o Anexo II da Portaria nº 1.861/2024/SEDUC. Porto Velho: SEDUC, 2024.

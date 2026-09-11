@@ -77,6 +77,7 @@ FILES = [
     ("capitulos/04-bolsa-familia-educacao-integral.md", True),
     ("capitulos/05-percurso-metodologico.md", True),
     ("capitulos/06-resultados.md", True),
+    ("capitulos/07-consideracoes-finais.md", True),
     ("REFERENCIAS.md", False),
     ("APENDICES.md", True),
 ]
