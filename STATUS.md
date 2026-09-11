@@ -6,7 +6,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
-**.docx de conferência:** `dissertacao_para_conferencia_2026-09-11-rev4.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
+**.docx de conferência:** `dissertacao_para_conferencia_2026-09-11-rev5.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
 
 **Pasta de dados:** `dados pesquisa/` (criada em 23/07/2026) — dados reais dos 52 municípios de RO que destravam o Cap. 6. Nunca usar dado simulado como real.
 
@@ -171,6 +171,33 @@ responde 403 a acesso automatizado) — **vale conferir as notas baixas manualme
 Tabela 11 no Apêndice; Gráficos 1–10.
 **Link não aberto:** o `.docx` traz uma URL do Google Drive da GEI (item 5). Veio por e-mail e **não foi acessada** —
 confirmar com o autor antes de baixar qualquer coisa de lá.
+
+## ⚠️ Evidência sobre a lógica privada no PEI atual (apurado em 11/09/2026)
+
+Pergunta: há evidência de que o **PEI de 2023** opera sob lógica privada? Resposta apurada: **para a fase de
+implantação sim, para o presente não.**
+
+**O que está documentado:**
+- Adesão ao Modelo Escola da Escolha decidida em reunião de 22/11/2016 com ICE e Instituto Sonho Grande (Musiau, 2025, p. 90).
+- **Dois empenhos de 2020** (PA 2371, o do programa) nomeiam o modelo: `2020NE00275` (R$ 76.324,51, hospedagem/alimentação/espaços) e `2020NE00270` (R$ 21.503,69, passagens), ambos para a **"Formação Introdutória — Modelo Escola da Escolha"** do Programa Escola do Novo Tempo. Total R$ 97,8 mil nominais. **Esta é a única evidência orçamentária direta em todo o recorte.**
+- A Portaria SEDUC 1.861/2024 mantém os componentes-assinatura do modelo: Projeto de Vida (11 menções), Protagonismo (15), Tutoria (4), Eletivas (6), Estudo Orientado, Guias de Aprendizagem, Acolhimento, Nivelamento.
+
+**O que NÃO existe:**
+- **Nenhum empenho de 2021 a 2025** nomeia Escola da Escolha, ICE, Corresponsabilidade, Sonho Grande, Natura ou Lemann. Verificado sobre 1,13 mi de registros (os 615 "instituto" são escolas e institutos de previdência; "Natura" casava com "flores naturais").
+- A **LC 1.214/2023 art. 28 apenas AUTORIZA** ("poderá se servir") parceria com "organizações da sociedade civil", sem nomear ninguém e sem provar que exista contrato.
+- A **resposta da GEI de 2026 não menciona nenhum parceiro privado** (zero ocorrências de ICE, Escola da Escolha, Sonho Grande, instituto, privado, sociedade civil). A única "parceria" citada é com a política **federal** (ETI).
+
+**Consequência, já aplicada ao texto:** a tese deixa de ser "um ente privado opera o PEI" e passa a ser a mais forte e
+defensável: **o modelo foi internalizado**. Os componentes migraram para a norma estadual, são executados por
+servidores e custeados pelo tesouro, e o formulador deixou de ser necessário. Isso aproxima o argumento do
+transformismo gramsciano melhor do que a tese da operação privada.
+
+## ✔ Suavização do grau de certeza (11/09/2026)
+
+Aplicado o critério do plano operacional (dado afirmativo, interpretação hedged), em 8 passagens do Cap. 6:
+- **6.3.2:** "no PEI um ente privado participa da concepção pedagógica" → "a educação integral rondoniense incorporou [...] um modelo elaborado fora do aparelho estatal", mais três parágrafos novos com a evidência de 2020 e seu limite.
+- **6.4.2, item 5 do plano operacional (feito):** "foi capturada por um desenho neoliberal" → "o conjunto das evidências permite compreender [...] como uma ideia contra-hegemônica reconfigurada por uma racionalidade neoliberal". **A categoria foi mantida, o grau de certeza baixou.**
+- **Indicadores:** saem os verbos causais. "a política não produziu a elevação" → "os índices não apresentaram elevação sustentada"; "a jornada ampliada produz diferença" → "as escolas apresentam resultados superiores"; "não tinha como sustentar" → "encontra dificuldade para sustentar"; "Esse resultado não surpreende [...] e a reforça" → "é compatível com a leitura [...] ainda que não a demonstre".
 
 ## Capítulos
 
