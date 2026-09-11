@@ -6,7 +6,7 @@ Painel de acompanhamento. Detalhes teóricos e regras fixas estão no `CLAUDE.md
 
 **Arquivo mestre:** os `.md` em `capitulos/` (decisão de 13/07/2026). Toda edição é feita neles; o `dissertacao_completa_cap2-5 (1).docx` fica como fonte histórica (não sincronizado automaticamente) e um `.docx` novo é gerado só na hora de entregar.
 
-**.docx de conferência:** `dissertacao_para_conferencia_2026-09-11-rev3.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
+**.docx de conferência:** `dissertacao_para_conferencia_2026-09-11-rev4.docx` (raiz) — gerado por `python scripts/md2docx.py` a partir dos `.md` (pré-textuais + Caps. 1–6 + Referências). **Formatação atualizada em 02/09/2026 conforme o orientador:** Arial 12 no corpo, 11 na citação longa, 10 na nota de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita); numeração no canto superior direito a partir da parte textual, contada desde a folha de rosto. Sumário e listas de ilustrações/tabelas são **campos do Word**: abrir, Ctrl+A e F9 para preencher os números de página. **Sumário MANUAL desde 08/09/2026** (ele rejeitou o campo TOC: "não vai acertar nunca"), no formato do modelo que enviou (`Elementos Pré-textuais - Antônio Lemos Régis 2026.pdf`, p. 24): número na margem, título recuado com pontilhado, página à direita; primária e secundária em negrito, terciária sem. As páginas ficam em `scripts/paginas-sumario.json` e são reapuradas por **`python scripts/paginar_sumario.py`** (gera o .docx, abre no Word, repagina, mede e regera). **Rodar esse script sempre que o texto mudar de tamanho.** O F9 no Word passou a valer só para as listas de ilustrações e tabelas.
 
 **Pasta de dados:** `dados pesquisa/` (criada em 23/07/2026) — dados reais dos 52 municípios de RO que destravam o Cap. 6. Nunca usar dado simulado como real.
 
@@ -149,10 +149,26 @@ administra e porque o orçamento não os separa; a **segmentação fica visível
 - **6.3.2 (mediação política)** corrigido: a LC 1.214/2023 não renomeou o programa de 2017; revogou a lei do Guaporé.
 - **`regra_pei.py`:** docstring agora declara que a regra capta **os dois programas** e que **não serve como medida do PEI isolado**.
 - **`REFERENCIAS.md`:** entrada da resposta da GEI/SEDUC (11 set. 2026, via LAI).
-**Dados novos utilizáveis:** IDEB por escola PENT (2017, 2019, 2021, 2023) e SAERO 2023-2025 (LP e Matemática:
-proficiência média e distribuição por nível) por escola, mais o comparativo estadual. Abrem a possibilidade de
-indicadores educacionais no Cap. 6, hoje inexistentes. **Não conferidos um a um ainda.**
+**✔ IDEB e SAERO conferidos e incorporados em 11/09/2026 (`indicadores_educacionais_cap6.py`).** Entraram em
+**6.4.2**, como crítica imanente: a LC 1.214/2023 declara no art. 1º que o programa visa "elevação dos índices de
+desempenho", então o texto pergunta o que a política realiza **segundo o critério que ela mesma escolheu**. Assim o
+dado fica subordinado à mediação ideológica, e não vira avaliação de impacto.
 
+- **Tabela 8 — IDEB do Ensino Médio (PENT), 2017–2023.** Base comparável de 9 escolas: 4,56 → 4,97 → 4,88. O ganho está na fase inicial; de 2019 a 2023 **5 das 9 recuam**.
+- **Tabela 9 e Gráfico 10 — SAERO do Ensino Médio, 2023–2025** (12 escolas comparáveis). Português 268,2 → 278,2 → 269,9 (ganha 10 em 2024, perde 8 em 2025). Matemática 265,9 → 263,9 → 265,8, praticamente parada. **Abaixo do básico em Matemática entre 40% e 44% nos três anos.**
+- **Tabela 10 — SAERO do 9º ano (PEI), 2025**, o lado do Ensino Fundamental: 12 escolas, 582 avaliados. Português 244,7 e Matemática 245,8, contra **234 da rede estadual** nas duas áreas. Superam a rede, mas **nenhuma das 12 alcança o padrão proficiente** e duas ficam abaixo do básico em Matemática.
+
+**Três armadilhas do dado bruto, tratadas no script:** (1) no IDEB o **0 não é nota, é ausência de divulgação** (em
+2021 não houve índice para 7 das 13 escolas); (2) em "Avaliados(%)" do SAERO as **unidades vêm misturadas** (0,93 e
+85 no mesmo campo); (3) a lista de escolas do IDEB é **histórica**, inclui Marechal Rondon/Vilhena (saiu do
+programa) e não inclui Lydia Johnson de Macedo/Porto Velho (entrou depois).
+
+**Conferência externa:** o IDEB 2023 de **5,8** da EEEMTI Professor Alejandro Yague Mayor (Ji-Paraná), o maior da
+série, confere com o divulgado publicamente. As demais escolas não puderam ser conferidas uma a uma (o QEdu
+responde 403 a acesso automatizado) — **vale conferir as notas baixas manualmente antes da versão final.**
+
+**Renumeração:** Tabelas 8, 9 e 10 novas no Cap. 6; Apêndice passou a **Tabela 11**. Série: Tabelas 1–10 no Cap. 6,
+Tabela 11 no Apêndice; Gráficos 1–10.
 **Link não aberto:** o `.docx` traz uma URL do Google Drive da GEI (item 5). Veio por e-mail e **não foi acessada** —
 confirmar com o autor antes de baixar qualquer coisa de lá.
 

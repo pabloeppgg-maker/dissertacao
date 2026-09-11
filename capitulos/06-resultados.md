@@ -358,6 +358,75 @@ O Programa de Educação Integral efetivamente implantado em Rondônia, todavia,
 
 Daí a conclusão mais delicada desta mediação: em Rondônia, a ideia contra-hegemônica de educação integral foi capturada por um desenho neoliberal. Trata-se, em termos gramscianos, de um transformismo: uma demanda de potencial emancipador é absorvida pela ordem que ela poderia contestar e convertida em instrumento da própria reprodução dessa ordem. O potencial emancipatório que a hipótese atribui à educação integral não é falseado pelos dados; é neutralizado pela forma concreta que o programa assumiu no Estado. A distinção importa porque preserva o núcleo da hipótese, ao mesmo tempo que a complexifica: a sustentabilidade social efetiva permanece uma possibilidade da educação integral como projeto, mas uma possibilidade que a implementação rondoniense, ao delegar a concepção formativa a um ente privado de racionalidade mercantil, deixa em larga medida por realizar.
 
+Há um modo de submeter essa leitura à prova que não depende de aderir à crítica aqui formulada. A própria Lei Complementar nº 1.214, de 2023, declara, no artigo 1º, que o programa se destina à articulação entre modelo pedagógico e modelo de gestão para fins de elevação dos índices de desempenho. O critério é, ele mesmo, o da racionalidade gerencial que se vem descrevendo. Cabe, então, perguntar o que o programa realiza segundo o padrão que escolheu para si.
+
+Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026). A Tabela 8 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
+
+**Tabela 8 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
+
+| Município | Escola | 2017 | 2019 | 2021 | 2023 |
+|---|---|---|---|---|---|
+| Alta Floresta D'Oeste | Juscelino Kubitschek de Oliveira | 5,0 | 5,5 | 5,4 | 5,4 |
+| Ariquemes | Heitor Villa-Lobos | 4,9 | 4,8 | — | 5,1 |
+| Buritis | Marechal Rondon | — | 4,4 | — | 4,6 |
+| Cacoal | Clodoaldo Nunes de Almeida | — | — | — | 4,0 |
+| Cacoal | Josino Brito | — | 4,9 | 4,8 | 4,7 |
+| Espigão D'Oeste | 7 de Setembro | 5,1 | 5,0 | 4,8 | 5,0 |
+| Guajará-Mirim | Simon Bolívar | 3,6 | 4,5 | — | 4,1 |
+| Jaru | Capitão Sílvio de Farias | — | 5,5 | 5,7 | 4,5 |
+| Ji-Paraná | Jovem Gonçalves Vilela | 4,0 | 4,1 | — | 4,5 |
+| Ji-Paraná | Alejandro Yague Mayor | 4,8 | 6,0 | 5,6 | 5,8 |
+| Porto Velho | Brasília | 4,4 | 4,9 | — | 4,7 |
+| Rolim de Moura | Cândido Portinari | 5,2 | 5,7 | — | 5,1 |
+| Vilhena | Marechal Rondon | 4,0 | 4,2 | 4,6 | 4,2 |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: o travessão indica índice não divulgado para a escola no ano, e não desempenho nulo. Em 2021, o índice não foi calculado para sete das treze unidades. A relação é a das escolas que integraram o programa no período, e não coincide inteiramente com a rede atual da Tabela 3: a unidade de Vilhena deixou o programa e a de Porto Velho incorporada mais recentemente ainda não dispõe de série.
+
+Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 97,8% do gasto próprio, conforme a Tabela 5. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
+
+A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 9 reúne seus resultados para as escolas do programa entre 2023 e 2025.
+
+**Tabela 9 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
+
+| Ano | Proficiência em Língua Portuguesa | Abaixo do básico em Língua Portuguesa | Proficiência em Matemática | Abaixo do básico em Matemática |
+|---|---|---|---|---|
+| 2023 | 268,2 | 23,7% | 265,9 | 40,1% |
+| 2024 | 278,2 | 16,8% | 263,9 | 44,0% |
+| 2025 | 269,9 | 22,3% | 265,8 | 40,5% |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: médias simples das doze escolas com resultado nos três anos, na escala do Sistema de Avaliação da Educação Básica. A décima terceira unidade da rede não foi avaliada em 2023.
+
+**Gráfico 10 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
+
+![Proficiência média em Língua Portuguesa e em Matemática nas escolas do Programa Escola do Novo Tempo em Rondônia, entre 2023 e 2025, na escala do Sistema de Avaliação da Educação Básica](../Dados%20pesquisa/graficos_pei/saero_proficiencia_2023_2025.png)
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO, de 11 de setembro de 2026.
+
+O que as duas áreas descrevem é um movimento sem acumulação. Em Língua Portuguesa há ganho expressivo em 2024, de dez pontos, e perda de oito no ano seguinte, de modo que o saldo do triênio é de menos de dois pontos. Em Matemática não há sequer esse movimento: a proficiência de 2025 é praticamente a de 2023. A proporção de estudantes abaixo do básico em Matemática permanece entre 40% e 44% nos três anos, ou seja, dois em cada cinco estudantes de um programa de jornada ampliada não alcançam o patamar mínimo na área.
+
+Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 10 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
+
+**Tabela 10 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
+
+| Área | Escolas do programa | Rede estadual | Escolas acima da média estadual | Abaixo do básico | Escolas que alcançam o padrão proficiente |
+|---|---|---|---|---|---|
+| Língua Portuguesa | 244,7 | 234 | 10 de 12 | 19,5% | nenhuma |
+| Matemática | 245,8 | 234 | 9 de 12 | 36,5% | nenhuma |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: 639 estudantes previstos e 582 avaliados. O padrão de desempenho é o atribuído pela própria avaliação estadual a cada escola. Em Língua Portuguesa, as doze unidades são classificadas no padrão básico; em Matemática, dez no básico e duas abaixo do básico.
+
+O resultado é de dupla face, e convém reter as duas. As escolas do programa superam a média da rede estadual em ambas as áreas, e em dez das doze unidades no caso da leitura, o que não é pouco e não deve ser descartado. Ao mesmo tempo, nenhuma das doze alcança o padrão proficiente em nenhuma das áreas, e duas ficam abaixo do básico em Matemática, onde mais de um terço dos estudantes não atinge o patamar mínimo.
+
+A jornada ampliada, portanto, produz diferença em relação à rede comum, e não produz o salto que o modelo promete. Vale, contudo, a mesma cautela: a comparação com a média estadual não é um contrafactual. As escolas do programa não foram sorteadas, e as unidades selecionadas para a jornada ampliada podem diferir das demais em infraestrutura, composição do corpo docente e perfil socioeconômico do alunado, fatores que esta pesquisa não controla.
+Resta enunciar, com o cuidado devido, uma convergência que atravessa as duas etapas. No Ensino Médio, o recuo de 2025 coincide com o exercício em que o gasto específico caiu a R$ 6,75 milhões, o menor da série, e no Ensino Fundamental a única medição disponível encontra a política a meio caminho entre a rede comum e o padrão que ela promete. A coincidência é sugestiva e não pode ser mais do que isso. O percurso desta pesquisa não autoriza atribuir-lhe causalidade, pois não há grupo de comparação, a composição da rede mudou no período e fatores territoriais, demográficos e institucionais não foram controlados. O que se pode afirmar é mais estrito, e basta ao argumento: no período examinado, a política não produziu a elevação sustentada dos índices que a própria lei estabeleceu como sua finalidade.
+
+Esse resultado não surpreende a leitura desenvolvida acima, e a reforça por dentro. Um modelo que desloca para o estudante a responsabilidade pelo próprio percurso, sob a forma do Projeto de Vida e do protagonismo, e que o faz enquanto o Estado reduz o investimento que lhe é próprio, não tinha como sustentar o que prometia nem no registro da formação humana, que ele abandona, nem no registro do desempenho, que ele elege. A captura da ideia contra-hegemônica pela racionalidade gerencial não se paga, portanto, com ganhos de eficiência: perde-se a formação sem que se ganhe o índice.
 Lida em seu conjunto, a mediação ideológica revela um padrão que atravessa as duas políticas. Tanto o Bolsa Família, ao expandir o gasto sob a forma da focalização condicionada, quanto o Programa de Educação Integral, ao prometer formação integral sob um desenho de mercado, operam no interior da mesma gramática neoliberal. Nenhuma das duas, em sua materialidade rondoniense, realiza plenamente o polo contra-hegemônico da sustentabilidade social, ainda que uma delas, a educação integral, carregue em sua concepção a possibilidade de fazê-lo. Resta articular as três mediações em uma síntese que permita responder à pergunta que abriu a investigação.
 
 ## 6.5 A articulação das mediações
