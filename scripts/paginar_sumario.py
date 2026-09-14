@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Apura no Word os números de página do sumário manual.
+"""Apura no Word os números de página do sumário e das listas manuais.
 
 O orientador recusou o campo TOC ("esse sumário feito automaticamente é uma
 desgraça, ele não vai acertar nunca", áudio de 07/09/2026), então o sumário é
-montado à mão por md2docx.py. Números de página escritos à mão, porém, envelhecem
-a cada edição do texto; este script os reapura.
+montado à mão por md2docx.py. As listas de quadros, gráficos e
+tabelas seguem o mesmo formato desde 14/09/2026. Números de página escritos à
+mão, porém, envelhecem a cada edição do texto; este script os reapura.
 
 Como funciona, em três passadas:
 
@@ -36,6 +37,9 @@ CACHE = os.path.join(BASE, "scripts", "paginas-sumario.json")
 WD_PAGINA_VISIVEL = 1
 # OutlineLevel dos parágrafos de corpo de texto; títulos vêm de 1 a 9.
 WD_CORPO_DE_TEXTO = 10
+# Estilos que md2docx.py aplica às legendas; a chave é o rótulo ("Gráfico 3").
+ESTILOS_DE_LEGENDA = ("Legenda-Ilustracao", "Legenda-Tabela")
+RE_ROTULO = re.compile(r"^((?:Quadro|Gráfico|Figura|Tabela)\s+\d+)\b")
 
 
 def gerar_docx(data):
@@ -69,12 +73,18 @@ def medir(caminho):
 
         paginas, vistos = {}, set()
         for par in doc.Paragraphs:
-            if par.OutlineLevel >= WD_CORPO_DE_TEXTO:
-                continue
             texto = par.Range.Text.strip().replace("\r", "")
             if not texto:
                 continue
-            k = chave(texto)
+            if par.OutlineLevel < WD_CORPO_DE_TEXTO:
+                k = chave(texto)
+            elif par.Style.NameLocal in ESTILOS_DE_LEGENDA:
+                m = RE_ROTULO.match(texto)
+                if not m:
+                    continue
+                k = re.sub(r"\s+", " ", m.group(1))
+            else:
+                continue
             if k in vistos:      # o sumário repete os títulos; vale a 1ª ocorrência
                 continue
             vistos.add(k)
@@ -95,12 +105,11 @@ def main():
 
     with open(CACHE, "w", encoding="utf-8") as f:
         json.dump(paginas, f, ensure_ascii=False, indent=2, sort_keys=True)
-    print("- %d títulos medidos -> %s" % (len(paginas), os.path.relpath(CACHE, BASE)))
+    print("- %d títulos e legendas medidos -> %s" % (len(paginas), os.path.relpath(CACHE, BASE)))
 
     caminho = gerar_docx(data)
     print("\nSUMÁRIO PAGINADO:", caminho)
-    print("As páginas do sumário já estão escritas no arquivo; o F9 continua")
-    print("valendo só para as listas de ilustrações e tabelas.")
+    print("Sumário e listas já estão paginados no arquivo; nada a atualizar no Word.")
 
 
 if __name__ == "__main__":

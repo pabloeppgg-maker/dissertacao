@@ -7,15 +7,17 @@ de rodapé; margens 3 cm (superior/esquerda) e 2 cm (inferior/direita);
 entrelinha 1,5, justificado, recuo de 1,25 cm na primeira linha; citação longa
 com recuo de 4 cm e espaço simples; quadros como tabela.
 
-Monta também os elementos pré-textuais (NBR 14724): capa, folha de rosto,
-folha de aprovação, resumo, abstract, listas e sumário. O texto do resumo, do
-abstract e da lista de siglas vem de capitulos/00-pre-textuais.md; as listas de
-ilustrações e de tabelas são extraídas das legendas dos capítulos.
+Monta também os elementos pré-textuais (NBR 14724), no formato do modelo que o
+orientador enviou em 08/09/2026 (`Elementos Pré-textuais - Antônio Lemos Régis
+2026.pdf`): capa, folha de rosto, folha de aprovação, dedicatória, agradecimentos
+e epígrafe (estes três só se houver texto no .md), resumo, resumen, abstract,
+listas de quadros, gráficos e tabelas, lista de siglas e sumário. O texto redigido
+vem de capitulos/00-pre-textuais.md; as listas são extraídas das legendas.
 
-O sumário é MANUAL, com os números de página já escritos (o orientador recusou o
-campo TOC em 07/09/2026). Depois de editar os capítulos, reapure as páginas com
-`python scripts/paginar_sumario.py`, que mede tudo no Word e regera o arquivo.
-As listas de ilustrações e tabelas continuam sendo campos: Ctrl+A e F9 no Word.
+O sumário E AS LISTAS são MANUAIS, com os números de página já escritos (o
+orientador recusou o campo TOC em 07/09/2026). Depois de editar os capítulos,
+reapure as páginas com `python scripts/paginar_sumario.py`, que mede tudo no
+Word e regera o arquivo. Não resta nenhum campo a atualizar no Word.
 
 Uso:  python scripts/md2docx.py [AAAA-MM-DD]
       (sem argumento, usa a data de hoje no nome do arquivo de saída)
@@ -60,13 +62,14 @@ LOGOS = ("imagens/logo-unir.png", "imagens/logo-ppgpp.png")
 NATUREZA = ("como requisito parcial para qualificação ao título de Mestre "
             "em Políticas Públicas")
 
-BANCA = [(ORIENTADOR + " (Orientador)", "PPGPP/UNIR"),
-         ("Prof. Dr. Tomas Daniel Menendez Rodriguez (Membro Interno)", "PPGPP/UNIR"),
-         ("Prof. Dr. Evaldo Piolli (Membro Externo)", "PPGE/UNICAMP"),
-         ("Profa. Dra. Maria Berenice Alho da Costa Tourinho (Membro Interno Suplente)",
-          "PPGPP/UNIR"),
-         ("Profa. Dra. Mara Regina Martins Jacomeli (Membro Externo Suplente)",
-          "PPGE/UNICAMP")]
+# Folha de aprovação no formato do modelo do orientador: "Nome – INSTITUIÇÃO
+# (PROGRAMA)" na linha de assinatura e a função na linha de baixo.
+BANCA = [(ORIENTADOR, "UNIR (PPGPP)", "Orientador e Presidente da banca"),
+         ("Prof. Dr. Tomás Daniel Menéndez Rodríguez", "UNIR (PPGPP)", "Membro Titular"),
+         ("Prof. Dr. Evaldo Piolli", "UNICAMP (PPGE)", "Membro Titular"),
+         ("Profa. Dra. Maria Berenice Alho da Costa Tourinho", "UNIR (PPGPP)",
+          "Membro Suplente"),
+         ("Profa. Dra. Mara Regina Martins Jacomeli", "UNICAMP (PPGE)", "Membro Suplente")]
 
 PRE_TEXTUAIS = "capitulos/00-pre-textuais.md"
 
@@ -336,7 +339,9 @@ def ler_secoes(rel):
     path = os.path.join(BASE, rel.replace("/", os.sep))
     secoes, atual = {}, None
     with open(path, encoding="utf-8") as f:
-        for ln in f.read().split("\n"):
+        # Comentários HTML, inclusive os de várias linhas, não vão para o .docx.
+        conteudo = re.sub(r"<!--.*?-->", "", f.read(), flags=re.S)
+        for ln in conteudo.split("\n"):
             s = ln.strip()
             if s.startswith("## "):
                 atual = s[3:].strip()
@@ -346,21 +351,32 @@ def ler_secoes(rel):
     return secoes
 
 
+TIPOS_DE_LEGENDA = ("Quadro", "Gráfico", "Figura", "Tabela")
+RE_LEGENDA = re.compile(r"^((?:%s) +\d+)\s*[—–-]\s*(.*\S)\s*$" % "|".join(TIPOS_DE_LEGENDA))
+
+
 def legendas_dos_capitulos():
-    """Extrai as legendas de ilustrações e tabelas na ordem em que aparecem."""
-    ilustracoes, tabelas = [], []
+    """Extrai as legendas na ordem do texto, agrupadas por tipo.
+
+    Devolve {tipo: [(rótulo, título)]}, p.ex. {"Gráfico": [("Gráfico 1", "Valor
+    real transferido...")]}. O rótulo é a chave usada por paginar_sumario.py.
+    """
+    por_tipo = {t: [] for t in TIPOS_DE_LEGENDA}
     for rel, _ in FILES:
         path = os.path.join(BASE, rel.replace("/", os.sep))
         if not os.path.exists(path):
             continue
         with open(path, encoding="utf-8") as f:
             for ln in f:
-                m = re.match(r"^\*\*(Quadro|Tabela|Gráfico|Figura)\b(.*?)\*\*\s*$", ln.strip())
+                s_ = ln.strip()
+                if not (s_.startswith("**") and s_.endswith("**")):
+                    continue
+                m = RE_LEGENDA.match(s_[2:-2].strip())
                 if not m:
                     continue
-                texto = (m.group(1) + m.group(2)).strip()
-                (tabelas if m.group(1) == "Tabela" else ilustracoes).append(texto)
-    return ilustracoes, tabelas
+                rotulo = re.sub(r"\s+", " ", m.group(1))
+                por_tipo[rotulo.split()[0]].append((rotulo, m.group(2)))
+    return por_tipo
 
 
 def logo(rel, largura_cm=4):
@@ -388,8 +404,8 @@ def capa():
     p = centralizado(TITULO, negrito=True)
     p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
     vazio(10)
-    centralizado(LOCAL)
-    centralizado(ANO)
+    centralizado(LOCAL, negrito=True)
+    centralizado(ANO, negrito=True)
 
 
 def folha_de_rosto():
@@ -417,29 +433,61 @@ def folha_de_rosto():
 
 
 def folha_de_aprovacao():
+    """Formato do modelo do orientador: nota de natureza, "Conceito", "Data de
+    aprovação" e, para cada membro, linha de assinatura, nome com vínculo e a
+    função na linha de baixo."""
     centralizado(AUTOR, negrito=True)
-    vazio(3)
+    vazio(2)
     p = centralizado(TITULO, negrito=True)
     p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
     vazio(2)
 
     nota = ("Dissertação apresentada ao Programa de Pós-Graduação em Políticas "
             "Públicas (PPGPP) da Fundação Universidade Federal de Rondônia "
-            "(UNIR), " + NATUREZA + ", aprovada pela banca examinadora "
-            "constituída pelos seguintes membros:")
+            "(UNIR), " + NATUREZA + ".")
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     p.paragraph_format.left_indent = Cm(8)
     p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
     p.add_run(nota)
     vazio(2)
-    centralizado("Qualificação aprovada em ______ de __________________ de ______.")
+
+    for texto in ("Conceito: ____________________",
+                  "Data de aprovação: ______/______/______"):
+        p = doc.add_paragraph()
+        p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        p.paragraph_format.space_after = Pt(0)
+        p.add_run(texto)
     vazio(2)
 
-    for nome, vinculo in BANCA:
-        centralizado("_" * 45)
-        centralizado(nome)
-        centralizado(vinculo, espaco_depois=18)
+    for nome, vinculo, funcao in BANCA:
+        centralizado("_" * 50)
+        centralizado("%s – %s" % (nome, vinculo))
+        centralizado(funcao, espaco_depois=20)
+
+
+def bloco_no_pe_da_pagina(linhas):
+    """Dedicatória e epígrafe: bloco recuado à direita, no terço inferior da
+    folha, como no modelo. O texto vem do .md em um ou mais parágrafos."""
+    primeiro = True
+    for ln in linhas:
+        s_ = ln.strip()
+        if s_ == "" or s_.startswith("<!--"):
+            continue
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        pf = p.paragraph_format
+        pf.left_indent = Cm(8)
+        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        pf.space_after = Pt(6)
+        if primeiro:
+            pf.space_before = Cm(16)
+            primeiro = False
+        add_runs(p, s_)
+
+
+def tem_texto(linhas):
+    return any(ln.strip() and not ln.strip().startswith("<!--") for ln in linhas)
 
 
 def renderizar_pre_textual(linhas):
@@ -458,16 +506,28 @@ def renderizar_pre_textual(linhas):
         flush_table(tbuf, com_borda=False)
 
 
-def lista_por_campo(titulo, entradas, estilo):
-    """Lista de ilustrações/tabelas: um campo TOC ancorado no estilo da legenda."""
+def lista_manual(titulo, entradas, paginas):
+    """Lista de quadros/gráficos/tabelas montada à mão, no formato do modelo do
+    orientador: rótulo na coluna da margem, título recuado (alinhado quando
+    quebra a linha) e página encostada à direita por tabulação pontilhada.
+    As páginas vêm de paginas-sumario.json (ver paginar_sumario.py)."""
     titulo_pre_textual(titulo)
-    if not entradas:
-        body("Não há entradas.", first_indent=False)
-        return
-    p = doc.add_paragraph()
-    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
-    provisorio = "\n".join(entradas)
-    campo(p, ' TOC \\h \\z \\t "%s;1" ' % estilo, provisorio)
+    recuo = Cm(2.3)          # cabe "Gráfico 10"
+    direita = Cm(16)
+    for rotulo, texto in entradas:
+        p = doc.add_paragraph()
+        pf = p.paragraph_format
+        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        pf.space_after = Pt(6)
+        pf.left_indent = recuo
+        pf.first_line_indent = -recuo
+        pf.tab_stops.add_tab_stop(recuo, WD_TAB_ALIGNMENT.LEFT)
+        pf.tab_stops.add_tab_stop(direita, WD_TAB_ALIGNMENT.RIGHT,
+                                  WD_TAB_LEADER.DOTS)
+        pagina = str(paginas.get(rotulo, "00"))
+        r = p.add_run("%s\t%s\t%s" % (rotulo, texto, pagina))
+        r.font.name = FONTE
+        r.font.size = CORPO
 
 
 def titulos_dos_capitulos():
@@ -522,7 +582,6 @@ def sumario():
     terciária sem negrito, como no modelo.
     """
     titulo_pre_textual("Sumário")
-    paginas = paginas_do_sumario()
     recuo = Cm(1.6)          # onde começa o título
     direita = Cm(16)         # área útil: 21 - 3 (esq.) - 2 (dir.)
 
@@ -561,21 +620,37 @@ iniciar_numeracao(sec, 1)
 sec.header.is_linked_to_previous = False   # contados, porém sem número visível
 
 secoes = ler_secoes(PRE_TEXTUAIS)
-ilustracoes, tabelas = legendas_dos_capitulos()
+legendas = legendas_dos_capitulos()
+paginas = paginas_do_sumario()
 
 folha_de_rosto()
 doc.add_page_break()
 folha_de_aprovacao()
+
+# Dedicatória, agradecimentos e epígrafe são opcionais (NBR 14724) e só entram
+# quando o .md traz texto na seção correspondente.
+if tem_texto(secoes.get("DEDICATÓRIA", [])):
+    doc.add_page_break()
+    bloco_no_pe_da_pagina(secoes["DEDICATÓRIA"])
+if tem_texto(secoes.get("AGRADECIMENTOS", [])):
+    doc.add_page_break()
+    titulo_pre_textual("Agradecimentos")
+    renderizar_pre_textual(secoes["AGRADECIMENTOS"])
+if tem_texto(secoes.get("EPÍGRAFE", [])):
+    doc.add_page_break()
+    bloco_no_pe_da_pagina(secoes["EPÍGRAFE"])
 
 for nome in ("RESUMO", "RESUMEN", "ABSTRACT"):
     doc.add_page_break()
     titulo_pre_textual(nome)
     renderizar_pre_textual(secoes.get(nome, []))
 
-doc.add_page_break()
-lista_por_campo("Lista de ilustrações", ilustracoes, "Legenda-Ilustracao")
-doc.add_page_break()
-lista_por_campo("Lista de tabelas", tabelas, "Legenda-Tabela")
+# Listas separadas por tipo, como no modelo; um tipo sem entradas não gera lista.
+for tipo, titulo in (("Quadro", "Lista de quadros"), ("Gráfico", "Lista de gráficos"),
+                     ("Figura", "Lista de figuras"), ("Tabela", "Lista de tabelas")):
+    if legendas[tipo]:
+        doc.add_page_break()
+        lista_manual(titulo, legendas[tipo], paginas)
 
 doc.add_page_break()
 titulo_pre_textual("Lista de abreviaturas e siglas")
@@ -635,5 +710,4 @@ for idx, (rel, is_chapter) in enumerate(FILES):
 out = os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % DATA)
 doc.save(out)
 print("SALVO:", out)
-print("Sumário manual já paginado. Abra no Word, Ctrl+A e F9 apenas para as "
-      "listas de ilustrações e tabelas.")
+print("Sumário e listas manuais já paginados; nada a atualizar no Word.")

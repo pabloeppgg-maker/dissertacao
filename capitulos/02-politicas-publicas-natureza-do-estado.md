@@ -24,7 +24,7 @@ Os dados apresentados por Silva (2023) acerca do ensino médio integral em Manau
 
 A sistematização proposta por Silva (2023) permite reunir essas formas históricas do Estado em um quadro comparativo, aqui reorganizado segundo os três polos que estruturam esta pesquisa. Mais do que variações administrativas, cada modalidade expressa um projeto distinto de sociedade, articulando uma determinação econômica dominante, uma forma de Estado correspondente e uma concepção própria de sustentabilidade social, com seus respectivos expoentes teóricos. O Quadro 1 sintetiza essa articulação.
 
-**Quadro 1 – Os três polos de concepção do Estado e da sustentabilidade social**
+**Quadro 1 — Os três polos de concepção do Estado e da sustentabilidade social**
 
 | Dimensão | Polo Neoliberal | Welfare State | Contra-hegemônica |
 |---|---|---|---|
