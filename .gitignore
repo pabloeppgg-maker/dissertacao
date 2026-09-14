@@ -11,3 +11,7 @@ literatura/**/*.pdf
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Bytecode do Python (gerado ao importar regra_pei.py e os scripts de scripts/)
+__pycache__/
+*.pyc
