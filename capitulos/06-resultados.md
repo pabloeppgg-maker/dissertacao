@@ -177,8 +177,8 @@ A distinção não é um refinamento técnico, mas uma exigência analítica. To
 
 | Exercício | Gasto específico do programa | Repasse ordinário às escolas | Total | Gasto específico / total empenhado pela SEDUC |
 |---|---|---|---|---|
-| 2019 | R$ 9,90 milhões | R$ 1,70 milhão | R$ 11,60 milhões | 0,50% |
-| 2020 | R$ 11,70 milhões | R$ 6,64 milhões | R$ 18,34 milhões | 0,57% |
+| 2019 | R$ 9,88 milhões | R$ 1,70 milhão | R$ 11,58 milhões | 0,50% |
+| 2020 | R$ 11,58 milhões | R$ 6,55 milhões | R$ 18,13 milhões | 0,58% |
 | 2021 | R$ 12,93 milhões | R$ 10,32 milhões | R$ 23,24 milhões | 0,38% |
 | 2022 | R$ 13,98 milhões | R$ 8,56 milhões | R$ 22,54 milhões | 0,43% |
 | 2023 | R$ 12,76 milhões | R$ 8,43 milhões | R$ 21,19 milhões | 0,41% |
@@ -195,7 +195,7 @@ Fonte: elaboração própria a partir dos registros de execução orçamentária
 
 O primeiro traço a reter é a ordem de grandeza. Em nenhum exercício do período o gasto específico com a educação integral alcançou 0,6% do total empenhado pela Secretaria de Estado da Educação. A política que o Estado apresenta como carro-chefe de sua atuação educacional move, em seu componente próprio, menos de seis décimos de um por cento do orçamento da pasta responsável por ela.
 
-O segundo traço é o movimento. Entre 2019 e 2023 o investimento específico mantém-se num patamar relativamente estável, entre R$ 9,90 milhões e R$ 13,98 milhões, com máximo em 2022. A partir de 2024 esse patamar se rompe: o gasto cai para R$ 10,79 milhões e, em 2025, para R$ 6,75 milhões, retração real de 47,1% em relação a 2023. Em valores constantes, o Estado destinou ao programa, no último exercício examinado, cerca de dois terços do que lhe destinava em 2019, quando a educação em tempo integral ainda constituía experiência restrita ao Ensino Médio sob a Lei Complementar nº 940, de 10 de abril de 2017. A participação no orçamento da Secretaria declina de modo mais contínuo, de 0,50% em 2019 para 0,21% em 2025.
+O segundo traço é o movimento. Entre 2019 e 2023 o investimento específico mantém-se num patamar relativamente estável, entre R$ 9,88 milhões e R$ 13,98 milhões, com máximo em 2022. A partir de 2024 esse patamar se rompe: o gasto cai para R$ 10,79 milhões e, em 2025, para R$ 6,75 milhões, retração real de 47,1% em relação a 2023. Em valores constantes, o Estado destinou ao programa, no último exercício examinado, cerca de dois terços do que lhe destinava em 2019, quando a educação em tempo integral ainda constituía experiência restrita ao Ensino Médio sob a Lei Complementar nº 940, de 10 de abril de 2017. A participação no orçamento da Secretaria declina de modo mais contínuo, de 0,50% em 2019 para 0,21% em 2025.
 
 O Gráfico 8 isola a última coluna da Tabela 4 e situa a inflexão em relação à lei que institucionalizou o programa.
 
@@ -217,8 +217,8 @@ Esse descompasso se completa quando se examina a origem dos recursos. O portal p
 
 | Exercício | Federal | Estadual | Sem detalhamento | Total | Federal (%) |
 |---|---|---|---|---|---|
-| 2019 | R$ 9,68 milhões | R$ 0,16 milhão | R$ 0,06 milhão | R$ 9,90 milhões | 97,8 |
-| 2020 | R$ 11,56 milhões | R$ 0,10 milhão | R$ 0,04 milhão | R$ 11,70 milhões | 98,8 |
+| 2019 | R$ 9,66 milhões | R$ 0,16 milhão | R$ 0,06 milhão | R$ 9,88 milhões | 97,8 |
+| 2020 | R$ 11,44 milhões | R$ 0,10 milhão | R$ 0,04 milhão | R$ 11,58 milhões | 98,8 |
 | 2021 | R$ 3,36 milhões | R$ 0,71 milhão | R$ 8,85 milhões | R$ 12,93 milhões | 26,0 |
 | 2022 | — | R$ 4,99 milhões | R$ 8,99 milhões | R$ 13,98 milhões | 0,0 |
 | 2023 | R$ 8,02 milhões | R$ 4,74 milhões | — | R$ 12,76 milhões | 62,9 |
@@ -237,7 +237,7 @@ Fonte: elaboração própria a partir dos registros de execução orçamentária
 
 O que a decomposição revela é uma substituição de fonte dentro de um total que encolhe. Em 2019 e 2020, o gasto próprio do programa era quase inteiramente federal, com 97,8% e 98,8% de participação. A partir de 2023, quando o detalhamento volta a ser informado, a participação federal cai para 62,9% e, em seguida, para 31,4% e 31,7%. O tesouro estadual passa a responder pela maior parte do custeio.
 
-A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte estadual cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 9,68 milhões para R$ 2,14 milhões. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
+A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte estadual cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 9,66 milhões para R$ 2,14 milhões. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
 
 Convém explicitar o limite do dado. Nos exercícios de 2021 e 2022, o código genérico impede decidir a origem de cerca de dois terços do gasto, o que torna impossível afirmar em que momento exato se deu a retirada federal. A tabela registra essa indeterminação em coluna própria, em vez de distribuí-la entre as duas origens conhecidas, procedimento que produziria uma série aparentemente completa ao preço de uma imputação sem respaldo no dado.
 

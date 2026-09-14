@@ -55,14 +55,11 @@ df = df[df.liquido > 0].copy()
 df["H"] = df["historico"].fillna("").map(
     lambda s: "".join(c for c in unicodedata.normalize("NFKD", str(s)) if not unicodedata.combining(c)).upper())
 
-# competencia: mes da nota de empenho; se ausente/invalida, cai para o campo Mes
-dt = pd.to_datetime(df["dataNE"], format="%d/%m/%Y", errors="coerce")
-comp = dt.dt.strftime("%Y%m")
-falta = comp.isna()
-comp[falta] = (df.loc[falta, "Ano"].astype(int).astype(str)
-               + df.loc[falta, "Mes"].fillna(6).astype(int).astype(str).str.zfill(2))
-df["comp"] = comp
-print(f"empenhos sem dataNE valida (usaram o campo Mes): {int(falta.sum()):,}")
+# competencia: mes da nota de empenho, nos dois formatos de data do portal
+# (corrigido em 14/09/2026: 2019 e 2020 caiam em junho). Regra unica em regra_pei.py.
+from regra_pei import competencia
+df["comp"], falta = competencia(df)
+print(f"empenhos sem dataNE valida (usaram o campo Mes): {falta:,}")
 
 df["fator"] = BASE_DEZ25 / df["comp"].map(ipca)
 sem_fator = df.fator.isna().sum()

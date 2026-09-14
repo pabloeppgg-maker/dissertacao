@@ -26,7 +26,7 @@ import urllib.request
 
 import pandas as pd
 
-from regra_pei import classificar, normalizar
+from regra_pei import classificar, normalizar, competencia
 
 PROJ = os.path.dirname(os.path.abspath(__file__))
 DADOS = os.path.join(PROJ, "Dados pesquisa", "dados_empenho_seduc")
@@ -62,13 +62,9 @@ def ler(caminho, cols):
     d["liquido"] = (d["empenhado"].fillna(0) + d["reforco"].fillna(0)
                     - d["anulacao"].fillna(0))
     d = d[d.liquido > 0].copy()
-    # competência: mês da nota; se ausente, cai para o campo Mes, como na série oficial
-    comp = pd.to_datetime(d["dataNE"], format="%d/%m/%Y",
-                          errors="coerce").dt.strftime("%Y%m")
-    falta = comp.isna()
-    comp[falta] = (d.loc[falta, "Ano"].astype(int).astype(str)
-                   + d.loc[falta, "Mes"].fillna(6).astype(int).astype(str).str.zfill(2))
-    d["comp"] = comp
+    # competência: mês da nota, nos dois formatos de data do portal (regra única
+    # em regra_pei.py; corrigido em 14/09/2026)
+    d["comp"], _ = competencia(d)
     return d
 
 

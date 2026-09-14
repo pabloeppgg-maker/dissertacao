@@ -82,12 +82,10 @@ def carregar():
         lambda s: "".join(c for c in unicodedata.normalize("NFKD", str(s))
                           if not unicodedata.combining(c)).upper())
 
-    # competencia: mes da nota; se ausente, cai para o campo Mes (igual a' serie)
-    dt = pd.to_datetime(df["dataNE"], format="%d/%m/%Y", errors="coerce")
-    comp = dt.dt.strftime("%Y%m")
-    falta = comp.isna()
-    df["comp"] = comp.where(~falta,
-                            df["Ano"].astype(str) + df["Mes"].fillna(6).astype(int).map("{:02d}".format))
+    # competencia: mes da nota, nos dois formatos de data do portal (regra unica
+    # em regra_pei.py; corrigido em 14/09/2026, 2019 e 2020 caiam em junho)
+    from regra_pei import competencia
+    df["comp"], _ = competencia(df)
     ipca = ipca_indice()
     base = ipca["202512"]
     df["fator"] = df["comp"].map(ipca).rdiv(base)

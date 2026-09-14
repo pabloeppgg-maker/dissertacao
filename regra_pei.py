@@ -34,6 +34,7 @@ Duas correções vieram da verificação do pico de 2021:
 import re
 import unicodedata
 import numpy as np
+import pandas as pd
 
 PA_NUCLEO = ["2228", "2371"]
 
@@ -81,3 +82,24 @@ def classificar(df, col_hist="historico", col_pa="PA", col_ne="empenho"):
     ordinario = H.str.contains(REPASSE_ORDINARIO, regex=True)
 
     return np.where(~do_programa | excluir, "—", np.where(ordinario, "ESCOLA", "NUCLEO"))
+
+
+def competencia(df, col_data="dataNE", col_ano="Ano", col_mes="Mes"):
+    """Competência AAAAMM de cada nota, pelo MÊS da data de empenho.
+
+    O portal publica a data em DOIS formatos: "DD/MM/AAAA" (2021–2025) e
+    "AAAA/MM/DD hh:mm:ss.fff" (2019–2020, arquivos que também não trazem o
+    campo Mes). Até 14/09/2026 os scripts liam só o primeiro, e 2019 e 2020
+    caíam inteiros no mês de fallback (junho), o que deslocava a deflação
+    desses dois exercícios em até 1%. Devolve a Series de competências e a
+    contagem de notas que ainda ficaram sem data (fallback: campo Mes, senão
+    junho).
+    """
+    txt = df[col_data].astype(str).str.strip()
+    dt = pd.to_datetime(txt, format="%d/%m/%Y", errors="coerce")
+    dt = dt.fillna(pd.to_datetime(txt.str[:10], format="%Y/%m/%d", errors="coerce"))
+    comp = dt.dt.strftime("%Y%m")
+    falta = comp.isna()
+    mes = df[col_mes].fillna(6).astype(int).map("{:02d}".format) if col_mes in df else "06"
+    comp = comp.where(~falta, df[col_ano].astype(int).astype(str) + mes)
+    return comp, int(falta.sum())
