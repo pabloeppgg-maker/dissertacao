@@ -26,7 +26,7 @@ Qualquer trecho escrito deve deixar explícito em qual desses três polos um aut
 
 ## Regras de citação
 
-- Padrão ABNT em todo o texto
+- Padrão ABNT em todo o texto. Citação no corpo pela NBR 10520:2023 (`(Sobrenome, ano, p. x)`); lista final pela NBR 6023:2018 com a Emenda 1:2025 — ver skill `referencias-abnt` e rodar `python .claude/skills/referencias-abnt/scripts/conferir_referencias.py` antes de gerar o .docx de entrega.
 - Toda citação (direta ou indireta com dado específico) precisa de página confirmada no PDF de origem — ver skill `citar-com-pagina`. Nunca aproxime ou "chute" um número de página.
 - PDFs de referência ficam em `/literatura/`. Se uma fonte citada não estiver lá, ela precisa ser adicionada antes de ser usada — não cite de memória.
 - Dados dos 52 municípios de Rondônia devem ser dados oficiais reais. Dados simulados já foram usados em fase exploratória anterior — **nunca apresente dado simulado como se fosse real na versão final.**
@@ -42,7 +42,7 @@ Qualquer trecho escrito deve deixar explícito em qual desses três polos um aut
 ```
 /literatura/     PDFs de artigos e livros (fonte de toda citação)
 /capitulos/      drafts dos capítulos
-/.claude/skills/ citar-com-pagina, revisar-texto
+/.claude/skills/ citar-com-pagina, revisar-texto, referencias-abnt (lista final: NBR 6023 + Emenda 2025; verificador em scripts/)
 /.claude/agents/ buscador-artigos
 ```
 

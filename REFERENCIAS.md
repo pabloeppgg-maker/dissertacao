@@ -1,143 +1,139 @@
 # Referências
 
-BARCELOS, Renata Gerhardt de; MOLL, Jaqueline. Educação integral e democracia: contextos, referências e conceitos em um campo em disputas. Revista da FAEEBA: Educação e Contemporaneidade, Salvador, v. 32, n. 70, p. 17-31, abr./jun. 2023.
+BARCELOS, Renata Gerhardt de; MOLL, Jaqueline. Educação integral e democracia: contextos, referências e conceitos em um campo em disputas. **Revista da FAEEBA**: Educação e Contemporaneidade, Salvador, v. 32, n. 70, p. 17-31, abr./jun. 2023.
 
-BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de Bem-Estar Social e o neoliberalismo: uma reflexão sobre a ruptura da evolução dos direitos humanos e do processo de (des)mercadorização das sociedades capitalistas. Revista Direitos Humanos e Democracia, Ijuí, v. 12, n. 23, p. 1-16, jan./jun. 2024.
+BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de Bem-Estar Social e o neoliberalismo: uma reflexão sobre a ruptura da evolução dos direitos humanos e do processo de (des)mercadorização das sociedades capitalistas. **Revista Direitos Humanos e Democracia**, Ijuí, v. 12, n. 23, p. 1-16, jan./jun. 2024.
 
-BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. Revista Marx e o Marxismo, Niterói, v. 11, n. 21, p. 79-93, jul./dez. 2023.
+BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Revista Marx e o Marxismo**, Niterói, v. 11, n. 21, p. 79-93, jul./dez. 2023.
 
-BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. Diário Oficial da União: seção 1, Brasília, DF, 12 jan. 2004.
+BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
-BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. Diário Oficial da União: seção 1, Brasília, DF, 30 dez. 2021.
+BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, Brasília, DF, 30 dez. 2021.
 
-BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. Diário Oficial da União: seção 1, Brasília, DF, 20 jun. 2023.
+BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 20 jun. 2023.
 
-BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família. Diário Oficial da União: seção 1, Brasília, DF, 18 jun. 2024.
+BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 18 jun. 2024.
 
-BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. VIS Data 3: painel de indicadores da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI) — Programa Bolsa Família e Programa Auxílio Brasil. Brasília, DF: MDS, 2026. Disponível em: https://aplicacoes.mds.gov.br/sagi/vis/data3/. Acesso em: 15 maio 2026.
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **VIS Data 3**: painel de indicadores da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI) — Programa Bolsa Família e Programa Auxílio Brasil. Brasília, DF: MDS, 2026. Disponível em: https://aplicacoes.mds.gov.br/sagi/vis/data3/. Acesso em: 15 maio 2026.
 
-BUCCI, Maria Paula Dallari. Fundamentos para uma teoria jurídica das políticas públicas. São Paulo: Saraiva, 2013.
+BUCCI, Maria Paula Dallari. **Fundamentos para uma teoria jurídica das políticas públicas**. São Paulo: Saraiva, 2013.
 
-CARVALHO, Francisco Roberto da Silva de. Educação integral no município de Ariquemes: uma leitura curricular do Programa Escola do Novo Tempo — Ensino Médio em Tempo Integral. 2018. Dissertação (Mestrado em Educação) — Universidade Federal de Rondônia, Porto Velho, 2018.
+CARVALHO, Francisco Roberto da Silva de. **Educação integral no município de Ariquemes**: uma leitura curricular do Programa Escola do Novo Tempo — Ensino Médio em Tempo Integral. 2018. Dissertação (Mestrado em Educação) — Universidade Federal de Rondônia, Porto Velho, 2018.
 
-CAVALIERE, Ana Maria. Anísio Teixeira e a educação integral. Paidéia, Ribeirão Preto, v. 20, n. 46, p. 249-259, maio/ago. 2010. DOI: 10.1590/S0103-863X2010000200012.
+CAVALIERE, Ana Maria. Tempo de escola e qualidade na educação pública. **Educação & Sociedade**, Campinas, v. 28, n. 100, p. 1015-1035, out. 2007.
 
-CAVALIERE, Ana Maria. Tempo de escola e qualidade na educação pública. Educação & Sociedade, Campinas, v. 28, n. 100, p. 1015-1035, out. 2007.
+CAVALIERE, Ana Maria. Anísio Teixeira e a educação integral. **Paidéia**, Ribeirão Preto, v. 20, n. 46, p. 249-259, maio/ago. 2010. DOI: 10.1590/S0103-863X2010000200012.
 
-CELLARD, André. A análise documental. In: POUPART, Jean et al. A pesquisa qualitativa: enfoques epistemológicos e metodológicos. 4. ed. Petrópolis: Vozes, 2014. p. 295-316.
+CELLARD, André. A análise documental. In: POUPART, Jean et al. **A pesquisa qualitativa**: enfoques epistemológicos e metodológicos. 4. ed. Petrópolis: Vozes, 2014. p. 295-316.
 
-CHAGAS, Marcos Antonio Macedo das. CIEPs: referência de educação integral em meio às ações neoliberais. Educação em Revista, Marília, v. 24, e023012, 2023. DOI: 10.36311/2236-5192.2023.v24.e023012.
+CHAGAS, Marcos Antonio Macedo das. CIEPs: referência de educação integral em meio às ações neoliberais. **Educação em Revista**, Marília, v. 24, e023012, 2023. DOI: 10.36311/2236-5192.2023.v24.e023012.
 
-CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliberalismo, biopolítica e renda universal. Revista Katálysis, Florianópolis, v. 22, n. 1, p. 151-160, jan./abr. 2019.
+CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliberalismo, biopolítica e renda universal. **Revista Katálysis**, Florianópolis, v. 22, n. 1, p. 151-160, jan./abr. 2019.
 
-CRESWELL, John W. Projeto de pesquisa: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
+CRESWELL, John W. **Projeto de pesquisa**: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
 
-CURY, Carlos Roberto Jamil. Educação e contradição: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
+CURY, Carlos Roberto Jamil. **Educação e contradição**: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
 
-ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. Lua Nova, São Paulo, n. 24, p. 85-116, set. 1991.
+ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. **Lua Nova**, São Paulo, n. 24, p. 85-116, set. 1991.
 
-FREITAS, Juarez. Sustentabilidade: direito ao futuro. 4. ed. Belo Horizonte: Fórum, 2019.
+FREITAS, Juarez. **Sustentabilidade**: direito ao futuro. 4. ed. Belo Horizonte: Fórum, 2019.
 
-FRIGOTTO, Gaudêncio. A produtividade da escola improdutiva: um (re)exame das relações entre educação e estrutura econômico-social capitalista. São Paulo: Cortez, 1984.
+FRIGOTTO, Gaudêncio. **A produtividade da escola improdutiva**: um (re)exame das relações entre educação e estrutura econômico-social capitalista. São Paulo: Cortez, 1984.
 
-FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In: FAZENDA, Ivani (org.). Metodologia da pesquisa educacional. 12. ed. São Paulo: Cortez, 2010. p. 69-90.
+FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In: FAZENDA, Ivani (org.). **Metodologia da pesquisa educacional**. 12. ed. São Paulo: Cortez, 2010. p. 69-90.
 
-GIL, Antônio Carlos. Métodos e técnicas de pesquisa social. 7. ed. São Paulo: Atlas, 2019.
+GIL, Antônio Carlos. **Métodos e técnicas de pesquisa social**. 7. ed. São Paulo: Atlas, 2019.
 
-GRAMSCI, Antonio. Concepção dialética da história. Rio de Janeiro: Civilização Brasileira, 1968.
+GRAMSCI, Antonio. **Concepção dialética da história**. Rio de Janeiro: Civilização Brasileira, 1968.
 
-GRAMSCI, Antonio. Os intelectuais e a organização da cultura. Rio de Janeiro: Civilização Brasileira, 1982.
+GRAMSCI, Antonio. **Os intelectuais e a organização da cultura**. Rio de Janeiro: Civilização Brasileira, 1982.
 
-GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. In: DENZIN, Norman K.; LINCOLN, Yvonna S. (ed.). Handbook of qualitative research. Thousand Oaks: Sage, 1994. p. 105-117.
+GUBA, Egon G.; LINCOLN, Yvonna S. Competing paradigms in qualitative research. In: DENZIN, Norman K.; LINCOLN, Yvonna S. (ed.). **Handbook of qualitative research**. Thousand Oaks: Sage, 1994. p. 105-117.
 
-GUIMARÃES, Keila Roberta Cavalheiro; SOUZA, Maria de Fátima Matos de. Educação integral em tempo integral no Brasil: algumas lições do passado refletidas no presente. Revista Exitus, Santarém, v. 8, n. 3, p. 143-169, set./dez. 2018.
+GUIMARÃES, Keila Roberta Cavalheiro; SOUZA, Maria de Fátima Matos de. Educação integral em tempo integral no Brasil: algumas lições do passado refletidas no presente. **Revista Exitus**, Santarém, v. 8, n. 3, p. 143-169, set./dez. 2018.
 
-HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalismo. Lua Nova, São Paulo, n. 58, p. 193-223, 2003.
+HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalismo. **Lua Nova**, São Paulo, n. 58, p. 193-223, 2003.
 
-IBGE — INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. Índice Nacional de Preços ao Consumidor Amplo (IPCA): número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
+IBGE. **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**: número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
 
-JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2014. Cadernos Saúde Coletiva, Rio de Janeiro, v. 29, n. esp., p. 102-114, 2021.
+JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2014. **Cadernos Saúde Coletiva**, Rio de Janeiro, v. 29, n. esp., p. 102-114, 2021.
 
-KERSTENETZKY, Celia Lessa. O Estado de Bem-Estar Social na Idade da Razão. Rio de Janeiro: Elsevier, 2016.
+KERSTENETZKY, Celia Lessa. **O Estado de Bem-Estar Social na Idade da Razão**. Rio de Janeiro: Elsevier, 2016.
 
-LASSWELL, Harold D. Política: quem ganha o quê, quando, como. Tradução de Marco Aurélio dos Santos Chaudon. Brasília: Editora Universidade de Brasília, 1984. (Coleção Pensamento Político).
+LASSWELL, Harold D. **Política**: quem ganha o quê, quando, como. Tradução de Marco Aurélio dos Santos Chaudon. Brasília: Editora Universidade de Brasília, 1984. (Coleção Pensamento Político).
 
-LIMA, Glaucilene Sebastiana Nogueira; COLARES, Maria Lília Imbiriba Sousa. Pedagogia histórico-crítica e educação integral: reflexões sobre a formação humana emancipatória. Acta Scientiarum. Education, Maringá, v. 45, e60501, 2023. DOI: 10.4025/actascieduc.v45i1.60501.
+LIMA, Glaucilene Sebastiana Nogueira; COLARES, Maria Lília Imbiriba Sousa. Pedagogia histórico-crítica e educação integral: reflexões sobre a formação humana emancipatória. **Acta Scientiarum. Education**, Maringá, v. 45, e60501, 2023. DOI: 10.4025/actascieduc.v45i1.60501.
 
-LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas analíticas. Revista de Sociologia e Política, Curitiba, v. 21, n. 48, p. 101-110, dez. 2013.
+LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas analíticas. **Revista de Sociologia e Política**, Curitiba, v. 21, n. 48, p. 101-110, dez. 2013.
 
-LOWI, Theodore J. Four systems of policy, politics, and choice. Public Administration Review, v. 32, n. 4, p. 298-310, 1972.
+LOWI, Theodore J. Four systems of policy, politics, and choice. **Public Administration Review**, v. 32, n. 4, p. 298-310, 1972.
 
-MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno. Revista Educamazônia, Manaus, ano 6, v. 11, n. 2, p. 74-106, jul./dez. 2013.
+MACIEL, Antônio Carlos. A incansável luta da escola pública contra o diabo às portas do inferno. **Revista Educamazônia**, Manaus, ano 6, v. 11, n. 2, p. 74-106, jul./dez. 2013.
 
-MACIEL, Antônio Carlos. Trabalho e educação entre a economia clássica e a neoclássica: os disfarces das políticas neoliberais da socialdemocracia brasileira. Palestra proferida no Seminário 20 Anos de CIEPES. Porto Velho, 25 mar. 2022.
+MACIEL, Antônio Carlos. **Trabalho e educação entre a economia clássica e a neoclássica**: os disfarces das políticas neoliberais da socialdemocracia brasileira. Palestra proferida no Seminário 20 Anos de CIEPES. Porto Velho, 25 mar. 2022.
 
-MACIEL, Antônio Carlos. O método histórico-crítico de produção acadêmica: elementos didáticos para o trabalho pedagógico em sala de aula. Teresina: Alumia, 2023.
+MACIEL, Antônio Carlos. **O método histórico-crítico de produção acadêmica**: elementos didáticos para o trabalho pedagógico em sala de aula. Teresina: Alumia, 2023.
 
-MANACORDA, Mario Alighiero. Marx e a pedagogia moderna. 2. ed. Campinas: Alínea, 2007.
+MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. **Revista de Estudos Interdisciplinares**, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
 
-MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. Revista de Estudos Interdisciplinares, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
+MANACORDA, Mario Alighiero. **Marx e a pedagogia moderna**. 2. ed. Campinas: Alínea, 2007.
 
-MARTINS, Marcos Francisco. Gramsci, educação e escola unitária. Educação e Pesquisa, São Paulo, v. 47, e226099, 2021. DOI: 10.1590/S1678-4634202147226099.
+MARTINS, Marcos Francisco. Gramsci, educação e escola unitária. **Educação e Pesquisa**, São Paulo, v. 47, e226099, 2021. DOI: 10.1590/S1678-4634202147226099.
 
-MARX, Karl. Contribuição à crítica da economia política. Tradução de Florestan Fernandes. 2. ed. São Paulo: Expressão Popular, 2008.
+MARX, Karl. **Contribuição à crítica da economia política**. Tradução de Florestan Fernandes. 2. ed. São Paulo: Expressão Popular, 2008.
 
-MASCARO, Alysson Leandro. Estado e forma política. São Paulo: Boitempo, 2013.
+MASCARO, Alysson Leandro. **Estado e forma política**. São Paulo: Boitempo, 2013.
 
-MASSON, Gisele. A importância dos fundamentos ontológicos nas pesquisas sobre políticas educacionais: contribuições do materialismo histórico-dialético. In: CUNHA, Célio; SOUSA, José Vieira de; SILVA, Maria Abádia da (org.). O método dialético na pesquisa em educação. Campinas: Autores Associados, 2014. p. 201-226.
+MASSON, Gisele. A importância dos fundamentos ontológicos nas pesquisas sobre políticas educacionais: contribuições do materialismo histórico-dialético. In: CUNHA, Célio; SOUSA, José Vieira de; SILVA, Maria Abádia da (org.). **O método dialético na pesquisa em educação**. Campinas: Autores Associados, 2014. p. 201-226.
 
-MESSA, Elaine Cristina Panini; BAIOCCHI, Juliana Cristina Chaves Buldrin; NUNES, Renato Horta; FERNANDES, Simone Cecilia. Escola de tempo integral versus formação humana integral: experiências de uma escola do município de Campinas, São Paulo. Cadernos CEDES, Campinas, v. 39, n. 108, p. 193-208, maio/ago. 2019. DOI: 10.1590/CC0101-32622019219113.
+MESSA, Elaine Cristina Panini; BAIOCCHI, Juliana Cristina Chaves Buldrin; NUNES, Renato Horta; FERNANDES, Simone Cecilia. Escola de tempo integral versus formação humana integral: experiências de uma escola do município de Campinas, São Paulo. **Cadernos CEDES**, Campinas, v. 39, n. 108, p. 193-208, maio/ago. 2019. DOI: 10.1590/CC0101-32622019219113.
 
-MINAYO, Maria Cecília de Souza (org.). Pesquisa social: teoria, método e criatividade. 21. ed. Petrópolis: Vozes, 2002.
+MINAYO, Maria Cecília de Souza (org.). **Pesquisa social**: teoria, método e criatividade. 21. ed. Petrópolis: Vozes, 2002.
 
-MINAYO, Maria Cecília de Souza; ASSIS, Simone Gonçalves de; SOUZA, Edinilsa Ramos de (org.). Avaliação por triangulação de métodos: abordagem de programas sociais. Rio de Janeiro: Editora Fiocruz, 2010.
+MINAYO, Maria Cecília de Souza; ASSIS, Simone Gonçalves de; SOUZA, Edinilsa Ramos de (org.). **Avaliação por triangulação de métodos**: abordagem de programas sociais. Rio de Janeiro: Editora Fiocruz, 2010.
 
-MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. Ciência & Saúde Coletiva, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
+MONNERAT, Giselle Lavinas; SENNA, Mônica de Castro Maia; SCHOTTZ, Vanessa; MAGALHÃES, Rosana; BURLANDY, Luciene. Do direito incondicional à condicionalidade do direito: as contrapartidas do Programa Bolsa Família. **Ciência & Saúde Coletiva**, Rio de Janeiro, v. 12, n. 6, p. 1453-1462, 2007.
 
-MUSIAU, Paulo Malicka. Escola do Novo Tempo: o ensino de período integral no estado de Rondônia, uma parceria público-privada (de 2017 a 2022). 2025. Tese (Doutorado em Educação) — Universidade do Vale do Rio dos Sinos (Unisinos), São Leopoldo, 2025.
+MOURA, Dante Henrique; LIMA FILHO, Domingos Leite; SILVA, Mônica Ribeiro. Politecnia e formação integrada: confrontos conceituais, projetos políticos e contradições históricas da educação brasileira. **Revista Brasileira de Educação**, Rio de Janeiro, v. 20, n. 63, p. 1057-1080, out./dez. 2015. DOI: 10.1590/S1413-24782015206313.
 
-MOURA, Dante Henrique; LIMA FILHO, Domingos Leite; SILVA, Mônica Ribeiro. Politecnia e formação integrada: confrontos conceituais, projetos políticos e contradições históricas da educação brasileira. Revista Brasileira de Educação, Rio de Janeiro, v. 20, n. 63, p. 1057-1080, out./dez. 2015. DOI: 10.1590/S1413-24782015206313.
+MUSIAU, Paulo Malicka. **Escola do Novo Tempo**: o ensino de período integral no estado de Rondônia, uma parceria público-privada (de 2017 a 2022). 2025. Tese (Doutorado em Educação) — Universidade do Vale do Rio dos Sinos (Unisinos), São Leopoldo, 2025.
 
-NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para além da formação politécnica. Revista Brasileira de Educação, Rio de Janeiro, v. 12, n. 34, p. 137-151, jan./abr. 2007.
+NETTO, José Paulo. **Introdução ao estudo do método de Marx**. São Paulo: Expressão Popular, 2011.
 
-NETTO, José Paulo. Introdução ao estudo do método de Marx. São Paulo: Expressão Popular, 2011.
+NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para além da formação politécnica. **Revista Brasileira de Educação**, Rio de Janeiro, v. 12, n. 34, p. 137-151, jan./abr. 2007.
 
-NUSSBAUM, Martha C. Creating capabilities: the human development approach. Cambridge: Harvard University Press, 2011.
+NUSSBAUM, Martha C. **Creating capabilities**: the human development approach. Cambridge: Harvard University Press, 2011.
 
-OCCHI, Bruno et al. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. Anais [...]. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15.
+OCCHI, Bruno et al. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. **Anais [...]**. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15.
 
-PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a construção dos Centros Educacionais Unificados em São Paulo. Psicologia Política, São Paulo, v. 11, n. 22, p. 329-343, jul./dez. 2011.
+PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a construção dos Centros Educacionais Unificados em São Paulo. **Psicologia Política**, São Paulo, v. 11, n. 22, p. 329-343, jul./dez. 2011.
 
-PEREIRA, Potyara A. P. Necessidades humanas: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
+PEREIRA, Potyara A. P. **Necessidades humanas**: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
 
-RIBEIRO, Darcy. O livro dos CIEPs. Rio de Janeiro: Bloch, 1986.
+RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. **Diário Oficial do Estado de Rondônia**, Porto Velho, 10 abr. 2017.
 
-RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. Diário Oficial do Estado de Rondônia, Porto Velho, 10 abr. 2017.
+RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. **Diário Oficial do Estado de Rondônia**, Porto Velho, 21 dez. 2023.
 
-RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. Diário Oficial do Estado de Rondônia, Porto Velho, 21 dez. 2023.
+RONDÔNIA. Secretaria de Estado da Educação. **Portaria nº 1.861, de 15 de fevereiro de 2024**. Regulamenta o Programa de Educação Integral. Porto Velho: SEDUC, 2024.
 
-RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. Resposta à solicitação de acesso às informações e aos dados: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
+RONDÔNIA. Controladoria-Geral do Estado. **Portal da Transparência do Estado de Rondônia**: despesas por empenho da Unidade Gestora 160001 (Secretaria de Estado da Educação), exercícios de 2019 a 2025. Porto Velho: CGE-RO, 2026a. Disponível em: https://transparencia.ro.gov.br/. Acesso em: 10 ago. 2026.
 
-RONDÔNIA. Secretaria de Estado da Educação. Portaria nº 1.861, de 15 de fevereiro de 2024. Regulamenta o Programa de Educação Integral. Porto Velho: SEDUC, 2024.
+RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. **Resposta à solicitação de acesso às informações e aos dados**: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026b. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
 
-RONDÔNIA. Secretaria de Estado da Educação. Portaria nº 2.038, de 20 de fevereiro de 2024. Substitui o Anexo II da Portaria nº 1.861/2024/SEDUC. Porto Velho: SEDUC, 2024.
+SACHS, Ignacy. **Desenvolvimento**: includente, sustentável, sustentado. Rio de Janeiro: Garamond, 2004.
 
-SACHS, Ignacy. Desenvolvimento: includente, sustentável, sustentado. Rio de Janeiro: Garamond, 2004.
+SAVIANI, Dermeval. Trabalho e educação: fundamentos ontológicos e históricos. **Revista Brasileira de Educação**, v. 12, n. 34, p. 152-165, jan./abr. 2007.
 
-SAVIANI, Dermeval. Trabalho e educação: fundamentos ontológicos e históricos. Revista Brasileira de Educação, v. 12, n. 34, p. 152-165, jan./abr. 2007.
+SAVIANI, Dermeval. **Pedagogia histórico-crítica**: primeiras aproximações. 11. ed. Campinas: Autores Associados, 2011.
 
-SAVIANI, Dermeval. Pedagogia histórico-crítica: primeiras aproximações. 11. ed. Campinas: Autores Associados, 2011.
+SCHULTZ, Theodore W. **O capital humano**: investimentos em educação e pesquisa. Rio de Janeiro: Zahar, 1973.
 
-SCHULTZ, Theodore W. O capital humano: investimentos em educação e pesquisa. Rio de Janeiro: Zahar, 1973.
+SEN, Amartya. **Desenvolvimento como liberdade**. São Paulo: Companhia das Letras, 1999.
 
-SEN, Amartya. Desenvolvimento como liberdade. São Paulo: Companhia das Letras, 1999.
+SILVA, Cintia Adélia da. **Trabalho e educação**: o sistema estadual de educação integral frente às mudanças do mundo do trabalho na Zona Franca de Manaus. 2023. Tese (Doutorado em Educação) — Universidade Federal do Amazonas, Manaus, 2023.
 
-SILVA, Cintia Adélia da. Trabalho e educação: o sistema estadual de educação integral frente às mudanças do mundo do trabalho na Zona Franca de Manaus. 2023. Tese (Doutorado em Educação) — Universidade Federal do Amazonas, Manaus, 2023.
+SOUZA, Celina. Políticas públicas: uma revisão da literatura. **Sociologias**, Porto Alegre, ano 8, n. 16, p. 20-45, jul./dez. 2006.
 
-SOUZA, Celina. Políticas públicas: uma revisão da literatura. Sociologias, Porto Alegre, ano 8, n. 16, p. 20-45, jul./dez. 2006.
+TROVÃO, Cassiano José Bezerra Marques; DEDECCA, Cláudio Salvadori. O Programa Bolsa Família em uma década de estagnação econômica e social. **Revista Brasileira de Economia Social e do Trabalho**, Campinas, v. 7, 2025. DOI: 10.69296/rbest.v7i00.20862.
 
-TEIXEIRA, Anísio. Educação não é privilégio. 5. ed. Rio de Janeiro: Editora UFRJ, 1994.
-
-TROVÃO, Cassiano José Bezerra Marques; DEDECCA, Cláudio Salvadori. O Programa Bolsa Família em uma década de estagnação econômica e social. Revista Brasileira de Economia Social e do Trabalho, Campinas, v. 7, 2025. DOI: 10.69296/rbest.v7i00.20862.
-
-ZAGO, Luis Henrique. O método dialético e a análise do real. Kriterion, Belo Horizonte, v. 54, n. 127, p. 109-124, jun. 2013.
+ZAGO, Luis Henrique. O método dialético e a análise do real. **Kriterion**, Belo Horizonte, v. 54, n. 127, p. 109-124, jun. 2013.
