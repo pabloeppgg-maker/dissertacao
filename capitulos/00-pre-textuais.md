@@ -58,6 +58,7 @@ Keywords: public policy; social sustainability; Bolsa Família; full-time educat
 | SAEB | Sistema de Avaliação da Educação Básica |
 | SAGI | Secretaria de Avaliação, Gestão da Informação e Cadastro Único |
 | SEDUC/RO | Secretaria de Estado da Educação de Rondônia |
+| SEGEP | Superintendência Estadual de Gestão de Pessoas |
 | SIDRA | Sistema IBGE de Recuperação Automática |
 | SIOPE | Sistema de Informações sobre Orçamentos Públicos em Educação |
 | UG | Unidade Gestora |
