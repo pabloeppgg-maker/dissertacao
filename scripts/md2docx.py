@@ -14,7 +14,8 @@ e epígrafe (estes três só se houver texto no .md), resumo, resumen, abstract,
 listas de quadros, gráficos e tabelas, lista de siglas e sumário. O texto redigido
 vem de capitulos/00-pre-textuais.md; as listas são extraídas das legendas.
 
-O sumário E AS LISTAS são MANUAIS, com os números de página já escritos (o
+O sumário E AS LISTAS são MANUAIS, em tabelas de três colunas (pedido do
+orientador em 15/09/2026), com os números de página já escritos (o
 orientador recusou o campo TOC em 07/09/2026). Depois de editar os capítulos,
 reapure as páginas com `python scripts/paginar_sumario.py`, que mede tudo no
 Word e regera o arquivo. Não resta nenhum campo a atualizar no Word.
@@ -52,11 +53,16 @@ CURSO = "CURSO DE CIÊNCIAS SOCIAIS"
 ORIENTADOR = "Prof. Dr. Antônio Carlos Maciel"
 AREA = "Ciência Política"
 LINHA = "Políticas públicas, indicadores e desigualdades sociais"
-LOCAL = "PORTO VELHO – RONDÔNIA"
+LOCAL = "Porto Velho – Rondônia"      # caixa baixa: edição do orientador em 15/09/2026
+MESTRADO = "MESTRADO PROFISSIONAL"      # linha acrescentada por ele na capa
 ANO = "2026"
 
 # Logos do topo da capa, 4 cm de largura cada (medida tirada do .docx do autor).
-LOGOS = ("imagens/logo-unir.png", "imagens/logo-ppgpp.png")
+# Os dois logos ficam lado a lado no CABEÇALHO da seção da capa, como o
+# orientador arrumou na versão de 15/09/2026: UNIR à esquerda (4,5 cm) e PPGPP
+# à direita (4,0 cm), na mesma linha. Larguras e alturas medidas no .docx dele
+# (a da UNIR vem esticada em relação ao PNG, como no arquivo dele).
+LOGOS = (("imagens/logo-unir.png", 4.47, 1.46), ("imagens/logo-ppgpp.png", 4.0, 1.64))
 
 # O texto vai à banca como QUALIFICAÇÃO, não como defesa final (decisão de 07/09/2026).
 NATUREZA = ("como requisito parcial para qualificação ao título de Mestre "
@@ -379,25 +385,43 @@ def legendas_dos_capitulos():
     return por_tipo
 
 
-def logo(rel, largura_cm=4):
-    caminho = os.path.join(BASE, rel.replace("/", os.sep))
-    if not os.path.exists(caminho):
-        print("  AVISO: logo ausente ->", caminho)
-        return
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(0)
-    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
-    p.add_run().add_picture(caminho, width=Cm(largura_cm))
+def logos_no_cabecalho(section):
+    """Uma linha no cabeçalho da capa com os dois logos: o primeiro na margem
+    esquerda e o segundo levado por tabulação até 9,5 cm, reproduzindo a
+    disposição do orientador (ele usou espaços; a tabulação dá o mesmo
+    resultado sem depender da fonte)."""
+    section.header.is_linked_to_previous = False
+    par = section.header.paragraphs[0]
+    par.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    par.paragraph_format.space_after = Pt(0)
+    par.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+    # posições medidas no .docx dele: UNIR a 0,7 cm da margem, PPGPP a 10,2 cm
+    par.paragraph_format.tab_stops.add_tab_stop(Cm(0.7), WD_TAB_ALIGNMENT.LEFT)
+    par.paragraph_format.tab_stops.add_tab_stop(Cm(10.2), WD_TAB_ALIGNMENT.LEFT)
+    # o estilo "Header" traz tabulações próprias (centro 8,26 cm; direita 16,51 cm)
+    # que capturariam o 2º tab; anulam-se aqui
+    for pos in (8.26, 16.51):
+        par.paragraph_format.tab_stops.add_tab_stop(Cm(pos), WD_TAB_ALIGNMENT.CLEAR)
+    for rel, largura, altura in LOGOS:
+        caminho = os.path.join(BASE, rel.replace("/", os.sep))
+        if not os.path.exists(caminho):
+            print("  AVISO: logo ausente ->", caminho)
+            continue
+        par.add_run("\t")
+        par.add_run().add_picture(caminho, width=Cm(largura), height=Cm(altura))
+    # o cabeçalho começa mais alto (1,25 cm) para os logos caberem na margem
+    # superior de 3 cm sem empurrar o texto da capa
+    section.header_distance = Cm(1.25)
 
 
 def capa():
-    for rel in LOGOS:
-        logo(rel)
+    logos_no_cabecalho(doc.sections[0])
+    vazio(2)
     centralizado(INSTITUICAO, negrito=True)
     centralizado(FACULDADE, negrito=True)
     centralizado(CURSO, negrito=True)
     centralizado(PROGRAMA, negrito=True)
+    centralizado(MESTRADO, negrito=True)
     vazio(6)
     centralizado(AUTOR, negrito=True)
     vazio(6)
@@ -506,28 +530,60 @@ def renderizar_pre_textual(linhas):
         flush_table(tbuf, com_borda=False)
 
 
+def tabela_de_indice(linhas, largura_num):
+    """Sumário e listas como TABELA de três colunas, sem bordas, como o
+    orientador pediu em 15/09/2026: número/rótulo | título | página.
+
+    O título recebe uma tabulação à direita com preenchimento pontilhado, de
+    modo que os pontos vão do fim do texto até a borda da célula, como no
+    modelo (Régis, 2026). A página fica em célula própria, encostada à
+    direita; por isso trocar "00" pelo número real nunca muda a quebra de
+    linha de um título, e a paginação medida pelo paginar_sumario.py vale.
+
+    `linhas`: tuplas (numero, titulo, pagina, negrito).
+    """
+    larg_pag = Cm(1.3)
+    larg_tit = Cm(16) - largura_num - larg_pag      # área útil de 16 cm
+    t = doc.add_table(rows=len(linhas), cols=3)
+    t.alignment = WD_TABLE_ALIGNMENT.CENTER
+    t.autofit = False
+    # sem bordas e sem espaçamento interno lateral que "coma" a largura
+    tblPr = t._tbl.tblPr
+    borders = OxmlElement('w:tblBorders')
+    for lado in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'):
+        el = OxmlElement('w:' + lado); el.set(qn('w:val'), 'nil'); borders.append(el)
+    tblPr.append(borders)
+    for ri, (numero, titulo, pagina, negrito) in enumerate(linhas):
+        celulas = t.rows[ri].cells
+        for c, larg in zip(celulas, (largura_num, larg_tit, larg_pag)):
+            c.width = larg
+        for c, texto in zip(celulas, (numero, titulo, pagina)):
+            par = c.paragraphs[0]
+            pf = par.paragraph_format
+            pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+            pf.space_after = Pt(6)
+            pf.space_before = Pt(0)
+            r = par.add_run(texto)
+            r.font.name = FONTE
+            r.font.size = CORPO
+            r.bold = negrito
+        # pontilhado do fim do título até a borda da célula
+        par = celulas[1].paragraphs[0]
+        par.paragraph_format.tab_stops.add_tab_stop(larg_tit - Cm(0.2),
+                                                    WD_TAB_ALIGNMENT.RIGHT,
+                                                    WD_TAB_LEADER.DOTS)
+        par.add_run("\t")
+        celulas[2].paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    return t
+
+
 def lista_manual(titulo, entradas, paginas):
-    """Lista de quadros/gráficos/tabelas montada à mão, no formato do modelo do
-    orientador: rótulo na coluna da margem, título recuado (alinhado quando
-    quebra a linha) e página encostada à direita por tabulação pontilhada.
-    As páginas vêm de paginas-sumario.json (ver paginar_sumario.py)."""
+    """Lista de quadros/gráficos/tabelas: tabela de três colunas (rótulo |
+    título | página). As páginas vêm de paginas-sumario.json."""
     titulo_pre_textual(titulo)
-    recuo = Cm(2.3)          # cabe "Gráfico 10"
-    direita = Cm(16)
-    for rotulo, texto in entradas:
-        p = doc.add_paragraph()
-        pf = p.paragraph_format
-        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
-        pf.space_after = Pt(6)
-        pf.left_indent = recuo
-        pf.first_line_indent = -recuo
-        pf.tab_stops.add_tab_stop(recuo, WD_TAB_ALIGNMENT.LEFT)
-        pf.tab_stops.add_tab_stop(direita, WD_TAB_ALIGNMENT.RIGHT,
-                                  WD_TAB_LEADER.DOTS)
-        pagina = str(paginas.get(rotulo, "00"))
-        r = p.add_run("%s\t%s\t%s" % (rotulo, texto, pagina))
-        r.font.name = FONTE
-        r.font.size = CORPO
+    linhas = [(rotulo, texto, str(paginas.get(rotulo, "00")), False)
+              for rotulo, texto in entradas]
+    tabela_de_indice(linhas, Cm(2.7))          # cabe "Gráfico 10" numa linha
 
 
 def titulos_dos_capitulos():
@@ -573,36 +629,16 @@ def paginas_do_sumario():
 
 
 def sumario():
-    """Sumário manual (NBR 6027), no formato do modelo enviado pelo orientador.
-
-    Ele recusou o campo TOC do Word. Cada entrada é um parágrafo com recuo
-    deslocado: o número na margem, o título recuado (e alinhado quando quebra
-    em mais de uma linha) e a página encostada à direita por tabulação com
-    preenchimento pontilhado. Seções primária e secundária em negrito;
-    terciária sem negrito, como no modelo.
+    """Sumário manual (NBR 6027) em tabela de três colunas: número | título |
+    página, como o orientador pediu (ele recusou o campo TOC do Word). Seções
+    primária e secundária em negrito; terciária sem, como no modelo.
     """
     titulo_pre_textual("Sumário")
-    recuo = Cm(1.6)          # onde começa o título
-    direita = Cm(16)         # área útil: 21 - 3 (esq.) - 2 (dir.)
-
+    linhas = []
     for numero, texto, nivel in titulos_dos_capitulos():
-        p = doc.add_paragraph()
-        pf = p.paragraph_format
-        pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
-        pf.space_after = Pt(6)
-        if numero:
-            pf.left_indent = recuo
-            pf.first_line_indent = -recuo
-            pf.tab_stops.add_tab_stop(recuo, WD_TAB_ALIGNMENT.LEFT)
-        pf.tab_stops.add_tab_stop(direita, WD_TAB_ALIGNMENT.RIGHT,
-                                  WD_TAB_LEADER.DOTS)
         pagina = str(paginas.get(numero or texto, "00"))
-        # Seção sem número (Referências) começa na margem, sem a coluna vazia.
-        corpo = "%s\t%s" % (numero, texto) if numero else texto
-        r = p.add_run("%s\t%s" % (corpo, pagina))
-        r.font.name = FONTE
-        r.font.size = CORPO
-        r.bold = nivel <= 2
+        linhas.append((numero, texto, pagina, nivel <= 2))
+    tabela_de_indice(linhas, Cm(1.6))
 
 
 # =========================================================== montagem ======

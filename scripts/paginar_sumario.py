@@ -61,7 +61,7 @@ def medir(caminho):
     import win32com.client
 
     print("- abrindo no Word para repaginar...")
-    app = win32com.client.Dispatch("Word.Application")
+    app = win32com.client.DispatchEx("Word.Application")   # instância própria: nunca a do usuário
     app.Visible = False
     app.DisplayAlerts = False
     doc = app.Documents.Open(caminho)
