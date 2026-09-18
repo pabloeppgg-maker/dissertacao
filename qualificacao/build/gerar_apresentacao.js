@@ -372,11 +372,11 @@ function fonte(s, text, y = 4.85) {
     ["2025", "R$ 6,75 mi", "R$ 10,69 mi", "0,21%"],
   ];
   tabela(s, rows, M, 1.15, 4.2, [0.6, 1.3, 1.3, 1.0], { fontSize: 10.5, rowH: 0.29, headFill: C.ei });
-  txt(s, "Tabela 4 (resumida). Gasto específico: o que só existe porque o programa existe. Custo identificável, não total: a folha (SEGEP) entra após a qualificação.", M, 3.15, 4.2, 0.55, { fontSize: 9, color: C.muted, italic: true });
+  txt(s, "Tabela 4 (resumida). Gasto específico: o que só existe porque o programa existe. Custo identificável, não total: a folha (SEGEP) entra após a qualificação. Atualização de 18/09: a origem das fontes de 2021–2022 foi decidida pelas normas; a retirada federal começa em 2022.", M, 3.15, 4.2, 0.6, { fontSize: 9, color: C.muted, italic: true });
   s.addImage({ path: IMG("Dados pesquisa/graficos_pei/participacao_pei_seduc.png"), x: 5.0, y: 1.15, w: 4.5, h: 2.38 });
   txt(s, "Gráfico 8 — gasto específico / total empenhado pela SEDUC, com a marca da LC 1.214/2023.", 5.0, 3.55, 4.5, 0.25, { fontSize: 9, color: C.muted, italic: true });
   stat(s, "−47,1%", "retração real do gasto específico entre 2023 e 2025, nos dois exercícios seguintes à LC 1.214/2023", M, 3.75, 3.1, C.warn, 24);
-  stat(s, "97,8% → 31,7%", "parcela do gasto específico identificável como federal, 2019 → 2025", 3.7, 3.75, 3.0, C.ei, 22);
+  stat(s, "90,8% → 31,7%", "parcela federal (FNDE) do gasto específico, 2019 → 2025; série completa pela LDO 2019 e Portaria STN 710/2021 (a rev3 entregue traz 97,8% e coluna indeterminada)", 3.7, 3.75, 3.0, C.ei, 22);
   stat(s, "61,3%", "do total de 2025 é repasse ordinário: passa a superar o gasto próprio do programa", 6.8, 3.75, 2.7, C.ei, 24);
   s.addNotes("Patamar de R$ 9,9 a 14 milhões entre 2019 e 2023, máximo em 2022; queda a R$ 6,75 milhões em 2025. Participação no total da SEDUC cai de 0,50% para 0,21%. O custeio federal se retira: 97,8% em 2019, 31,7% em 2025. O repasse ordinário às escolas (PNAE, PROAFI, PEALE), que elas receberiam de qualquer modo, passa a superar o gasto próprio. Leitura: o programa se amplia em escolas enquanto o investimento próprio encolhe. Contra a objeção de artefato de classificação: a gratificação, 86–90% do gasto específico, continua nomeada nas notas até out/2025; o que caiu foi o número e o valor das notas (36 em 2024, 16 em 2025). ATUALIZAÇÃO (18/09, depois da entrega): a coluna sem detalhamento da Tabela 5 foi resolvida pela LDO 2019 (art. 5º, §§ 8º-9º) e pela Portaria STN 710/2021: 221/621 = FNDE, 118 e 1540 = FUNDEB. Federal 90,8% (2019) → 68,5 (2021) → 64,3 (2022) → 62,9 → 31,4 → 31,7%; a retirada começa em 2022, antes da LC 1.214. Se perguntarem pelo 97,8% ou pela coluna indeterminada, dizer que a versão final traz a série completa.");
 }
@@ -469,7 +469,7 @@ function fonte(s, text, y = 4.85) {
     ["Recorte territorial", "Rondônia; o caso explicita, não generaliza."],
     ["Custo identificável ≠ custo total", "A folha dos professores da rede integral não é separável; registros da SEGEP após a qualificação, como verificação independente."],
     ["Sem avaliação causal de impacto", "Coerência epistemológica; os indicadores não são atribuídos causalmente às políticas."],
-    ["Lacunas do dado público", "Auxílio Emergencial (abr/2020–out/2021) fora das bases; fonte “sem detalhamento” em 2021–2022; IDEB 2021 não divulgado para 7 de 13 escolas."],
+    ["Lacunas do dado público", "Auxílio Emergencial (abr/2020–out/2021) fora das bases; IDEB 2021 não divulgado para 7 de 13 escolas. A fonte sem detalhamento de 2021–2022 foi resolvida após a entrega (LDO 2019; Portaria STN 710/2021)."],
     ["Indicadores sem contrafactual", "Escolas não sorteadas; composição da rede mudou; fatores territoriais e institucionais não controlados."],
     ["O orçamento não separa PENT e PEI", "A série mede a política estadual; o PEI isolado não é apurável com o dado publicado."],
   ];
@@ -494,7 +494,7 @@ function fonte(s, text, y = 4.85) {
     { t: "A escrever", c: C.bf, items: ["6.2.3 Confronto entre as duas políticas: tabela comparativa, índice 2019 = 100, razão entre os dispêndios.", "6.5 Articulação das mediações: síntese dialética e retomada da hipótese.", "Seção 7 Considerações finais."] },
     { t: "Dados a incorporar", c: C.ei, items: ["Registros de pagamento da gratificação (SEGEP): parcela da folha no gasto específico; verificação da série por fonte independente.", "Refazer 6.2.2 e 6.2.3 com a folha incorporada."] },
     { t: "Decisões teóricas com o orientador", c: C.ink, items: ["Polo do Estado de bem-estar e o conceito de desmercadorização (3.3).", "Substituição do termo “desenho” por “arranjo/forma institucional”.", "Aprofundamento das mediações política e ideológica."] },
-    { t: "Revisões de forma", c: C.warn, items: ["Conferência de páginas da seção 3; Lasswell no original em todas as seções.", "Harmonizar seções 1 e 5 com a política de dois programas (seção 6).", "Parecer da banca incorporado item a item."] },
+    { t: "Revisões de forma e atualizações já feitas", c: C.warn, items: ["Já na versão de 18/09: Tabela 5 e Gráfico 9 refeitos com a classificação das fontes pela LDO 2019 e pela Portaria STN 710/2021 (federal 90,8% → 31,7%; FUNDEB em coluna própria).", "Conferência de páginas da seção 3; Lasswell no original em todas as seções.", "Harmonizar seções 1 e 5 com a política de dois programas (seção 6); parecer da banca item a item."] },
   ];
   blocos.forEach((b, i) => {
     const col = i % 2, row = Math.floor(i / 2);

@@ -18,6 +18,14 @@ Fontes abertas (portais institucionais, SciELO, Google Scholar, Lattes quando ac
 
 **Duas providências que saem desse levantamento (para a versão final, mas vale dizer na banca que estão previstas):** (1) baixar para `literatura/` e citar Maciel, Jacomeli e Brasileiro (2017) em 4.2.3 e na hipótese; (2) citar Piolli e Sala (2019, 2022) e Dias (2018) sobre o PEI paulista em 4.2.2/6.3.2, como literatura crítica do modelo em outra rede estadual. **Os seis PDFs foram baixados em 18/09/2026 para `literatura/banca-qualificacao/`** (Maciel, Jacomeli e Brasileiro 2017; Jacomeli, Barão e Gonçalves 2017 e 2018; Piolli e Sala 2019 e 2022; Dias 2018), com a primeira página conferida; já podem ser citados com página.
 
+## Atualizações feitas depois da entrega da rev3 (15/09) — a banca não as viu
+
+A banca avalia a rev3. O que segue já está na versão de 18/09 (`dissertacao_para_conferencia_2026-09-18.docx`) e deve ser **dito** quando o assunto vier, sem esperar que perguntem:
+
+1. **Coluna "sem detalhamento" da Tabela 5 resolvida.** A LDO 2019 (Lei 4.337/2018, art. 5º, §§ 8º-9º) define o código antigo: 221/621 = transferência do FNDE; 118 = FUNDEB. A Portaria STN 710/2021 (Anexos I e II) define o novo: 540 = FUNDEB impostos; 569 = FNDE; 500/1001 = MDE. Nova série federal: **90,8% (2019) → 99,1 → 68,5 → 64,3 → 62,9 → 31,4 → 31,7% (2025)**, com o FUNDEB em coluna própria (7,7% em 2019; 26,0% em 2021; 11,8% em 2024). **Leitura nova: a retirada federal começa em 2022**, quando o tesouro assume R$ 4,99 mi da gratificação pela fonte de MDE, um ano antes da LC 1.214/2023. O 97,8% de 2019 da rev3 (resumo, Tabela 5, 6.4.2) passa a 90,8%. Frase para a banca: "a coluna indeterminada que a versão entregue traz foi decidida pelas normas orçamentárias depois da entrega; a série federal ficou completa e a inflexão se antecipou para 2022".
+2. **Duas referências novas** (Rondônia, 2018; Brasil, 2021b) e a Lei 14.284/2021 passou a (Brasil, 2021a).
+3. **Fontes da banca baixadas** (Maciel, Jacomeli e Brasileiro 2017; Piolli e Sala 2019 e 2022; Dias 2018; Jacomeli, Barão e Gonçalves 2017 e 2018) e **fontes do transformismo** (Barbosa e Silva 2024; Fresu 2018; Silva 2010): ainda não citadas no texto; dizer que entram na versão final.
+
 **Regra geral para responder:** DADO → INFERÊNCIA → INTERPRETAÇÃO → LIMITE (plano operacional). Nunca defenda uma interpretação como se fosse dado; nunca peça desculpas por um limite que já está declarado no texto. Se a crítica for procedente, diga "é procedente, entra na versão final" e anote.
 
 ---

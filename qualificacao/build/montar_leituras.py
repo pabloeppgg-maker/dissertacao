@@ -242,6 +242,7 @@ copiar("qualificacao/apresentacao-estrutura.md", d, "02 - Estrutura da apresenta
 copiar("qualificacao/pontos-de-risco-banca.docx", d, "03 - Pontos de risco (responder em voz alta aos itens 1 a 6).docx")
 copiar("qualificacao/roteiro-de-estudo.docx", d, "04 - Roteiro completo.docx")
 copiar("dissertacao_para_conferencia_2026-09-15-rev3.docx", d, "05 - Dissertacao rev3 (a versao que a banca tem).docx")
+copiar("dissertacao_para_conferencia_2026-09-18.docx", d, "06 - Dissertacao 2026-09-18 (Tabela 5 e 6.2.2 refeitos; a banca NAO tem esta).docx")
 leiame(d, "Dia 5 — terça, 22/09: ensaio geral e limites", secao_roteiro("Dia 5") + "\n\n" + secao_roteiro("No dia"),
        "", listar(d))
 
