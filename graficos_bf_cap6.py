@@ -189,35 +189,37 @@ if __name__ == "__main__":
 # tabelas_pei_cap6.py.
 
 def grafico_origem_pei():
-    """Origem do gasto proprio do PEI, empilhado por ano.
+    """Origem do gasto proprio da educacao integral, empilhado por ano.
 
     Empilhado, e nao linhas: a mensagem e' a SUBSTITUICAO da fonte dentro de um
-    total que encolhe. O cinza nao e' uma terceira categoria, e' ausencia de
-    informacao no dado publicado, e por isso nao recebe cor categorica.
+    total que encolhe. Tres origens categoricas desde 18/09/2026, quando a LDO 2019
+    (Lei 4.337/2018, art. 5, par. 8-9) e a Portaria STN 710/2021 permitiram decidir
+    todos os codigos (ver Dados pesquisa/fontes_ro_mapa.csv): Federal (FNDE),
+    FUNDEB (reparticao intraestadual de impostos) e Estadual (tesouro). A antiga
+    classe cinza "sem detalhamento" deixou de existir.
     """
     d = pd.read_csv(os.path.join(DADOS, "pei_tabela_origem_fonte.csv"),
                     sep=";", decimal=",", index_col=0)
     anos = d.index.astype(int).tolist()
     fed = (d["Federal"] / 1e6).tolist()
+    fun = (d["FUNDEB"] / 1e6).tolist()
     est = (d["Estadual"] / 1e6).tolist()
-    sem = (d["Sem detalhamento"] / 1e6).tolist()
 
     fig, ax = plt.subplots(figsize=(8.6, 5.0), dpi=300)
     fig.patch.set_facecolor("white")
     eixos_limpos(ax)
 
     L = 0.62
-    b1 = ax.bar(anos, fed, width=L, color=AZUL, zorder=3, label="Federal")
-    b2 = ax.bar(anos, est, width=L, bottom=fed, color=LARANJA, zorder=3,
-                label="Estadual")
-    b3 = ax.bar(anos, sem, width=L, bottom=[f + e for f, e in zip(fed, est)],
-                color="#d5d4cc", zorder=3, label="Sem detalhamento na fonte")
+    b1 = ax.bar(anos, fed, width=L, color=AZUL, zorder=3, label="Federal (FNDE)")
+    b2 = ax.bar(anos, fun, width=L, bottom=fed, color=VERDE, zorder=3, label="FUNDEB")
+    b3 = ax.bar(anos, est, width=L, bottom=[f + u for f, u in zip(fed, fun)],
+                color=LARANJA, zorder=3, label="Estadual (tesouro)")
     for barras in (b1, b2, b3):
         for b in barras:
             b.set_edgecolor("white"); b.set_linewidth(1.6)
 
-    for x, f, e, s in zip(anos, fed, est, sem):
-        total = f + e + s
+    for x, f, u, e in zip(anos, fed, fun, est):
+        total = f + u + e
         ax.annotate(virgula("%.1f" % total), (x, total), textcoords="offset points",
                     xytext=(0, 6), ha="center", fontsize=9, color=TINTA2)
 

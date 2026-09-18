@@ -8,7 +8,9 @@ BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Rev
 
 BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
-BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, Brasília, DF, 30 dez. 2021.
+BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, Brasília, DF, 30 dez. 2021a.
+
+BRASIL. Ministério da Economia. Secretaria do Tesouro Nacional. **Portaria nº 710, de 25 de fevereiro de 2021**. Estabelece a classificação das fontes ou destinações de recursos a ser utilizada por Estados, Distrito Federal e Municípios. Texto atualizado até a Portaria STN/MF nº 1.701, de 4 de agosto de 2025. Brasília, DF: STN, 2021b. Disponível em: https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/fonte-ou-destinacao-de-recursos. Acesso em: 18 set. 2026.
 
 BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 20 jun. 2023.
 
@@ -111,6 +113,8 @@ PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a const
 PEREIRA, Potyara A. P. **Necessidades humanas**: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
 
 RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. **Diário Oficial do Estado de Rondônia**, Porto Velho, 10 abr. 2017.
+
+RONDÔNIA. **Lei nº 4.337, de 24 de julho de 2018**. Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2019. Porto Velho: Casa Civil, 2018. Documento SEI nº 2399646, processo nº 0005.235331/2018-56.
 
 RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. **Diário Oficial do Estado de Rondônia**, Porto Velho, 21 dez. 2023.
 

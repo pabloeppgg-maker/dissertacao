@@ -75,7 +75,7 @@ Companheiro deste roteiro: `pontos-de-risco-banca.md` (o que pode complicar) e `
 - Retração real 2023 → 2025: **47,1%**
 - Participação no total empenhado pela SEDUC: **0,50% (2019) → 0,58% (2020, máx.) → 0,21% (2025)**
 - Repasse ordinário às escolas: R$ 1,70 mi (2019) → R$ 10,69 mi (2025); **supera o gasto específico em 2025** (61,3% do total)
-- Fonte federal no gasto específico: **97,8% (2019) → 31,7% (2025)**; 2021–2022 com dois terços "sem detalhamento"
+- Fonte federal no gasto específico **no texto entregue**: **97,8% (2019) → 31,7% (2025)**; 2021–2022 com dois terços "sem detalhamento". **Resolvido em 18/09 (dizer se perguntarem):** pela LDO 2019 e pela Portaria STN 710/2021, federal = 90,8 → 99,1 → 68,5 → 64,3 → 62,9 → 31,4 → 31,7%; FUNDEB 7,7% (2019), 26,0% (2021), 11,8% (2024); retirada federal começa em 2022
 - Peso do PENT no gasto específico: 94,3% (2019), 65,4% (2023, mínimo), 86,1% (2025); PEI nomeado em < 2% em qualquer ano
 - Gratificação: 86–98% do gasto específico; notas: 36 em 2024, 16 em 2025
 - Evidência do modelo privado: 2 empenhos de 2020, R$ 97,8 mil nominais (formação introdutória Escola da Escolha); depois, nenhuma menção em 1,13 mi de registros

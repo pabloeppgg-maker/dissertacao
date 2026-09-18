@@ -1,0 +1,17 @@
+codigo_portal;regime;digito_exercicio;especificacao;descricao_oficial;origem;norma;dispositivo;pdf_pagina
+100001005;RO 2019-2022;1 Tesouro, exercicio corrente;00;Recursos Ordinarios;Estadual;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4
+100001020;RO 2019-2022;1 Tesouro, exercicio corrente;00;Recursos Ordinarios;Estadual;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4
+100001024;RO 2019-2022;1 Tesouro, exercicio corrente;00;Recursos Ordinarios;Estadual;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4
+112000000;RO 2019-2022;1 Tesouro, exercicio corrente;12;Recursos Destinados a Manutencao e ao Desenvolvimento do Ensino;Estadual;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+118000000;RO 2019-2022;1 Tesouro, exercicio corrente;18;Recursos Transferidos pelo FUNDEB;FUNDEB;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+221000000;RO 2019-2022;2 Outras fontes, exercicio corrente;21;Transferencia de Recursos do Fundo Nacional do Desenvolvimento da Educacao - FNDE;Federal;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+221087319;RO 2019-2022;2 Outras fontes, exercicio corrente;21;Transferencia de Recursos do Fundo Nacional do Desenvolvimento da Educacao - FNDE;Federal;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+221101087;RO 2019-2022;2 Outras fontes, exercicio corrente;21;Transferencia de Recursos do Fundo Nacional do Desenvolvimento da Educacao - FNDE;Federal;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+621000000;RO 2019-2022;6 Outras fontes, exercicios anteriores;21;Transferencia de Recursos do Fundo Nacional do Desenvolvimento da Educacao - FNDE;Federal;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+621101087;RO 2019-2022;6 Outras fontes, exercicios anteriores;21;Transferencia de Recursos do Fundo Nacional do Desenvolvimento da Educacao - FNDE;Federal;Rondonia, Lei 4.337/2018 (LDO 2019);art. 5, par. 8 e 9;4-5
+1500000001;STN 2023-2025;1 Recursos do exercicio corrente;500;Recursos nao Vinculados de Impostos;Estadual;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 500 e Anexo II, Quadro 1;2 e 12
+1500001001;STN 2023-2025;1 Recursos do exercicio corrente;500 + CO 1001;Recursos nao Vinculados de Impostos, CO 1001 = identificacao das despesas com manutencao e desenvolvimento do ensino;Estadual;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 500 e Anexo II, Quadros 1 e 2;2 e 12-13
+2500001001;STN 2023-2025;2 Recursos de exercicios anteriores;500 + CO 1001;Recursos nao Vinculados de Impostos, CO 1001 = MDE;Estadual;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 500 e Anexo II, Quadros 1 e 2;2 e 12-13
+1540001030;STN 2023-2025;1 Recursos do exercicio corrente;540;Transferencias do FUNDEB - Impostos e Transferencias de Impostos;FUNDEB;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 540;2
+1569000001;STN 2023-2025;1 Recursos do exercicio corrente;569;Outras Transferencias de Recursos do FNDE;Federal;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 569;3
+2569000001;STN 2023-2025;2 Recursos de exercicios anteriores;569;Outras Transferencias de Recursos do FNDE;Federal;Brasil, STN, Portaria 710/2021 (consolidada ate Portaria 1.701/2025);Anexo I, cod. 569 e Anexo II, Quadro 1;3 e 12

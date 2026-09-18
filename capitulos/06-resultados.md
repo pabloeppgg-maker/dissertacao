@@ -223,35 +223,37 @@ O total, tomado sem distinção de natureza, oscilaria entre R$ 17 milhões e R$
 
 Reencontra-se aqui a advertência já formulada nesta mediação. O dado agregado, tomado isoladamente, indicaria continuidade do esforço estatal; recolocado em seu movimento e decomposto segundo a natureza do dispêndio, revela o oposto. Vale a lição de que na perspectiva dialética a quantidade é uma qualidade, e o número só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82). A totalidade, neste caso, é o descompasso entre a trajetória normativa do programa e sua trajetória orçamentária.
 
-Esse descompasso se completa quando se examina a origem dos recursos. O portal publica, em cada nota, o código da fonte, o que permite distinguir o que veio da União do que veio do tesouro estadual. A classificação adotada é deliberadamente conservadora: considera federal apenas o que o código identifica sem ambiguidade, isto é, as transferências do FNDE e os convênios com especificação informada.
+Esse descompasso se completa quando se examina a origem dos recursos. O portal publica, em cada nota, o código da fonte, e a leitura desse código pelas normas que o definem permite distinguir três origens: as transferências da União por meio do FNDE, os recursos do FUNDEB e o tesouro estadual. A distinção entre as duas primeiras importa, porque o FUNDEB é, em sua quase totalidade, repartição intraestadual de impostos e transferências de impostos; a complementação da União só aparece em códigos próprios, ausentes da série. A Tabela 5 apresenta o resultado.
 
 **Tabela 5 — Origem do gasto próprio com a política estadual de educação integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
 
-| Exercício | Federal | Estadual | Sem detalhamento | Total | Federal (%) |
+| Exercício | Federal (FNDE) | FUNDEB | Estadual (tesouro) | Total | Federal (%) |
 |---|---|---|---|---|---|
-| 2019 | R$ 9,66 milhões | R$ 0,16 milhão | R$ 0,06 milhão | R$ 9,88 milhões | 97,8 |
-| 2020 | R$ 11,44 milhões | R$ 0,10 milhão | R$ 0,04 milhão | R$ 11,58 milhões | 98,8 |
-| 2021 | R$ 3,36 milhões | R$ 0,71 milhão | R$ 8,85 milhões | R$ 12,93 milhões | 26,0 |
-| 2022 | — | R$ 4,99 milhões | R$ 8,99 milhões | R$ 13,98 milhões | 0,0 |
-| 2023 | R$ 8,02 milhões | R$ 4,74 milhões | — | R$ 12,76 milhões | 62,9 |
-| 2024 | R$ 3,38 milhões | R$ 6,13 milhões | R$ 1,28 milhão | R$ 10,79 milhões | 31,4 |
-| 2025 | R$ 2,14 milhões | R$ 4,61 milhões | — | R$ 6,75 milhões | 31,7 |
+| 2019 | R$ 8,97 milhões | R$ 0,76 milhão | R$ 0,16 milhão | R$ 9,88 milhões | 90,8 |
+| 2020 | R$ 11,48 milhões | — | R$ 0,10 milhão | R$ 11,58 milhões | 99,1 |
+| 2021 | R$ 8,85 milhões | R$ 3,36 milhões | R$ 0,71 milhão | R$ 12,93 milhões | 68,5 |
+| 2022 | R$ 8,99 milhões | — | R$ 4,99 milhões | R$ 13,98 milhões | 64,3 |
+| 2023 | R$ 8,02 milhões | — | R$ 4,74 milhões | R$ 12,76 milhões | 62,9 |
+| 2024 | R$ 3,38 milhões | R$ 1,28 milhão | R$ 6,13 milhões | R$ 10,79 milhões | 31,4 |
+| 2025 | R$ 2,14 milhões | — | R$ 4,61 milhões | R$ 6,75 milhões | 31,7 |
 
-Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia (Rondônia, 2026a); classificação dos códigos de fonte pela Lei nº 4.337/2018 (Rondônia, 2018) e pela Portaria STN nº 710/2021 (Brasil, 2021b); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-Nota: a coluna “sem detalhamento” reúne as notas cujo código de fonte é genérico e não informa a especificação, de modo que a origem não é decidível pelo dado publicado. Ela é exibida, e não suprimida, porque em 2021 e 2022 responde por cerca de dois terços do gasto e impede afirmar o que ocorreu com o financiamento federal justamente naqueles anos.
+Nota: a coluna FUNDEB reúne os códigos 18 (2019–2022) e 540 (2023–2025), que registram a repartição intraestadual do fundo; nenhuma nota da série corre pelos códigos da complementação da União (541 a 543). O travessão indica ausência de nota na origem no exercício.
 
 **Gráfico 9 — Composição do gasto próprio com a política estadual de educação integral segundo a origem da fonte (2019–2025, em R$ de dezembro de 2025)**
 
-![Composição do gasto próprio com a política estadual de educação integral em Rondônia entre 2019 e 2025, segundo a origem federal, estadual ou não detalhada da fonte de recurso](../Dados%20pesquisa/graficos_pei/origem_fonte_pei.png)
+![Composição do gasto próprio com a política estadual de educação integral em Rondônia entre 2019 e 2025, segundo a origem federal, do FUNDEB ou do tesouro estadual da fonte de recurso](../Dados%20pesquisa/graficos_pei/origem_fonte_pei.png)
 
 Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-O que a decomposição revela é uma substituição de fonte dentro de um total que encolhe. Em 2019 e 2020, o gasto próprio do programa era quase inteiramente federal, com 97,8% e 98,8% de participação. A partir de 2023, quando o detalhamento volta a ser informado, a participação federal cai para 62,9% e, em seguida, para 31,4% e 31,7%. O tesouro estadual passa a responder pela maior parte do custeio.
+O que a decomposição revela é uma substituição de fonte dentro de um total que encolhe. Em 2019 e 2020, o gasto próprio da política era quase inteiramente federal, com 90,8% e 99,1% de participação do FNDE, complementados pelo FUNDEB no primeiro exercício. A inflexão ocorre em 2022, quando o tesouro estadual passa a cobrir R$ 4,99 milhões da gratificação docente pela fonte vinculada à manutenção e ao desenvolvimento do ensino, e a participação federal cai a 64,3%. Ela recua em seguida para 62,9%, em 2023, e para 31,4% e 31,7%, em 2024 e 2025. A retirada federal antecede, portanto, a Lei Complementar nº 1.214/2023, e o tesouro estadual passa a responder pela maior parte do custeio de uma política que a lei de 2023 se propunha a ampliar.
 
-A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte estadual cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 9,66 milhões para R$ 2,14 milhões. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
+A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte do tesouro cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 8,97 milhões para R$ 2,14 milhões, e o FUNDEB, presente em 2019, 2021 e 2024, não compensa a diferença em nenhum exercício. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
 
-Convém explicitar o limite do dado. Nos exercícios de 2021 e 2022, o código genérico impede decidir a origem de cerca de dois terços do gasto, o que torna impossível afirmar em que momento exato se deu a retirada federal. A tabela registra essa indeterminação em coluna própria, em vez de distribuí-la entre as duas origens conhecidas, procedimento que produziria uma série aparentemente completa ao preço de uma imputação sem respaldo no dado.
+Convém explicitar como a origem foi decidida, já que cerca de dois terços das notas de 2021 e 2022 não trazem o detalhamento da fonte. O portal registra a fonte por um código cuja estrutura a legislação orçamentária define. Até 2022, vale a Lei nº 4.337/2018, que fixou as diretrizes orçamentárias de 2019 (Rondônia, 2018). Seu artigo 5º, § 8º, define o primeiro dígito como grupo de destinação: 1 e 3 para recursos do Tesouro, 2 e 6 para recursos de outras fontes, do exercício corrente e de exercícios anteriores, respectivamente. O § 9º define os dois dígitos seguintes como especificação da fonte, entre elas 12, recursos destinados à manutenção e ao desenvolvimento do ensino, 18, recursos transferidos pelo FUNDEB, e 21, transferência de recursos do FNDE.
+
+Os seis dígitos finais são o detalhamento da fonte, que a lei não regula, e é só ele que falta nas notas de 2021 e 2022: a fonte, transferência do FNDE, está informada. A partir de 2023, vigora a classificação padronizada pela Secretaria do Tesouro Nacional, em que 500 designa recursos não vinculados de impostos, 540 as transferências do FUNDEB relativas a impostos e 569 outras transferências do FNDE, precedidos do dígito que identifica o exercício do recurso (Brasil, 2021b, Anexos I e II). A leitura pelas normas elimina a indeterminação e evita tomar o código 18 por transferência federal, quando ele designa o FUNDEB.
 
 Resta justificar a confiança no procedimento que identificou esse gasto. Como o programa não dispõe de ação orçamentária própria a partir de 2024, sua identificação depende de um classificador aplicado ao histórico das notas de empenho, e um classificador precisa ser aferido. Sorteou-se, para isso, uma amostra estratificada de 260 históricos distintos, julgados um a um.
 
@@ -322,7 +324,7 @@ O instrumento que sustenta essa engrenagem é o Cadastro Único, regulamentado, 
 
 A literatura crítica identifica nessa engrenagem uma tensão de fundo. Monnerat et al. (2007, p. 1460) formulam-na como o deslocamento do direito incondicional para a condicionalidade do direito, e sintetizam o dilema em uma pergunta que o desenho do programa não resolve: "a contrapartida é uma cobrança indevida, já que o direito é uma prerrogativa dos membros de uma sociedade? Ou é aceitável [...]?". A pergunta importa para esta análise porque revela que a condicionalidade não é um detalhe administrativo, mas o ponto em que o desenho do programa define a natureza mesma do benefício: se direito de cidadania ou se contrato sujeito a contrapartida vigiada.
 
-A instabilidade do próprio desenho, já registrada na mediação econômica como descontinuidade da série, adquire aqui seu sentido político. A sucessão que levou do Bolsa Família ao Auxílio Brasil, instituído pela Lei nº 14.284, de 2021 (Brasil, 2021), e de volta ao Bolsa Família, recriado em 2023, não é acidente administrativo: é a expressão, no plano institucional, de uma disputa em torno do sentido da política de transferência de renda. Cada reformulação reescreveu regras de elegibilidade, valores e condicionalidades, de modo que a mesma população foi sucessivamente renomeada conforme a correlação de forças no comando do Estado federal.
+A instabilidade do próprio desenho, já registrada na mediação econômica como descontinuidade da série, adquire aqui seu sentido político. A sucessão que levou do Bolsa Família ao Auxílio Brasil, instituído pela Lei nº 14.284, de 2021 (Brasil, 2021a), e de volta ao Bolsa Família, recriado em 2023, não é acidente administrativo: é a expressão, no plano institucional, de uma disputa em torno do sentido da política de transferência de renda. Cada reformulação reescreveu regras de elegibilidade, valores e condicionalidades, de modo que a mesma população foi sucessivamente renomeada conforme a correlação de forças no comando do Estado federal.
 
 O momento em que essa disputa se torna mais visível é a elevação do benefício no interior do Auxílio Brasil. Como mostrou a mediação econômica, foi entre junho e agosto de 2022, e não com a recriação do Bolsa Família em 2023, que o valor médio real por família mais que triplicou em Rondônia, com a fixação de um piso de R$ 600 às vésperas do pleito. A coincidência entre o calendário eleitoral e o salto do benefício expõe o caráter político do desenho: valores e regras da transferência de renda não decorrem de um cálculo técnico de necessidade, mas das injunções da disputa pelo poder. A descontinuidade é, portanto, um dado político tanto quanto orçamentário.
 
@@ -401,7 +403,7 @@ Fonte: elaboração própria a partir da resposta da Gerência de Educação Int
 
 Nota: o travessão indica índice não divulgado para a escola no ano, e não desempenho nulo. Em 2021, o índice não foi calculado para sete das treze unidades. A relação é a das escolas que integraram o programa no período, e não coincide inteiramente com a rede atual da Tabela 3: a unidade de Vilhena deixou o programa e a de Porto Velho incorporada mais recentemente ainda não dispõe de série.
 
-Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 97,8% do gasto próprio, conforme a Tabela 5. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
+Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 90,8% do gasto próprio, conforme a Tabela 5. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
 
 A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 9 reúne seus resultados para as escolas do programa entre 2023 e 2025.
 
