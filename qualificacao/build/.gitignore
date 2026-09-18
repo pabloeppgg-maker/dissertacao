@@ -1,0 +1,5 @@
+node_modules/
+slides_png/
+grid*.png
+pptx_scripts/
+package-lock.json
