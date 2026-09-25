@@ -1,0 +1,118 @@
+# Apontamentos da banca de qualificação (23/09/2026)
+
+Controle das respostas aos comentários da banca. Fonte: `COMENTÁRIOS sobre dissertação do Pablo.docx` (páginas referentes à versão de 18/09/2026) e gravação `2026_09_23_14_qualify_Pablo.mp3` (transcrição em `transcricao-qualificacao-2026-09-23-large-v3.md`).
+
+Este arquivo serve de base para a carta-resposta à banca. Cada item registra o apontamento, a resposta e onde ela foi aplicada.
+
+**Status:** ✅ feito · 🔄 em andamento · ⏳ aguardando decisão · ⬜ a fazer
+
+---
+
+## A. Ajustes de forma
+
+| # | Pág. | Apontamento | Resposta | Onde | Status |
+|---|---|---|---|---|---|
+| A1 | 3 | Resumo sem referências e com até 500 palavras (NBR 6028) | O resumo tem 388 palavras, portanto dentro do limite. Retirada a indicação de ano "(2023)" junto a Maciel no resumo, no *resumen* e no *abstract*; o autor segue nomeado sem remissão bibliográfica. | `capitulos/00-pre-textuais.md` l. 22, 28, 34 | ✅ |
+| A2 | 50 | Capítulo não precisa começar em nova página | Pendente de confirmação com o orientador, pois a NBR 14724 e o modelo do PPGPP costumam pedir seção primária em página própria. Se aprovado, basta tirar o `doc.add_page_break()` entre capítulos em `scripts/md2docx.py`. | `scripts/md2docx.py` (laço principal) | ⏳ |
+| A3 | 50 | "apresentadas na seção 6.1": é mesmo 6.1? | A seção está correta (as mediações são detalhadas em 6.1), mas a redação dava a entender que elas já haviam sido apresentadas. Reescrito como remissão adiante: "detalhadas na seção 6.1" e "que a seção 6.1 detalha". | `capitulos/05-percurso-metodologico.md` l. 10 e 39 | ✅ |
+| A4 | todas | "Não é Tabela, é Quadro" | Pela Norma de Apresentação Tabular do IBGE, os elementos com dados numéricos são **tabelas**, e o nome foi mantido. O que os fazia parecer quadros era a grade fechada. O gerador agora forma as tabelas abertas (traço acima, sob o cabeçalho e abaixo, sem traços verticais) e mantém a grade só nos quadros textuais (Quadro 1). | `scripts/md2docx.py` (`tabela_aberta`) | ✅ |
+| A5 | 73 | De onde vem o aumento de R$ 1,70 mi para R$ 10,69 mi? | Incluída a remissão à Tabela 4, que traz a série do repasse ordinário: "que a Tabela 4 registra e o Gráfico 7 evidencia". | `capitulos/06-resultados.md` l. 220 | ✅ |
+| A6 | (não apontado) | Remissão errada na seção 6.2.3 | "Tabelas 1 e 3" corrigido para "Tabelas 1 e 4" (a Tabela 3 é a rede de escolas; a série de gasto é a Tabela 4). | `capitulos/06-resultados.md` l. 311 | ✅ |
+
+## B. Gráficos
+
+| # | Pág. | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| B1 | 63 | Escala confusa (valores entre parênteses); o gráfico é necessário? | Rever o Gráfico 4, que repete a Tabela 2, e deixar a escala clara | ⬜ |
+| B2 | 64 | Gráfico redundante com a tabela; comentar que Porto Velho tem mais da metade do que vai aos dez maiores; mostrar todos os municípios? | Conferir o número de Porto Velho; comentário no texto; série dos 52 municípios em apêndice (Tabela 11 já existe) | ⬜ |
+| B3 | 67 | Gráfico 6: R² baixo, alta dispersão, não confiável como regressão | Tirar a linha de tendência ou mostrar o R², e ler o resultado como dispersão com tendência, como momento empírico, não como modelo | ⬜ |
+
+## C. Acréscimos de análise
+
+| # | Pág. | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| C1 | 65, 78 | Incluir uma variável de pobreza por município (extrema pobreza, baixa renda, desemprego) como base de comparação entre as duas políticas | Famílias em pobreza e extrema pobreza no CadÚnico por município (VIS Data/CECAD); avaliar a PNAD Contínua ou o Censo 2022 para desocupação | ⬜ |
+| C2 | 14, 47 | Hipótese de inter-relação dialética: o BF ajuda a manter o aluno no integral, e o integral ajuda a sair da pobreza e do BF | Incorporar à introdução (hipótese) e à seção 6.5 (articulação das mediações), tratando as duas políticas como momentos de uma mesma totalidade | ⬜ |
+| C3 | 14, 47 | Há evidências em RO sobre a efetividade da educação integral contra a pobreza? Em que proporção o integral gera empregos e sustentabilidade social? | Busca de literatura (agente `buscador-artigos`) e de dados; se não houver evidência local, declarar a lacuna | ⬜ |
+| C4 | 89 | Variação do SAERO (LP +10 e −8): dá para concluir algo? Há explicação oficial? | Procurar os relatórios SEDUC/CAEd; se não houver explicação, dizer explicitamente que a oscilação não autoriza conclusão | ⬜ |
+
+## D. Produto técnico
+
+| # | Pág. | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| D1 | 92 | Qual é a ideia do produto que sairá da dissertação? | Decisão do autor com o orientador. Opções a discutir: nota técnica à SEDUC/GEI, painel de monitoramento do gasto do PEI, relatório de acompanhamento | ⏳ |
+
+## Comentários de apreço (sem ação)
+
+- p. 23: epígrafe considerada "muito importante".
+- p. 34: "Boa conclusão."
+- p. 65: Gráfico 5 elogiado.
+
+## E. Apontamentos orais (gravação)
+
+Reconstruídos da transcrição `transcricao-qualificacao-2026-09-23-large-v3.md`; a do modelo `small` fica só como registro. A gravação cobre os cerca de 44 min finais da fala da banca. Nomes próprios e termos técnicos saíram deformados no áudio, e os marcados com (?) precisam de confirmação.
+
+**Documentos que ainda vão chegar:** o examinador disse que preparou **cerca de 16 páginas de comentários** (0:00:56) e que vai **mandar as sugestões e "perguntinhas"** por escrito (0:07:15; 0:40:20). Quando chegarem, cruzar com esta seção.
+
+### E.1 Problema, hipótese e objetivos
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E1 | 0:00:00–0:00:42; 0:39–0:41 | **Reorientar a comparação.** Deixar de identificar qual política dá "maior retorno social" e investigar como cada uma intervém em dimensões distintas da reprodução social e do enfrentamento das desigualdades. "Menos comparação custo e retorno" entre duas políticas não equivalentes, "e mais análise comparativa das formas de intervenção do Estado" sobre a reprodução social. Não é abandonar a proposta, é reorientar. | Afeta problema, hipótese, objetivo geral, Cap. 5 (l. 10), considerações finais e talvez o título. **Decidir com o orientador antes de reescrever.** | ⏳ |
+| E2 | 0:01:22–0:02:42 | A introdução é adequada ao objeto, mas o problema cai no **custo-benefício**, que o próprio texto quer superar. Pensar em reformular o problema. | Depende do E1 | ⬜ |
+| E3 | 0:03:35–0:04:06 | "**Eficácia da sustentabilidade social**" (objetivo geral) é expressão imprecisa. | Reformular o objetivo geral | ⬜ |
+| E4 | 0:04:06–0:07:15 | **Objetivos específicos** têm de dialogar com a estrutura do texto e com as três mediações. Sugestão lida pelo examinador (reconstituída): (1) analisar a trajetória histórica e institucional do Bolsa Família e da educação integral em RO (2019–2025); (2) examinar a evolução e a composição dos recursos públicos das duas políticas, identificando prioridades, tendências e distâncias; (3) analisar os arranjos políticos e institucionais e os sujeitos envolvidos; (4) identificar as concepções de Estado e de sustentabilidade social presentes nas duas políticas, considerando as perspectivas neoliberal, de bem-estar social e contra-hegemônica; (5) analisar, pela articulação das mediações econômica, política e ideológica, as contradições, os limites e as possibilidades das duas políticas no enfrentamento das desigualdades sociais e educacionais. | Adotar como base, conferindo com o texto escrito que ele enviar | ⬜ |
+
+### E.2 Capítulo 2 (Estado e políticas públicas)
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E5 | 0:08:14–0:09:05 | **Apropriar-se mais de Gramsci:** aparelhos privados de hegemonia, como o Estado capitalista se estrutura, consenso na construção da política. | Reforçar o capítulo | ⬜ |
+| E6 | 0:09:54–0:10:01; 0:12:29 | Fazer o debate das **mediações entre Estado, classes sociais e relações de produção** em teoria marxista; incorporar mais claramente as **relações de classe**. | Reforçar o capítulo | ⬜ |
+| E7 | 0:10:28–0:11:18 | Indicação de leitura: **Janete M. Lins de Azevedo, *A educação como política pública*** (no áudio, "Maria Janete ... Azevedo, Educação como Política"; nome a confirmar). Trabalha os tipos de Estado (liberal, bem-estar, neoliberal) e a política educacional como expressão histórica de relações sociais, e não como produto técnico-administrativo. | Obter o PDF para `/literatura/` e incorporar | ⬜ |
+| E8 | 0:13:14–0:14:22 | **Mascaro** (p. 22) é ótimo, mas logo depois o texto dá um salto e passa ao assunto seguinte sem fazer a mediação. Isso acontece também em outros pontos. Manter Mascaro presente no Cap. 2. | Costurar a passagem da p. 22; procurar outros saltos | ⬜ |
+| E9 | 0:14:30–0:15:04 | **Serviço Social marxista do Rio de Janeiro**: boa escola, "fundada pelo José Paulo Netto" (no áudio, "José Paulo Terra"), com teses recentes sobre o Bolsa Família. | Busca de literatura (`buscador-artigos`): José Paulo Netto, Marilda Iamamoto (?), teses UFRJ/UERJ sobre o PBF | ⬜ |
+
+### E.3 Capítulo 3 (Sustentabilidade social)
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E10 | 0:15:11–0:17:28 | É o capítulo que precisa de **maior precisão conceitual**. A sustentabilidade social contra-hegemônica é uma categoria dialética ou uma categoria construída pela própria pesquisa a partir do referencial? Se for construída, ótimo, mas isso tem de ser dito. | Declarar explicitamente o estatuto da categoria | ⬜ |
+| E11 | 0:17:28–0:17:53 | Demonstrar **como se passa das categorias** trabalho, necessidades humanas, emancipação e formação omnilateral **para** a sustentabilidade social. | Seção de mediação conceitual no Cap. 3 | ⬜ |
+| E12 | 0:18:09–0:19:55 | **Retorno social** também precisa de crítica categorial. Risco: a definição da categoria já contém a conclusão (a de que a educação integral daria mais retorno que a transferência de renda), e isso aparece na introdução. | Revisar a introdução e o Cap. 3; ligado ao E1 | ⬜ |
+| E13 | 0:20:05–0:20:44 | Fundar a discussão em como as políticas atuam na **reprodução social**, nas **formas de dominação de classe** e nas **necessidades humanas**. A transferência de renda tem caráter de preservação da vida e de **reprodução da força de trabalho**. | Considerações finais e 6.5 | ⬜ |
+| E14 | 0:20:52–0:21:31 | Questão de **ordenamento** no Cap. 3 envolvendo o Estado de bem-estar (provavelmente a ordem de apresentação dos polos). | Confirmar o que ele quis dizer (texto escrito) | ⏳ |
+| E15 | 0:21:45–0:23:48 | **Não tratar tudo como neoliberalismo.** Explicar o que é o Estado social e o que o neoliberalismo fez com ele. Indicações: **Robert Castel**, *As metamorfoses da questão social* (desconstrução da sociedade salarial), e **David Harvey**, *O neoliberalismo: história e implicações* (no áudio, "dentro de Harvard"). | Obter os PDFs; matizar o polo neoliberal | ⬜ |
+| E16 | 0:24:07–0:24:44 | Reforçar que as duas políticas **não são alternativas concorrentes**. | Converge com o comentário escrito das p. 14 e 47 (item C2) | ⬜ |
+
+### E.4 Capítulo 4 (Bolsa Família e educação integral)
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E17 | 0:25:03–0:26:34 | Aprofundar a **distância entre educação integral e formação omnilateral**. Onde estão os documentos que mostram que a política teve formação omnilateral na origem? Para sustentar a categoria, investigar o currículo, a organização do trabalho escolar e as condições docentes efetivamente oferecidas. | Cap. 4 e 6.4.2 | ⬜ |
+| E18 | 0:27:00–0:28:21 | Mostrar os **trechos do currículo** sobre projeto de vida, empreendedorismo e educação financeira, e ligá-los aos **aparelhos privados de hegemonia**. Indicou uma **tese** sobre a implementação de programa semelhante em São Paulo (protagonismo, empreendedorismo, "o jovem é aquilo que escolhe ser"); autor e instituição ininteligíveis no áudio. Trazer algo mais empírico. | Citar os documentos curriculares do PEI/ENT; localizar a tese | ⬜ |
+| E19 | 0:28:27–0:28:47 | Síntese do examinador: a transferência de renda, à luz da crítica de Marx, não visa à emancipação e acomoda as desigualdades; a educação integral é uma política desenhada por aparelhos privados de hegemonia. | Referência para 6.4 e considerações finais | ⬜ |
+
+### E.5 Capítulo 5 (Percurso metodológico)
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E20 | 0:29:07–0:31:19 | **Principal sugestão para o capítulo:** transformar as categorias em **dimensões observáveis**, com um **quadro metodológico** (categoria, definição, indicador, fonte). Ampliar a base: recursos, beneficiários, matrículas, gasto por aluno na escola integral, estabilidade do financiamento, implementação, atores, condições de vida, acesso e permanência, concepções de pobreza, educação, Estado e direitos nas leis. Dizer quais bases foram usadas. | Novo quadro na seção 5.3 | ⬜ |
+
+### E.6 Capítulo 6 (Resultados)
+
+| # | Tempo | Apontamento | Proposta | Status |
+|---|---|---|---|---|
+| E21 | 0:32:06–0:32:35 | As mediações estão **organizadas formalmente**, mas precisam de **mais densidade empírica**. | Ver E22 a E26 | ⬜ |
+| E22 | 0:32:40–0:33:09 | **Documentos do Bolsa Família:** não só a legislação, mas o projeto e seus objetivos, lidos à luz do referencial crítico. | Coleta de documentos do PBF | ⬜ |
+| E23 | 0:33:20–0:34:44 | A mediação econômica é a mais desenvolvida. **O Gráfico 4 é incompreensível.** Incluir por município: população, famílias no CadÚnico, famílias beneficiárias, cobertura, valor transferido e **indicadores de pobreza**. | Converge com B1 e C1 | ⬜ |
+| E24 | 0:34:44–0:35:04 | Para a educação integral: investimento, matrículas, escolas, **gasto por aluno**, profissionais, condições de trabalho, acesso e permanência. | Ampliar 6.2.2 | ⬜ |
+| E25 | 0:35:10–0:36:21 | **Mediação política:** além do desenho institucional, analisar acordos, interesses, **relações de força** e participação. Cautela ao classificar o Bolsa Família como neoliberal: é neoliberal, social-democrata ou outra coisa? | Reforçar 6.3; matizar a classificação | ⬜ |
+| E26 | 0:36:21–0:37:48 | **Mediação ideológica:** o currículo do projeto de vida, a educação financeira da reforma do ensino médio e os materiais de formação são ideologia materializada. Dar materialidade a cada mediação: o econômico com dados, o político com as correlações de força, o ideológico com os documentos. | Citar os documentos em 6.4 | ⬜ |
+| E27 | 0:37:56–0:38:31 | Fica em aberto como **demonstrar o retorno social**. Aparecem com menos força: condições de vida, acesso, permanência, trajetória escolar, efeitos sociais. | Ligado ao E1 e ao limite do estudo (5.4) | ⬜ |
+| E28 | 0:41:00–0:41:16 | Mais **cautela no uso dos indicadores** sociais e educacionais. | Revisão de 6.2 e 6.4.2 | ⬜ |
+| E29 | 0:41:23–0:43:02 | **Omnilateralidade:** o examinador duvida que ela exista fora do plano ideal, dada a divisão social do trabalho; a **politecnia** talvez seja mais próxima. Recomenda manter a perspectiva crítica, mas desenvolver o conceito com cuidado. | Precisar o conceito (Cap. 3 e 4) | ⬜ |
+
+### Fecho
+
+O examinador elogiou o trabalho por buscar criar, enfrentar os problemas de pesquisa e interpretá-los de forma criativa (0:43:29).

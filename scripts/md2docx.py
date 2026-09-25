@@ -302,11 +302,36 @@ def imagem(caminho_md, origem_rel):
     print("  imagem embutida ->", os.path.basename(caminho))
 
 
-def make_table(rows, com_borda=True):
+def bordas(el_pai, tag, lados):
+    """Define as bordas de uma tabela (tblBorders) ou célula (tcBorders): simples ou nil."""
+    b = OxmlElement(tag)
+    for lado, simples in lados:
+        e = OxmlElement('w:' + lado)
+        e.set(qn('w:val'), 'single' if simples else 'nil')
+        if simples:
+            e.set(qn('w:sz'), '8'); e.set(qn('w:space'), '0'); e.set(qn('w:color'), 'auto')
+        b.append(e)
+    el_pai.append(b)
+
+
+def tabela_aberta(t):
+    """Tabela no padrão IBGE (Normas de apresentação tabular): traço acima e abaixo
+    da tabela e sob o cabeçalho, sem traços verticais nas laterais nem entre colunas.
+    É o que distingue Tabela (dado numérico, aberta) de Quadro (textual, fechado)."""
+    tblPr = t._tbl.tblPr
+    bordas(tblPr, 'w:tblBorders', [('top', True), ('left', False), ('bottom', True),
+                                   ('right', False), ('insideH', False), ('insideV', False)])
+    for cell in t.rows[0].cells:
+        bordas(cell._tc.get_or_add_tcPr(), 'w:tcBorders', [('bottom', True)])
+
+
+def make_table(rows, com_borda=True, aberta=False):
     ncol = max(len(r) for r in rows)
     t = doc.add_table(rows=len(rows), cols=ncol)
     if com_borda:
         t.style = "Table Grid"
+        if aberta:
+            tabela_aberta(t)
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for ri, row in enumerate(rows):
         for ci in range(ncol):
@@ -327,7 +352,7 @@ def make_table(rows, com_borda=True):
     return t
 
 
-def flush_table(buf, com_borda=True):
+def flush_table(buf, com_borda=True, aberta=False):
     rows = []
     for ln in buf:
         if re.match(r"^\s*\|?\s*[-:]+\s*(\|\s*[-:]+\s*)+\|?\s*$", ln):
@@ -335,7 +360,7 @@ def flush_table(buf, com_borda=True):
         cells = [c.strip() for c in ln.strip().strip('|').split('|')]
         rows.append(cells)
     if rows:
-        make_table(rows, com_borda=com_borda)
+        make_table(rows, com_borda=com_borda, aberta=aberta)
 
 
 # ---------------------------------------------------------- pré-textuais ---
@@ -708,13 +733,14 @@ for idx, (rel, is_chapter) in enumerate(FILES):
     if idx > 0:
         doc.add_page_break()
     tbuf = []
+    legenda = None   # "Tabela" abre a tabela no padrão IBGE; "Quadro" mantém a grade
     for ln in lines:
         raw = ln.rstrip("\n")
         s = raw.strip()
         if s.startswith("|") and s.endswith("|"):
             tbuf.append(raw); continue
         elif tbuf:
-            flush_table(tbuf); tbuf = []
+            flush_table(tbuf, aberta=(legenda == "Tabela")); tbuf = []
         if s.startswith("<!--"):
             continue
         if s == "":
@@ -732,8 +758,10 @@ for idx, (rel, is_chapter) in enumerate(FILES):
         elif s.startswith(">"):
             longquote(s.lstrip(">").strip())
         elif re.match(r"^\*\*Tabela\b", s):
+            legenda = "Tabela"
             centered_bold(s, estilo="Legenda-Tabela")
         elif re.match(r"^\*\*(Quadro|Gráfico|Figura)\b", s):
+            legenda = re.match(r"^\*\*(\w+)", s).group(1)
             centered_bold(s, estilo="Legenda-Ilustracao")
         elif s.startswith(("Fonte:", "Legenda:", "Nota:")):
             small_caption(s)
@@ -741,7 +769,7 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             fi = False if rel == "REFERENCIAS.md" else True
             body(s, first_indent=fi)
     if tbuf:
-        flush_table(tbuf)
+        flush_table(tbuf, aberta=(legenda == "Tabela"))
 
 out = os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % DATA)
 doc.save(out)
