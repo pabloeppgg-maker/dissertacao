@@ -77,6 +77,8 @@ Convém decompor esse crescimento, porque suas duas parcelas têm pesos muito di
 
 Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
+Nota: cada série é dividida pelo seu próprio valor de 2019 e multiplicada por 100. O índice 200 indica o dobro do nível de 2019; o índice 532, 5,3 vezes esse nível. As duas séries de valor ficam abaixo de 100 em 2020 e 2021 porque, no período do Auxílio Emergencial, a base do programa não registra a transferência efetivamente paga.
+
 O afastamento entre as curvas é o dado. O volume real transferido chega a 532 em 2025, e o valor médio por família, a 314, enquanto a cobertura alcança apenas 169. Dito de outro modo, o Estado passou a gastar cinco vezes mais em termos reais, mas atende menos do que o dobro das famílias de 2019. O crescimento do dispêndio deve-se, em sua maior parte, à elevação do que cabe a cada família, e não à incorporação de novos beneficiários.
 
 O achado qualifica a leitura da política. Uma expansão de gasto pode significar tanto o alargamento do público protegido quanto o aprofundamento da proteção de quem já estava dentro. Aqui é predominantemente a segunda. A focalização, como critério de acesso, permanece: o programa elevou o piso de quem já era elegível sem alterar de modo correspondente a fronteira de quem entra. É uma inflexão de intensidade, não de abrangência, e essa distinção será decisiva quando se examinar, na mediação ideológica, a que concepção de sustentabilidade social a transferência responde.
@@ -99,25 +101,19 @@ A distribuição territorial dos recursos completa o quadro da mediação econô
 
 Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-Nota: a composição dos cinco e dos dez maiores é recalculada em cada exercício, de modo que a série acompanha a concentração e não um conjunto fixo de municípios. A tabela completa dos 52 municípios consta do Apêndice A.
+Nota: a composição dos cinco e dos dez maiores é recalculada em cada exercício, de modo que a série acompanha a concentração e não um conjunto fixo de municípios. A série completa dos 52 municípios consta do Apêndice A (Tabela 11).
 
-O Gráfico 4 acompanha os três cortes da tabela ao longo do recorte e torna visível o momento em que a concentração passa a crescer.
+A concentração não apenas é alta, como aumenta em todos os cortes. Porto Velho passa de 32,8% para 38,0% do valor transferido no Estado, os cinco maiores municípios de 50,0% para 57,8% e os dez maiores de 63,3% para 70,9%. Nos cinco e nos dez maiores, o movimento é contínuo a partir de 2022; em Porto Velho, a alta é interrompida apenas pelo recuo de 2024. Em todos os casos, o aumento coincide, no tempo, com a elevação do benefício examinada acima.
 
-**Gráfico 4 — Concentração territorial da transferência de renda federal em Rondônia: Porto Velho, cinco e dez maiores municípios (2019–2025, em % do valor real transferido no Estado)**
-
-![Participação de Porto Velho, dos cinco maiores e dos dez maiores municípios no valor real transferido pela política federal de transferência de renda em Rondônia, ano a ano, entre 2019 e 2025](../Dados%20pesquisa/graficos_bf/12_concentracao_serie.png)
-
-Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
-
-A concentração não apenas é alta, como aumenta em todos os cortes. Porto Velho passa de 32,8% para 38,0% do valor transferido no Estado, os cinco maiores municípios de 50,0% para 57,8% e os dez maiores de 63,3% para 70,9%. O movimento é contínuo a partir de 2022 e coincide, no tempo, com a elevação do benefício examinada acima.
+O peso da capital é mais expressivo do que os percentuais isolados sugerem. Sozinho, Porto Velho recebe mais da metade do que se destina aos dez maiores municípios: 52% em 2019 (32,8 de 63,3 pontos) e 54% em 2025 (38,0 de 70,9). A concentração no topo é, portanto, sobretudo concentração na capital.
 
 Há aqui uma articulação que o dado agregado não mostra. A mesma inflexão que elevou o valor por família tornou a distribuição territorial mais desigual, porque o benefício maior incidiu sobre uma base de beneficiários já concentrada nos municípios de maior porte. A política ampliou a proteção sem redistribuí-la no território, e a expansão do gasto reproduziu, em escala maior, a geografia da pobreza que encontrou.
 
 Essa concentração não é anomalia, mas expressão da própria distribuição desigual da população e da pobreza no território rondoniense. Ela remete ao que Maciel (2013, p. 74) descreve como o duplo caráter das desigualdades brasileiras, que se reproduzem tanto entre as regiões quanto no interior de cada uma delas, de modo que a capital concentra simultaneamente a maior massa de beneficiários e as maiores carências.
 
-O Gráfico 5 desce ao detalhe municipal e mostra que o movimento não é uniforme entre os maiores.
+O Gráfico 4 desce ao detalhe municipal e mostra que o movimento não é uniforme entre os maiores.
 
-**Gráfico 5 — Participação dos dez maiores municípios no valor real transferido pela política federal de transferência de renda em Rondônia (2019 e 2025)**
+**Gráfico 4 — Participação dos dez maiores municípios no valor real transferido pela política federal de transferência de renda em Rondônia (2019 e 2025)**
 
 ![Participação dos dez maiores municípios de Rondônia no valor real transferido pela política federal de transferência de renda, comparando 2019 e 2025](../Dados%20pesquisa/graficos_bf/10_concentracao_municipios.png)
 
@@ -125,15 +121,15 @@ Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do
 
 O contraste interno ao grupo é instrutivo. Ji-Paraná mais que dobra sua participação, de 2,7% para 5,6%, e Ariquemes e Cacoal também avançam. Em sentido inverso, Candeias do Jamari recua de 4,0% para 2,8%, Vilhena de 4,0% para 3,6% e Guajará-Mirim de 4,6% para 4,3%. Não se trata, portanto, de um deslocamento geral rumo à capital, mas de uma recomposição em que alguns polos regionais ganham peso enquanto outros municípios, inclusive alguns de forte presença do programa em 2019, perdem posição relativa.
 
-Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica dessa relação, tomaram-se, nos 52 municípios rondonienses, a cobertura da transferência de renda, medida em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, medida pela proporção de matrículas em jornada integral na educação básica, segundo os microdados do Censo Escolar de 2025. Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral, a ser precisada quando incorporados os dados de investimento da Secretaria de Estado da Educação. A relação entre as duas grandezas está representada no Gráfico 6.
+Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica dessa relação, tomaram-se, nos 52 municípios rondonienses, a cobertura da transferência de renda, medida em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, medida pela proporção de matrículas em jornada integral na educação básica, segundo os microdados do Censo Escolar de 2025. Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral, a ser precisada quando incorporados os dados de investimento da Secretaria de Estado da Educação. A relação entre as duas grandezas está representada no Gráfico 5.
 
-**Gráfico 6 — Cobertura da transferência de renda e oferta de educação em tempo integral nos municípios de Rondônia (2025)**
+**Gráfico 5 — Cobertura da transferência de renda e oferta de educação em tempo integral nos municípios de Rondônia (2025)**
 
 ![Dispersão entre a cobertura do Bolsa Família por mil habitantes e a proporção de matrículas em tempo integral nos 52 municípios de Rondônia em 2025](../dispersao_integral_bf_ro.png)
 
 Fonte: elaboração própria a partir dos microdados do Censo Escolar 2025 (INEP), do VIS Data 3/SAGI-MDS (Bolsa Família) e da população residente do Censo Demográfico 2022 (IBGE).
 
-O que a dispersão sugere é uma tendência inversa. Os municípios em que a transferência de renda alcança maior parcela da população tendem a apresentar menor oferta de educação em tempo integral, associação que o coeficiente de correlação de Pearson estima em -0,34, significativo ao nível de 5%, e o de Spearman em -0,31. Trata-se de vínculo fraco a moderado, que responde por cerca de 11% da variação observada, estatisticamente distinto de zero, mas longe de determinar o fenômeno. O número, isolado, nada conclui. Vale aqui a advertência já formulada nesta mediação: na perspectiva dialética a quantidade é uma qualidade, e o dado só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82).
+O que a dispersão sugere é uma tendência inversa. Os municípios em que a transferência de renda alcança maior parcela da população tendem a apresentar menor oferta de educação em tempo integral, associação que o coeficiente de correlação de Pearson estima em -0,34, significativo ao nível de 5%, e o de Spearman em -0,31. Trata-se de vínculo fraco a moderado, que responde por cerca de 11% da variação observada (R² = 0,11), estatisticamente distinto de zero, mas longe de determinar o fenômeno. A dispersão dos pontos é alta, e por isso o gráfico não traz reta ajustada: o dado indica uma tendência, não um modelo capaz de explicar a oferta de tempo integral pela cobertura da transferência de renda. O número, isolado, nada conclui. Vale aqui a advertência já formulada nesta mediação: na perspectiva dialética a quantidade é uma qualidade, e o dado só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82).
 
 Recolocada nesse movimento, a tendência inversa informa algo sobre o modo como o Estado se distribui no território. A política que assegura a manutenção imediata da vida chega com mais força justamente onde a privação é maior, ao passo que a política de potencial formativo se faz menos presente nesses mesmos territórios. Reencontra-se, no plano espacial, o duplo caráter das desigualdades de que fala Maciel (2013, p. 74), que se reproduzem entre as regiões e no interior de cada uma delas. A sustentabilidade de sobrevivência recobre o Estado de modo mais homogêneo, enquanto a possibilidade emancipatória, ainda quando ofertada, distribui-se de maneira desigual e regressiva. Essa leitura permanece provisória, restrita à oferta e não ao investimento, e só se completará no confronto econômico entre as duas políticas, uma vez incorporados os dados do PEI.
 
@@ -183,7 +179,7 @@ Nota: o tamanho de cada termo é proporcional ao valor empenhado nas notas em qu
 
 A figura antecipa, em outro registro, o que a Tabela 7 medirá adiante: o gasto próprio da política é, em sua quase totalidade, a folha de gratificação do Ensino Médio em tempo integral. Trata-se de uma representação do texto das notas, e não de uma medida adicional. Seu valor é o de mostrar que a separação adotada na Tabela 4 corresponde a dois vocabulários distintos no próprio registro administrativo, e não a uma partição imposta pela pesquisa.
 
-A distinção não é um refinamento técnico, mas uma exigência analítica. Tomar as duas naturezas como uma só equivale a imputar ao programa o custeio ordinário da escola pública, superestimando o esforço específico do Estado na política que se examina. Por essa razão, adota-se como medida principal o gasto específico do programa, e apresenta-se a leitura ampla como referência complementar, na Tabela 4 e no Gráfico 7.
+A distinção não é um refinamento técnico, mas uma exigência analítica. Tomar as duas naturezas como uma só equivale a imputar ao programa o custeio ordinário da escola pública, superestimando o esforço específico do Estado na política que se examina. Por essa razão, adota-se como medida principal o gasto específico do programa, e apresenta-se a leitura ampla como referência complementar, na Tabela 4 e no Gráfico 6.
 
 **Tabela 4 — Investimento na política estadual de educação integral em Rondônia, por natureza do dispêndio (2019–2025, em R$ de dezembro de 2025)**
 
@@ -199,7 +195,7 @@ A distinção não é um refinamento técnico, mas uma exigência analítica. To
 
 Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-**Gráfico 7 — Composição do investimento na política estadual de educação integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
+**Gráfico 6 — Composição do investimento na política estadual de educação integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
 
 ![Composição do gasto com a política estadual de educação integral em Rondônia entre 2019 e 2025, distinguindo o gasto específico dos programas do repasse ordinário às escolas participantes](../Dados%20pesquisa/graficos_pei/composicao_gasto_pei_2019_2025.png)
 
@@ -209,15 +205,15 @@ O primeiro traço a reter é a ordem de grandeza. Em nenhum exercício do perío
 
 O segundo traço é o movimento. Entre 2019 e 2023 o investimento específico mantém-se num patamar relativamente estável, entre R$ 9,88 milhões e R$ 13,98 milhões, com máximo em 2022. A partir de 2024 esse patamar se rompe: o gasto cai para R$ 10,79 milhões e, em 2025, para R$ 6,75 milhões, retração real de 47,1% em relação a 2023. Em valores constantes, o Estado destinou ao programa, no último exercício examinado, cerca de dois terços do que lhe destinava em 2019, quando a educação em tempo integral ainda constituía experiência restrita ao Ensino Médio sob a Lei Complementar nº 940, de 10 de abril de 2017 (Rondônia, 2017). A participação no orçamento da Secretaria declina de modo mais contínuo, de 0,50% em 2019 para 0,21% em 2025.
 
-O Gráfico 8 isola a última coluna da Tabela 4 e situa a inflexão em relação à lei que institucionalizou o programa.
+O Gráfico 7 isola a última coluna da Tabela 4 e situa a inflexão em relação à lei que institucionalizou o programa.
 
-**Gráfico 8 — Participação do gasto específico da política estadual de educação integral no total empenhado pela SEDUC (2019–2025)**
+**Gráfico 7 — Participação do gasto específico da política estadual de educação integral no total empenhado pela SEDUC (2019–2025)**
 
 ![Participação percentual do gasto específico da política estadual de educação integral no total empenhado pela Secretaria de Estado da Educação de Rondônia, por exercício, entre 2019 e 2025](../Dados%20pesquisa/graficos_pei/participacao_pei_seduc.png)
 
 Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
 
-O terceiro traço é a inversão de composição que a Tabela 4 registra e o Gráfico 7 evidencia. Enquanto o gasto específico recua, o repasse ordinário às escolas do programa cresce de R$ 1,70 milhão para R$ 10,69 milhões, movimento coerente com a ampliação do número de unidades participantes. A proporção entre os dois se inverte por completo: em 2019 o gasto próprio respondia por 85,3% do total identificado, ao passo que em 2025 é o repasse ordinário que responde por 61,3%. No último exercício, portanto, o Estado transfere às escolas do programa mais recursos a título de custeio comum da rede do que investe no que o programa tem de próprio.
+O terceiro traço é a inversão de composição que a Tabela 4 registra e o Gráfico 6 evidencia. Enquanto o gasto específico recua, o repasse ordinário às escolas do programa cresce de R$ 1,70 milhão para R$ 10,69 milhões, movimento coerente com a ampliação do número de unidades participantes. A proporção entre os dois se inverte por completo: em 2019 o gasto próprio respondia por 85,3% do total identificado, ao passo que em 2025 é o repasse ordinário que responde por 61,3%. No último exercício, portanto, o Estado transfere às escolas do programa mais recursos a título de custeio comum da rede do que investe no que o programa tem de próprio.
 
 O total, tomado sem distinção de natureza, oscilaria entre R$ 17 milhões e R$ 23 milhões e sugeriria uma trajetória de suave declínio. É essa aparência que a decomposição desfaz: o que sustenta o agregado nos últimos exercícios não é o investimento no programa, mas o custeio ordinário de uma rede que se ampliou.
 
@@ -241,7 +237,7 @@ Fonte: elaboração própria a partir dos registros de execução orçamentária
 
 Nota: a coluna FUNDEB reúne os códigos 18 (2019–2022) e 540 (2023–2025), que registram a repartição intraestadual do fundo; nenhuma nota da série corre pelos códigos da complementação da União (541 a 543). O travessão indica ausência de nota na origem no exercício.
 
-**Gráfico 9 — Composição do gasto próprio com a política estadual de educação integral segundo a origem da fonte (2019–2025, em R$ de dezembro de 2025)**
+**Gráfico 8 — Composição do gasto próprio com a política estadual de educação integral segundo a origem da fonte (2019–2025, em R$ de dezembro de 2025)**
 
 ![Composição do gasto próprio com a política estadual de educação integral em Rondônia entre 2019 e 2025, segundo a origem federal, do FUNDEB ou do tesouro estadual da fonte de recurso](../Dados%20pesquisa/graficos_pei/origem_fonte_pei.png)
 
@@ -419,7 +415,7 @@ Fonte: elaboração própria a partir da resposta da Gerência de Educação Int
 
 Nota: médias simples das doze escolas com resultado nos três anos, na escala do Sistema de Avaliação da Educação Básica. A décima terceira unidade da rede não foi avaliada em 2023.
 
-**Gráfico 10 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
+**Gráfico 9 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
 
 ![Proficiência média em Língua Portuguesa e em Matemática nas escolas do Programa Escola do Novo Tempo em Rondônia, entre 2023 e 2025, na escala do Sistema de Avaliação da Educação Básica](../Dados%20pesquisa/graficos_pei/saero_proficiencia_2023_2025.png)
 

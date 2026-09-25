@@ -16,16 +16,16 @@ Este arquivo serve de base para a carta-resposta à banca. Cada item registra o 
 | A2 | 50 | Capítulo não precisa começar em nova página | Pendente de confirmação com o orientador, pois a NBR 14724 e o modelo do PPGPP costumam pedir seção primária em página própria. Se aprovado, basta tirar o `doc.add_page_break()` entre capítulos em `scripts/md2docx.py`. | `scripts/md2docx.py` (laço principal) | ⏳ |
 | A3 | 50 | "apresentadas na seção 6.1": é mesmo 6.1? | A seção está correta (as mediações são detalhadas em 6.1), mas a redação dava a entender que elas já haviam sido apresentadas. Reescrito como remissão adiante: "detalhadas na seção 6.1" e "que a seção 6.1 detalha". | `capitulos/05-percurso-metodologico.md` l. 10 e 39 | ✅ |
 | A4 | todas | "Não é Tabela, é Quadro" | Pela Norma de Apresentação Tabular do IBGE, os elementos com dados numéricos são **tabelas**, e o nome foi mantido. O que os fazia parecer quadros era a grade fechada. O gerador agora forma as tabelas abertas (traço acima, sob o cabeçalho e abaixo, sem traços verticais) e mantém a grade só nos quadros textuais (Quadro 1). | `scripts/md2docx.py` (`tabela_aberta`) | ✅ |
-| A5 | 73 | De onde vem o aumento de R$ 1,70 mi para R$ 10,69 mi? | Incluída a remissão à Tabela 4, que traz a série do repasse ordinário: "que a Tabela 4 registra e o Gráfico 7 evidencia". | `capitulos/06-resultados.md` l. 220 | ✅ |
+| A5 | 73 | De onde vem o aumento de R$ 1,70 mi para R$ 10,69 mi? | Incluída a remissão à Tabela 4, que traz a série do repasse ordinário: "que a Tabela 4 registra e o Gráfico 6 evidencia" (Gráfico 7 antes da renumeração do item B2). | `capitulos/06-resultados.md` l. 220 | ✅ |
 | A6 | (não apontado) | Remissão errada na seção 6.2.3 | "Tabelas 1 e 3" corrigido para "Tabelas 1 e 4" (a Tabela 3 é a rede de escolas; a série de gasto é a Tabela 4). | `capitulos/06-resultados.md` l. 311 | ✅ |
 
 ## B. Gráficos
 
 | # | Pág. | Apontamento | Proposta | Status |
 |---|---|---|---|---|
-| B1 | 63 | Escala confusa (valores entre parênteses); o gráfico é necessário? | Rever o Gráfico 4, que repete a Tabela 2, e deixar a escala clara | ⬜ |
-| B2 | 64 | Gráfico redundante com a tabela; comentar que Porto Velho tem mais da metade do que vai aos dez maiores; mostrar todos os municípios? | Conferir o número de Porto Velho; comentário no texto; série dos 52 municípios em apêndice (Tabela 11 já existe) | ⬜ |
-| B3 | 67 | Gráfico 6: R² baixo, alta dispersão, não confiável como regressão | Tirar a linha de tendência ou mostrar o R², e ler o resultado como dispersão com tendência, como momento empírico, não como modelo | ⬜ |
+| B1 | 63 | Gráfico 3: escala confusa (valores entre parênteses); o gráfico é necessário? | Mantido, porque sustenta o argumento de que o crescimento foi de intensidade e não de abrangência. Os rótulos agora trazem a leitura pronta ("5,3 vezes o de 2019"), o eixo diz "Índice (2019 = 100)", a linha de 100 é identificada como nível de 2019 e uma Nota sob a fonte explica como ler o índice e por que as séries de valor ficam abaixo de 100 em 2020-2021. | ✅ |
+| B2 | 64 | Tabela 2 e Gráfico 4 redundantes; comentar que Porto Velho tem mais da metade do que vai aos dez maiores; mostrar todos os municípios? | Gráfico 4 retirado (repetia a Tabela 2; também citado como incompreensível na arguição, E23). Novo parágrafo: Porto Velho recebe 52% do que vai aos dez maiores em 2019 e 54% em 2025. A Nota da Tabela 2 remete à série dos 52 municípios (Apêndice A, Tabela 11). Os Gráficos 5 a 10 passaram a 4 a 9. Corrigida também a afirmação de que a alta era contínua em todos os cortes: em Porto Velho há recuo em 2024. | ✅ |
+| B3 | 67 | Gráfico 6 (agora 5): R² baixo, alta dispersão, não confiável como regressão | Retirados a reta ajustada, a equação e o título embutido; mantidos n, Pearson, Spearman e R² = 0,11, com vírgula decimal. O texto passa a dizer que a dispersão é alta e que o dado indica uma tendência, não um modelo. A equação continua registrada em `resultado_correlacao.txt`. | ✅ |
 
 ## C. Acréscimos de análise
 

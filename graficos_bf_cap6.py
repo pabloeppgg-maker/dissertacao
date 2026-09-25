@@ -103,7 +103,11 @@ def grafico_a(sintese):
         # Rotulo direto no fim de cada linha: alem de dispensar a busca na
         # legenda, e' o "relief" que o validador exige para o verde, cujo
         # contraste contra o fundo claro fica abaixo de 3:1.
-        ax.annotate(" %s (%s)" % (nome, virgula("%.0f" % valores[-1])),
+        # O rotulo traz a leitura do indice ja feita ("5,3 vezes o de 2019"):
+        # o numero do indice entre parenteses confundia a banca (23/09/2026).
+        vezes = valores[-1] / 100
+        ax.annotate(" %s:\n %s %s o de 2019" % (nome, virgula("%.1f" % vezes),
+                                                 "vez" if vezes < 2 else "vezes"),
                     (anos[-1], valores[-1]), textcoords="offset points",
                     xytext=(6, 0), va="center", fontsize=9, color=TINTA2)
 
@@ -114,7 +118,10 @@ def grafico_a(sintese):
     ax.set_xticks(anos)
     ax.set_xlim(2018.85, 2026.9)
     ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: "%d" % v))
-    ax.set_ylabel("Índice: 2019 = 100", fontsize=9.5, color=TINTA2, labelpad=8)
+    ax.annotate("nível de 2019 = 100", xy=(2025.2, 100), xytext=(0, -9),
+                textcoords="offset points", ha="left", va="center",
+                fontsize=8, color=MUTED)
+    ax.set_ylabel("Índice (2019 = 100)", fontsize=9.5, color=TINTA2, labelpad=8)
     fig.tight_layout()
     saida = os.path.join(DEST, "09_indice_cobertura_e_valor.png")
     fig.savefig(saida, facecolor="white", bbox_inches="tight")

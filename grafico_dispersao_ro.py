@@ -1,5 +1,9 @@
 """
-Gráfico de dispersão + regressão + teste de significância
+Gráfico de dispersão + correlação + teste de significância
+
+Sem reta ajustada (banca de qualificação, 23/09/2026): com R² de 0,11 a dispersão
+é alta e a reta sugeria um modelo que a análise não sustenta; a equação segue
+registrada no resultado_correlacao.txt.
 Educação em tempo integral (Censo 2025) x Cobertura do Bolsa Família (2025)
 Nível: município - Rondônia (52 municípios)
 
@@ -44,12 +48,6 @@ def main():
     ax.scatter(x, y, s=45, color=ACCENT, alpha=0.75,
                edgecolor="white", linewidth=0.7, zorder=3)
 
-    # reta de regressão + faixa de confiança visual (95%)
-    xs = np.linspace(x.min(), x.max(), 100)
-    ys = slope * xs + intercept
-    ax.plot(xs, ys, color=INK, linewidth=1.8, zorder=4,
-            label=f"Reta: y = {slope:.3f}x + {intercept:.2f}")
-
     # rótulos SELETIVOS com deslocamento manual (evita poluir e encavalar os 52)
     # cada entrada: (dx, dy em pontos, alinhamento horizontal)
     destaque = {
@@ -77,7 +75,8 @@ def main():
     txt = (f"n = {n} municípios\n"
            f"Pearson  r = {r_p:.3f}  (p = {p_p:.3f}) {estrelas(p_p)}\n"
            f"Spearman ρ = {r_s:.3f}  (p = {p_s:.3f}) {estrelas(p_s)}\n"
-           f"R² = {r2:.3f}")
+           f"R² = {r2:.2f}")
+    txt = txt.replace(".", ",")   # vírgula decimal (texto em português)
     ax.text(0.97, 0.97, txt, transform=ax.transAxes, ha="right", va="top",
             fontsize=8.5, color=INK, family="monospace",
             bbox=dict(boxstyle="round,pad=0.5", facecolor="white",
@@ -88,8 +87,6 @@ def main():
                   fontsize=9.5, color=INK)
     ax.set_ylabel("Matrículas em tempo integral — % da educação básica (Censo 2025)",
                   fontsize=9.5, color=INK)
-    ax.set_title("Educação em tempo integral × Bolsa Família nos municípios de Rondônia",
-                 fontsize=11.5, color=INK, pad=12)
     ax.yaxis.set_major_formatter(PercentFormatter(decimals=0))
     ax.grid(True, color=GRID, linewidth=0.7, zorder=0)
     for s in ["top", "right"]:
@@ -97,7 +94,6 @@ def main():
     for s in ["left", "bottom"]:
         ax.spines[s].set_color(MUTED)
     ax.tick_params(colors=MUTED)
-    ax.legend(loc="lower left", fontsize=8, frameon=False)
 
     fig.tight_layout()
     fig.savefig(PNG, bbox_inches="tight")
