@@ -8,9 +8,15 @@ BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Rev
 
 BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
-BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, Brasília, DF, 30 dez. 2021a.
+BRASIL. Decreto nº 9.396, de 30 de maio de 2018. Altera o Decreto nº 5.209, de 17 de setembro de 2004, e o Decreto nº 7.492, de 2 de junho de 2011, para reajustar valores referenciais de caracterização das situações de pobreza e de extrema pobreza e os de benefícios do Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 1 jun. 2018.
 
-BRASIL. Ministério da Economia. Secretaria do Tesouro Nacional. **Portaria nº 710, de 25 de fevereiro de 2021**. Estabelece a classificação das fontes ou destinações de recursos a ser utilizada por Estados, Distrito Federal e Municípios. Texto atualizado até a Portaria STN/MF nº 1.701, de 4 de agosto de 2025. Brasília, DF: STN, 2021b. Disponível em: https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/fonte-ou-destinacao-de-recursos. Acesso em: 18 set. 2026.
+BRASIL. Decreto nº 10.852, de 8 de novembro de 2021. Regulamenta o Programa Auxílio Brasil, instituído pela Medida Provisória nº 1.061, de 9 de agosto de 2021. **Diário Oficial da União**: seção 1, edição extra, Brasília, DF, 8 nov. 2021a.
+
+BRASIL. Lei nº 14.284, de 29 de dezembro de 2021. Institui o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, Brasília, DF, 30 dez. 2021b.
+
+BRASIL. Ministério da Economia. Secretaria do Tesouro Nacional. **Portaria nº 710, de 25 de fevereiro de 2021**. Estabelece a classificação das fontes ou destinações de recursos a ser utilizada por Estados, Distrito Federal e Municípios. Texto atualizado até a Portaria STN/MF nº 1.701, de 4 de agosto de 2025. Brasília, DF: STN, 2021c. Disponível em: https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/fonte-ou-destinacao-de-recursos. Acesso em: 18 set. 2026.
+
+BRASIL. Decreto nº 11.013, de 29 de março de 2022. Altera o Decreto nº 10.852, de 8 de novembro de 2021, que regulamenta o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, edição extra, Brasília, DF, 29 mar. 2022.
 
 BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 20 jun. 2023.
 
@@ -112,6 +118,8 @@ PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a const
 
 PEREIRA, Potyara A. P. **Necessidades humanas**: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
 
+PONTES, Emanuelle. Aplicação do Sistema de Avaliação Educacional de Rondônia começa nesta segunda-feira, 20. **Governo do Estado de Rondônia**, Porto Velho, 17 nov. 2023. Disponível em: https://rondonia.ro.gov.br/aplicacao-do-sistema-de-avaliacao-educacional-de-rondonia-comeca-nesta-segunda-feira-20/. Acesso em: 25 set. 2026.
+
 RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. **Diário Oficial do Estado de Rondônia**, Porto Velho, 10 abr. 2017.
 
 RONDÔNIA. **Lei nº 4.337, de 24 de julho de 2018**. Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2019. Porto Velho: Casa Civil, 2018. Documento SEI nº 2399646, processo nº 0005.235331/2018-56.
@@ -125,6 +133,8 @@ RONDÔNIA. Controladoria-Geral do Estado. **Portal da Transparência do Estado d
 RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. **Resposta à solicitação de acesso às informações e aos dados**: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026b. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
 
 SACHS, Ignacy. **Desenvolvimento**: includente, sustentável, sustentado. Rio de Janeiro: Garamond, 2004.
+
+SANTOS, Elaine. Saero 2024: revelando indicadores e celebrando o avanço da educação em Rondônia. **Governo do Estado de Rondônia**, Porto Velho, 13 jun. 2025. Disponível em: https://rondonia.ro.gov.br/saero-2024-revelando-indicadores-e-celebrando-o-avanco-da-educacao-em-rondonia/. Acesso em: 25 set. 2026.
 
 SAVIANI, Dermeval. Trabalho e educação: fundamentos ontológicos e históricos. **Revista Brasileira de Educação**, v. 12, n. 34, p. 152-165, jan./abr. 2007.
 
