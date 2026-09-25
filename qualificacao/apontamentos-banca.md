@@ -90,7 +90,7 @@ Reconstruídos da transcrição `transcricao-qualificacao-2026-09-23-large-v3.md
 | # | Tempo | Apontamento | Proposta | Status |
 |---|---|---|---|---|
 | E17 | 0:25:03–0:26:34 | Aprofundar a **distância entre educação integral e formação omnilateral**. Onde estão os documentos que mostram que a política teve formação omnilateral na origem? Para sustentar a categoria, investigar o currículo, a organização do trabalho escolar e as condições docentes efetivamente oferecidas. | Cap. 4 e 6.4.2 | ⬜ |
-| E18 | 0:27:00–0:28:21 | Mostrar os **trechos do currículo** sobre projeto de vida, empreendedorismo e educação financeira, e ligá-los aos **aparelhos privados de hegemonia**. Indicou uma **tese** sobre a implementação de programa semelhante em São Paulo (protagonismo, empreendedorismo, "o jovem é aquilo que escolhe ser"); autor e instituição ininteligíveis no áudio. Trazer algo mais empírico. | Citar os documentos curriculares do PEI/ENT; localizar a tese | ⬜ |
+| E18 | 0:27:00–0:28:21 | Mostrar os **trechos do currículo** sobre projeto de vida, empreendedorismo e educação financeira, e ligá-los aos **aparelhos privados de hegemonia**. Indicou uma **tese** sobre a implementação de programa semelhante em São Paulo (protagonismo, empreendedorismo, "o jovem é aquilo que escolhe ser"); autor e instituição ininteligíveis no áudio. Trazer algo mais empírico. | Citar os documentos curriculares do PEI/ENT; localizar a tese. **Pista (25/09):** "Museu do Rapaz" na transcrição provavelmente é **Mauro Sala**, doutor em Educação pela FE-Unicamp (entre 2019 e 2022, conforme as notas biográficas de Piolli e Sala 2019 e 2022), coautor de Evaldo Piolli (membro da banca). Título da tese não localizado: BDTD e repositório da Unicamp exigem verificação de navegador. Conferir no Lattes/ORCID (0000-0002-2718-3826) ou perguntar a Piolli | 🔄 |
 | E19 | 0:28:27–0:28:47 | Síntese do examinador: a transferência de renda, à luz da crítica de Marx, não visa à emancipação e acomoda as desigualdades; a educação integral é uma política desenhada por aparelhos privados de hegemonia. | Referência para 6.4 e considerações finais | ⬜ |
 
 ### E.5 Capítulo 5 (Percurso metodológico)
@@ -116,3 +116,18 @@ Reconstruídos da transcrição `transcricao-qualificacao-2026-09-23-large-v3.md
 ### Fecho
 
 O examinador elogiou o trabalho por buscar criar, enfrentar os problemas de pesquisa e interpretá-los de forma criativa (0:43:29).
+
+## F. Leituras indicadas pela banca
+
+Na pasta `literatura/indicacoes-banca/` (acesso aberto, baixados em 25/09/2026):
+
+| Obra | Serve a | Status |
+|---|---|---|
+| Lopes (2024), *Ensino médio: criando um projeto moral para gerenciar o futuro dos jovens*, Cadernos de Pesquisa, v. 54 | E18, E26 | 📥 baixado, a ler |
+| Braggio e Silva (2023), *O projeto de vida no Novo Ensino Médio*, RIAEE, v. 18 | E18, E26 | 📥 baixado, a ler |
+| Silva e Demogalski (2023), *O Instituto Ayrton Senna e a reforma do ensino médio*, Revista Exitus, v. 13 | E18, E26 | 📥 baixado, a ler |
+| Jacomini e Silva (2018), *Relação público-privado na educação: produção acadêmica sobre o Instituto Ayrton Senna*, Rev. Diálogo Educacional, v. 18, n. 58, p. 922-948 | E18, E26 | 📥 baixado, a ler |
+
+Livros sem acesso aberto (comprar ou buscar na biblioteca): Azevedo, *A educação como política pública* (E7); Castel, *As metamorfoses da questão social* (E15); Harvey, *O neoliberalismo: história e implicações* (E15); Behring e Boschetti, *Política social: fundamentos e história* (E9). Netto (2001), "Cinco notas a propósito da 'questão social'", *Temporalis* n. 3 (E9): procurar no site da ABEPSS.
+
+Em aberto: a tese sobre o programa de São Paulo (E18) e as teses recentes do Serviço Social do Rio sobre o Bolsa Família (E9).
