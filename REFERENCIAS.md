@@ -50,7 +50,7 @@ DEMOGALSKI, Tiffany; SILVA, Monica Ribeiro da. O Instituto Ayrton Senna e a refo
 
 ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. **Lua Nova**, São Paulo, n. 24, p. 85-116, set. 1991.
 
-FERREIRA, João Roberto Resende. As metamorfoses da questão social: uma crônica do salário. **Educativa**, Goiânia, v. 10, n. 1, p. 141-144, jan./jun. 2007. Resenha da obra de: CASTEL, Robert. **As metamorfoses da questão social**: uma crônica do salário. Tradução de Iraci D. Poleti. Petrópolis: Vozes, 1998.
+FERREIRA, João Roberto Resende. As metamorfoses da questão social: uma crônica do salário. **Educativa**, Goiânia, v. 10, n. 1, p. 141-144, jan./jun. 2007. Resenha da obra de: CASTEL, Robert. As metamorfoses da questão social: uma crônica do salário. Tradução de Iraci D. Poleti. Petrópolis: Vozes, 1998.
 
 FREITAS, Juarez. **Sustentabilidade**: direito ao futuro. 4. ed. Belo Horizonte: Fórum, 2019.
 

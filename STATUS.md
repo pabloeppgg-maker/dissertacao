@@ -272,7 +272,7 @@ Apontamentos da banca acompanhados em `qualificacao/apontamentos-banca.md`. A pr
 - livro de Castel (trocar o *apud* pela citação direta e conferir a edição, 1998 ou 2005);
 - Referencial Curricular do Ensino Médio de RO, para a educação financeira (E18);
 - Gramsci no Cap. 2 (E5);
-- verificador ABNT e geração do `.docx`, que exigem Python. **Neste PC não há Python**, então rodar onde houver.
+- ~~verificador ABNT e geração do `.docx`~~ ✔ feitos em 28/10. Instalado Python 3.12 portátil neste PC (`%LOCALAPPDATA%\Programs\Python312`, com python-docx e pywin32). O verificador saiu `OK` depois de dois ajustes: a obra resenhada na entrada de Ferreira ficou sem negrito, e o verificador passou a ignorar intervalos de anos no título, como o "(2002-2015)" de Silva e Jacomini. **`.docx` de conferência: `dissertacao_para_conferencia_2026-10-28.docx`**, gerado por `paginar_sumario.py` (73 títulos e legendas paginados).
 
 ## Referências — skill `referencias-abnt` (15/09/2026)
 

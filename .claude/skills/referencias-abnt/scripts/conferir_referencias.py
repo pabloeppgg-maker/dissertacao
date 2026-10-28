@@ -74,6 +74,8 @@ def anos_da_ref(ref):
     """Anos candidatos de publicação, na ordem em que aparecem, ignorando o que
     vem depois de DOI/Disponível/Acesso (DOIs contêm sequências como 1590)."""
     corpo = re.split(r"\bDOI:|Dispon[ií]vel em|Acesso em", ref.replace("**", ""))[0]
+    # intervalo no título, como "(2002-2015)", é recorte da obra, não ano de publicação
+    corpo = re.sub(r"\(\d{4}\s*[-–]\s*\d{4}\)", "", corpo)
     return re.findall(rf"\b({ANO})\b", corpo)
 
 
