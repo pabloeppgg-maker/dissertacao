@@ -21,7 +21,7 @@ A primeira mediação examina a materialidade orçamentária de cada política. 
 
 ### 6.2.1 O custo da política federal de transferência de renda pelo Bolsa Família em Rondônia (2019–2025)
 
-Os dados de custo foram extraídos do painel VIS Data 3, da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI), do então Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, que disponibiliza tanto a série do Bolsa Família quanto a do Auxílio Brasil, programa que substituiu aquele entre novembro de 2021 e fevereiro de 2023 (Brasil, 2026). Os dados cobrem a totalidade dos 52 municípios do Estado, em série mensal. Os valores nominais foram deflacionados pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), do IBGE (IBGE, 2026), e são apresentados em reais de dezembro de 2025.
+Os dados de custo foram extraídos do painel VIS Data 3, da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI), do então Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, que disponibiliza tanto a série do Bolsa Família quanto a do Auxílio Brasil, programa que substituiu aquele entre novembro de 2021 e fevereiro de 2023 (Brasil, 2026b). Os dados cobrem a totalidade dos 52 municípios do Estado, em série mensal. Os valores nominais foram deflacionados pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), do IBGE (IBGE, 2026), e são apresentados em reais de dezembro de 2025.
 
 Trata-se, na verdade, de uma única política federal de transferência de renda examinada em três fases sucessivas: o Bolsa Família até 2021, o Auxílio Brasil entre novembro de 2021 e fevereiro de 2023, e o Bolsa Família recriado a partir de março de 2023. Tomá-las como série consolidada, e não como programas estanques, é a leitura fiel ao objeto, pois a mesma população beneficiária transita de um desenho ao outro sem solução de continuidade. A única lacuna remanescente refere-se ao Auxílio Emergencial da pandemia, programa emergencial distinto, não captado por nenhuma das duas bases e assumido, aqui, como limite explícito do estudo.
 
@@ -99,7 +99,7 @@ A inflexão de intensidade tem, contudo, uma contrapartida de abrangência que s
 | 2024 | R$ 218 | 123.410 | 136.491 | 110,6% |
 | 2025 | R$ 218 | 117.284 | 127.219 | 108,5% |
 
-Fonte: elaboração própria a partir da base MI Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026); linhas de pobreza segundo Brasil (2018; 2021a; 2022; 2023, art. 5º).
+Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b); linhas de pobreza segundo Brasil (2018; 2021a; 2022; 2023, art. 5º).
 
 Nota: famílias em pobreza são as inscritas no Cadastro Único com renda familiar per capita declarada igual ou inferior à linha vigente em cada dezembro, que muda em 2021, 2022 e 2023; a série, por isso, não é estritamente homogênea. Linhas em valores nominais.
 
@@ -151,13 +151,13 @@ O contraste interno ao grupo é instrutivo. Ji-Paraná mais que dobra sua partic
 
 Essa distribuição territorial dos recursos adquire novo relevo…" (l. 124), o Gráfico 5 atual e o parágrafo "O que a dispersão sugere…" (l. 132). O parágrafo "Recolocada nesse movimento…" (l. 134) permanece.*
 
-Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025. Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 5 representa as duas relações.
+Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 5 representa as duas relações.
 
 **Gráfico 5 — Cobertura da transferência de renda e oferta de educação em tempo integral segundo a pobreza registrada no Cadastro Único, nos municípios de Rondônia (2025)**
 
 ![Dois gráficos de dispersão com os 52 municípios de Rondônia: à esquerda, famílias em pobreza no Cadastro Único por mil habitantes contra famílias beneficiárias da transferência de renda por mil habitantes, com forte associação positiva; à direita, as mesmas famílias em pobreza contra a proporção de matrículas em tempo integral, com fraca associação negativa](../dispersao_pobreza_politicas_ro.png)
 
-Fonte: elaboração própria a partir da base MI Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026), dos microdados do Censo Escolar 2025 (INEP) e da população residente do Censo Demográfico 2022 (IBGE).
+Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b), dos microdados do Censo Escolar 2025 (INEP, 2026) e da população residente do Censo Demográfico 2022 (IBGE, 2023).
 
 Os dois painéis descrevem movimentos opostos. A transferência de renda acompanha a pobreza registrada quase ponto a ponto: o coeficiente de Pearson é de 0,97, o que era de esperar de uma política cuja porta de entrada é o próprio cadastro. A oferta de tempo integral segue sentido inverso: é menor onde a pobreza registrada é maior, associação que o coeficiente de Pearson estima em −0,29, significativo ao nível de 5%. O coeficiente de Spearman, de −0,25, não alcança esse nível, e a dispersão dos pontos é alta. Por isso o gráfico não traz reta ajustada: o dado indica uma tendência, não um modelo capaz de explicar a oferta de tempo integral pela pobreza.
 

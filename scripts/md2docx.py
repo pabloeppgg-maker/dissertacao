@@ -349,7 +349,36 @@ def make_table(rows, com_borda=True, aberta=False):
                     run.bold = True
             if ri == 0 and com_borda:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    if com_borda and not aberta:
+        larguras_do_quadro(t, rows, ncol)
     return t
+
+
+def larguras_do_quadro(t, rows, ncol, total_cm=16.0):
+    """Quadro textual: larguras proporcionais ao texto de cada coluna.
+
+    Com colunas iguais, o Word quebrava palavras no meio ("Financiament-o") e o
+    Quadro 2 se estendia por três páginas. Cada coluna recebe ao menos a largura
+    da sua palavra mais longa; o restante da área útil (16 cm) é repartido
+    conforme o volume de texto da coluna.
+    """
+    CM_POR_CARACTERE = 0.18          # corpo 10 pt, Arial: largura média de caractere
+    minimo, volume = [], []
+    for ci in range(ncol):
+        textos = [r[ci] if ci < len(r) else "" for r in rows]
+        palavra = max((len(w) for tx in textos for w in re.sub(r"\*", "", tx).split()), default=4)
+        minimo.append(palavra * CM_POR_CARACTERE + 0.45)   # + margens internas da célula
+        volume.append(sum(len(tx) for tx in textos[1:]) or 1)
+    sobra = max(total_cm - sum(minimo), 0)
+    larguras = [m + sobra * v / sum(volume) for m, v in zip(minimo, volume)]
+    escala = total_cm / sum(larguras)
+    t.autofit = False
+    # A grade (w:gridCol) é o que Word e LibreOffice respeitam; a largura da
+    # célula (w:tcW) sozinha não basta.
+    for ci, (col, w) in enumerate(zip(t._tbl.tblGrid.findall(qn('w:gridCol')), larguras)):
+        col.set(qn('w:w'), str(int(w * escala * 567)))   # 1 cm = 567 twips
+        for cell in t.columns[ci].cells:
+            cell.width = Cm(w * escala)
 
 
 def flush_table(buf, com_borda=True, aberta=False):

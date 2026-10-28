@@ -165,25 +165,32 @@ function fonte(s, text, y = 4.85) {
 // ============================================================
 {
   const s = base("Problema e objetivos");
-  card(s, M, 1.15, W - 2 * M, 0.95, "E8F0FB");
-  txt(s, "Que programa oferece maior retorno social ao Estado de Rondônia, o Bolsa Família ou a educação integral?", M + 0.3, 1.2, W - 2 * M - 0.6, 0.85, { fontSize: 17, bold: true, color: C.bf, valign: "middle" });
-
-  txt(s, "Objetivo geral", M, 2.3, 4.4, 0.3, { fontSize: 12, bold: true, color: C.muted });
-  txt(s, "Analisar a eficácia da sustentabilidade social rondoniense por meio do confronto entre os custos operacionais do Bolsa Família e o investimento na educação integral.", M, 2.6, 4.4, 1.0, { fontSize: 12.5 });
-  txt(s, "Objetivos específicos", M, 3.6, 4.4, 0.3, { fontSize: 12, bold: true, color: C.muted });
+  // Retorno do orientador (22/09/2026): a pergunta passa a ser de sustentabilidade social
+  // e ganha a segunda pergunta, sobre as condições de transição entre as duas políticas.
+  card(s, M, 1.12, W - 2 * M, 1.12, "E8F0FB");
   bullets(s, [
-    "Mapear a trajetória orçamentária de ambas as políticas no Estado, sob a ótica dos modelos de análise de políticas públicas.",
-    "Avaliar se o investimento em educação integral se configura como estratégia de sustentabilidade social ou apenas como política mitigatória.",
-  ], M, 3.9, 4.4, 1.0, { fontSize: 12 });
+    "Que programa oferece maior sustentabilidade social ao Estado de Rondônia, o Bolsa Família ou a Educação Integral?",
+    "Quais as condições para uma transição do Bolsa Família para a Educação Integral?",
+  ], M + 0.3, 1.24, W - 2 * M - 0.6, 0.92, { fontSize: 14.5, bold: true, color: C.bf, paraSpaceAfter: 4 });
 
-  card(s, 5.3, 2.3, 4.2, 2.55);
-  txt(s, "O que “retorno social” não é, e o que é", 5.55, 2.42, 3.8, 0.35, { fontSize: 12, bold: true, color: C.warn });
+  txt(s, "Objetivo geral", M, 2.38, 4.4, 0.26, { fontSize: 11.5, bold: true, color: C.muted });
+  txt(s, "Analisar a eficácia da sustentabilidade social rondoniense por meio do confronto entre os custos operacionais do Bolsa Família e o investimento na educação integral.", M, 2.62, 4.4, 0.68, { fontSize: 10.5 });
+  txt(s, "Objetivos específicos", M, 3.30, 4.4, 0.26, { fontSize: 11.5, bold: true, color: C.muted });
+  bullets(s, [
+    "Contextualizar as concepções de sustentabilidade social sob a perspectiva do Estado neoliberal, do Bem-Estar Social e contra-hegemônica.",
+    "Comparar a trajetória orçamentária do Bolsa Família e da Educação Integral no Estado, sob a ótica dos modelos de análise de políticas públicas.",
+    "Analisar os resultados da comparação em face das concepções de sustentabilidade social dos projetos de sociedade e de Estado.",
+  ], M, 3.56, 4.4, 1.5, { fontSize: 10, paraSpaceAfter: 3 });
+
+  card(s, 5.3, 2.35, 4.2, 2.72);
+  txt(s, "O que “retorno social” não é, o que é e sua relação com a sustentabilidade social", 5.55, 2.45, 3.8, 0.46, { fontSize: 11, bold: true, color: C.warn });
   bullets(s, [
     "Não é taxa de retorno, medida de impacto causal, nem razão entre recurso aplicado e resultado.",
     "É conceito orientador da comparação: as formas pelas quais a ação estatal incide sobre as condições de reprodução da vida.",
     "Apreende-se pela articulação das três mediações (seção 5, delimitação após o problema).",
-  ], 5.55, 2.8, 3.8, 2.0, { fontSize: 12 });
-  s.addNotes("Ler a pergunta. Os termos custo, benefício e eficácia são mantidos porque nomeiam o debate público realmente existente, mas são submetidos à crítica do referencial. Retorno social está delimitado na seção 5: não é uma taxa, não é impacto causal; é o conceito que orienta a comparação e só se deixa apreender pela articulação das três mediações. Antecipo aqui a pergunta que a banca fará: não comparo por equivalência, comparo prioridades materiais do Estado.");
+    "Perguntar qual política oferece maior retorno social equivale a perguntar qual forma de intervenção estatal abre possibilidades de sustentabilidade social, e não qual produz maior efeito por unidade monetária.",
+  ], 5.55, 2.95, 3.8, 2.05, { fontSize: 10, paraSpaceAfter: 3 });
+  s.addNotes("Ler as duas perguntas. A primeira foi reformulada: não pergunta por maior retorno, mas por maior sustentabilidade social; a segunda, acrescentada no retorno do orientador, desloca a comparação para as condições de uma transição entre as duas políticas. Os termos custo, benefício e eficácia são mantidos porque nomeiam o debate público realmente existente, mas são submetidos à crítica do referencial. Retorno social está delimitado na seção 5: não é uma taxa, não é impacto causal; é o conceito que orienta a comparação e só se deixa apreender pela articulação das três mediações — e é por essa via que ele se liga à sustentabilidade social. Antecipo aqui a pergunta que a banca fará: não comparo por equivalência, comparo prioridades materiais do Estado.");
 }
 
 // ============================================================
@@ -216,19 +223,24 @@ function fonte(s, text, y = 4.85) {
 // ============================================================
 {
   const s = base("Fundamento e método");
+  // Retorno do orientador (22/09/2026): a terceira coluna passa a ser "A investigação"
+  // e ganha par na quarta coluna, "A exposição" — os dois momentos do método.
   const cols = [
-    { t: "Fundamento", c: C.ink, items: ["Materialismo histórico-dialético.", "A realidade é material, histórica e contraditória (Netto, 2011, p. 22).", "Conhecer é ir da aparência à essência: estrutura e dinâmica do objeto."] },
-    { t: "Método", c: C.bf, items: ["Método histórico-crítico de produção acadêmica (Maciel, 2023).", "Dois momentos: investigação (apoderar-se da matéria) e exposição (das determinações simples às complexas).", "Categorias não são dadas a priori; emergem da articulação entre referencial e fontes (Maciel, 2023, p. 19)."] },
-    { t: "Lugar do dado quantitativo", c: C.ei, items: ["Momento empírico do percurso dialético, não método autônomo.", "“A quantidade é uma qualidade” (Frigotto, 2010, p. 82).", "Pesquisa documental, bibliográfica e de dados secundários; descritiva e explicativa (Gil, 2019)."] },
+    { t: "Fundamento", c: C.ink, w: 1.95, items: ["Materialismo histórico-dialético.", "A realidade é material, histórica e contraditória (Netto, 2011, p. 22).", "Conhecer é ir da aparência à essência: estrutura e dinâmica do objeto."] },
+    { t: "Método", c: C.bf, w: 2.25, items: ["Método histórico-crítico de produção acadêmica (Maciel, 2023).", "Dois momentos: investigação (apoderar-se da matéria) e exposição (das determinações simples às complexas).", "Categorias não são dadas a priori; emergem da articulação entre referencial e fontes (Maciel, 2023, p. 19)."] },
+    { t: "A investigação", c: C.ei, w: 2.55, items: ["Momento empírico do percurso dialético, não método autônomo (Maciel, 2023).", "“A quantidade é uma qualidade” (Frigotto, 2010, p. 82).", "Investigação bibliográfico-documental: técnica de fichamento e análise de fontes (Maciel, 2023).", "Investigação empírica: dados primários, por coleta direta nos órgãos executores; dados secundários, nos institutos de pesquisa.", "Tabulação: Boto-Tabulador."] },
+    { t: "A exposição", c: C.warn, w: 1.80, items: ["Materialismo histórico-dialético (Netto, 2011).", "Estrutura dissertativa (Severino, 2013).", "Análise histórico-crítica (Maciel, 2023)."] },
   ];
+  let xCol = M;
   cols.forEach((col, i) => {
-    const w = 2.9, x = M + i * (w + 0.15);
-    card(s, x, 1.2, w, 3.5);
-    circulo(s, i + 1, x + 0.2, 1.35, col.c);
-    txt(s, col.t, x + 0.65, 1.35, w - 0.8, 0.36, { fontSize: 13, bold: true, color: col.c, valign: "middle" });
-    bullets(s, col.items, x + 0.2, 1.85, w - 0.4, 2.7, { fontSize: 11.5 });
+    const w = col.w, x = xCol;
+    xCol += w + 0.15;
+    card(s, x, 1.15, w, 3.85);
+    circulo(s, i + 1, x + 0.15, 1.30, col.c, 0.32);
+    txt(s, col.t, x + 0.55, 1.30, w - 0.7, 0.32, { fontSize: 11.5, bold: true, color: col.c, valign: "middle" });
+    bullets(s, col.items, x + 0.18, 1.75, w - 0.36, 3.1, { fontSize: 9.5, paraSpaceAfter: 4 });
   });
-  s.addNotes("Situar a pesquisa no quarto paradigma de Guba e Lincoln: o MHD. O método histórico-crítico de Maciel organiza dois momentos: investigação e exposição. Os dados orçamentários e indicadores são o momento empírico, e não concluem a análise. A diferença para uma pesquisa positivista não está nas técnicas de coleta, mas em como os dados são interpretados: como expressões materiais de relações sociais, não como variáveis de uma equação causal.");
+  s.addNotes("Situar a pesquisa no quarto paradigma de Guba e Lincoln: o MHD. O método histórico-crítico de Maciel organiza dois momentos, e o slide agora os expõe separadamente: a investigação (colunas 3) e a exposição (coluna 4). Na investigação: a técnica bibliográfico-documental e a investigação empírica, com dados primários coletados diretamente nos órgãos executores e dados secundários nos institutos de pesquisa; a tabulação é feita no Boto-Tabulador. Na exposição: o fundamento é o materialismo histórico-dialético (Netto, 2011), a estrutura dissertativa segue Severino (2013) e a análise é histórico-crítica (Maciel, 2023). Os dados orçamentários e indicadores são o momento empírico, e não concluem a análise. A diferença para uma pesquisa positivista não está nas técnicas de coleta, mas em como os dados são interpretados: como expressões materiais de relações sociais, não como variáveis de uma equação causal.");
 }
 
 // ============================================================

@@ -22,7 +22,9 @@ BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Famíl
 
 BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 18 jun. 2024.
 
-BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **VIS Data 3**: painel de indicadores da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI) — Programa Bolsa Família e Programa Auxílio Brasil. Brasília, DF: MDS, 2026. Disponível em: https://aplicacoes.mds.gov.br/sagi/vis/data3/. Acesso em: 15 maio 2026.
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **Matriz de Informação Social (MI Social)**: indicadores municipais do Cadastro Único e do Programa Bolsa Família. Brasília, DF: MDS, 2026a. Disponível em: https://aplicacoes.mds.gov.br/sagi/servicos/misocial. Acesso em: 25 set. 2026.
+
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **VIS Data 3**: painel de indicadores da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI) — Programa Bolsa Família e Programa Auxílio Brasil. Brasília, DF: MDS, 2026b. Disponível em: https://aplicacoes.mds.gov.br/sagi/vis/data3/. Acesso em: 15 maio 2026.
 
 BUCCI, Maria Paula Dallari. **Fundamentos para uma teoria jurídica das políticas públicas**. São Paulo: Saraiva, 2013.
 
@@ -62,7 +64,11 @@ GUIMARÃES, Keila Roberta Cavalheiro; SOUZA, Maria de Fátima Matos de. Educaç�
 
 HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalismo. **Lua Nova**, São Paulo, n. 58, p. 193-223, 2003.
 
+IBGE. **Censo Demográfico 2022**: população residente, área territorial e densidade demográfica. Sistema IBGE de Recuperação Automática (SIDRA), Tabela 4714. Rio de Janeiro: IBGE, 2023. Disponível em: https://sidra.ibge.gov.br/tabela/4714. Acesso em: 3 ago. 2026.
+
 IBGE. **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**: número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
+
+INEP. **Microdados do Censo Escolar da Educação Básica 2025**. Brasília, DF: Inep, 2026. Disponível em: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar. Acesso em: 3 ago. 2026.
 
 JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2014. **Cadernos Saúde Coletiva**, Rio de Janeiro, v. 29, n. esp., p. 102-114, 2021.
 

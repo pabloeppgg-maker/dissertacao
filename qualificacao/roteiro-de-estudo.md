@@ -8,13 +8,13 @@ Companheiro deste roteiro: `pontos-de-risco-banca.md` (o que pode complicar) e `
 
 ## Dia 1 — sexta, 18/09: o esqueleto e a banca
 
-**Objetivo:** ser capaz de dizer, sem ler, o problema, o objetivo geral, os dois específicos, a hipótese e a resposta provisória, em menos de dois minutos.
+**Objetivo:** ser capaz de dizer, sem ler, as duas perguntas de pesquisa, o objetivo geral, os três específicos, a hipótese e a resposta provisória, em menos de dois minutos.
 
 1. **Leia** o Cap. 1 inteiro e os três primeiros parágrafos do Cap. 5 (problema, delimitação de "retorno social", objetivos, hipótese).
 2. **Escreva à mão, uma página:**
-   - Problema: *que programa oferece maior retorno social ao Estado de Rondônia, o Bolsa Família ou a educação integral?*
-   - O que "retorno social" **não** é (taxa, impacto, custo-efetividade) e o que é (conceito orientador apreendido pelas três mediações).
-   - Objetivo geral + dois específicos.
+   - Problema, nas duas perguntas reformuladas com o orientador em 22/09: *que programa oferece maior sustentabilidade social ao Estado de Rondônia, o Bolsa Família ou a Educação Integral?* e *quais as condições para uma transição do Bolsa Família para a Educação Integral?*
+   - O que "retorno social" **não** é (taxa, impacto, custo-efetividade), o que é (conceito orientador apreendido pelas três mediações) e como ele se liga à sustentabilidade social: perguntar qual política oferece maior retorno social equivale a perguntar qual forma de intervenção estatal abre possibilidades de sustentabilidade social.
+   - Objetivo geral + três específicos (contextualizar as concepções de sustentabilidade social nos três polos; comparar as trajetórias orçamentárias; analisar os resultados em face dos projetos de sociedade e de Estado).
    - Hipótese, com a tríade **potencial teórico ≠ política implementada ≠ resultado causal**.
    - Resposta provisória (item 11 dos pontos de risco).
 3. **Banca:** leia a seção "Perfil da banca" em `pontos-de-risco-banca.md` (levantado em 18/09). Três leituras obrigatórias hoje, ao menos resumo e conclusão (PDFs na pasta de leituras do Dia 1 e em `literatura/banca-qualificacao/`): Maciel, Jacomeli e Brasileiro, "Fundamentos da educação integral politécnica" (*Educação & Sociedade*, 2017); Piolli e Sala, "O Novotec e a implementação da reforma do ensino médio na rede estadual paulista" (*Crítica Educativa*, 2019), que trata das interfaces com o PEI-SP; e Dias, "Programa de Ensino Integral paulista: problematizações sobre o trabalho docente" (*Educação e Pesquisa*, 2018; não é de Piolli, mas é a crítica do trabalho docente no modelo ICE que ele conhece). Se sobrar tempo: Piolli e Sala (2022) e Jacomeli, Barão e Gonçalves (2017, 2018). Só falta conferir manualmente o Lattes de Tourinho.
