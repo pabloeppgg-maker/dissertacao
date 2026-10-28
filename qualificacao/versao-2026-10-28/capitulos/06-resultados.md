@@ -1,0 +1,522 @@
+<!-- Autoria: João Pablo | Status: em redação (iniciado em 23/07/2026) -->
+<!-- Cap. 6 — Conceitos analíticos (6.1, vindos do antigo 5.4 por decisão do orientador em 07/09/2026) e resultados organizados pelas três mediações. -->
+<!-- Recorte 2019–2025. Série consolidada de transferência de renda federal em 3 fases, toda do VIS Data 3/SAGI-MDS: Bolsa Família + Auxílio Brasil (nov/2021–fev/2023). Deflação IPCA base dez/2025 (IBGE, SIDRA t1737 v2266). Lacuna assumida: Auxílio Emergencial (abr/2020–out/2021), não coberto. Gráfico 2 em Dados pesquisa/graficos_bf/08_serie_consolidada_valor_medio.png. -->
+<!-- 6.2.2: empenhos da UG 160001 (SEDUC) no Portal da Transparência/RO, 2019-2025, deflacionados pelo IPCA mês a mês pela dataNE, base dez/2025. Gasto identificado por dicionário sobre o histórico das notas (a educação integral não tem ação orçamentária própria a partir de 2024; a série agrega PENT e PEI, ver 6.2.2), validado por amostra estratificada de 260 registros: precisão 91,9% [IC95% 86,9-96,0]; furo medido 3,9%. Distinção NÚCLEO (gasto próprio do programa) x ESCOLA (repasse ordinário a unidades do programa), regra aferida em 96,3% de concordância por valor. Regra única em regra_pei.py (importada pelos demais scripts) — inclui as 8 NE de aquisição para a rede estadual excluídas nominalmente, revisadas uma a uma na lista completa dos empenhos de capital do núcleo. Scripts: regra_pei.py, serie_pei_deflacionada.py, validacao_*.py, grafico_pei_composicao.py. Dados em Dados pesquisa/serie_pei_real_dez2025.csv. -->
+
+# 6 AS TRÊS MEDIAÇÕES: BOLSA FAMÍLIA E EDUCAÇÃO INTEGRAL EM RONDÔNIA
+
+## 6.1 Conceitos analíticos: as mediações
+A análise comparativa será organizada em torno de três conceitos, formulados como mediações no sentido do método histórico-crítico. Como adverte Maciel (2023, p. 19), o materialismo histórico-dialético não constrói um sistema conceitual a priori para aplicá-lo mecanicamente ao real, recurso próprio do estruturalismo; as categorias de análise não são dadas de antemão, mas emergem da articulação entre o referencial teórico e o que se observa nas fontes. É nesse sentido que as três mediações desta pesquisa se constituem: não como molduras fixas, mas como sínteses parciais dessa articulação. Cury (2000, p. 24) esclarece que a mediação é a categoria que permite articular o particular ao universal sem anular nenhum dos dois. Netto (2011, p. 55-57), por sua vez, denomina totalidade, contradição e mediação as categorias nucleares da concepção teórico-metodológica de Marx, lembrando que as relações entre os processos sociais nunca são diretas: são mediadas pelos distintos níveis de complexidade e pela estrutura peculiar de cada totalidade (Netto, 2011, p. 57).
+### 6.1.1 A mediação econômica
+A primeira mediação examina a materialidade orçamentária de cada política: o volume de recursos executados em Rondônia ao longo do período, em valores absolutos e relativos, deflacionados pelo IPCA; a regularidade do financiamento; a relação entre o volume de recursos e o número de beneficiários ou estudantes atendidos; e a distribuição territorial entre os municípios. A pergunta orientadora é: quanto o Estado efetivamente destina a cada política, e o que isso revela sobre suas prioridades materiais? Trata-se, aqui, do confronto entre o valor investido na manutenção da vida, no caso do Bolsa Família, e o valor investido na transformação da vida, no caso da educação integral.
+### 6.1.2 A mediação política
+A segunda mediação examina os arranjos institucionais de cada política: sua estrutura formal, seus mecanismos de governança, suas condicionalidades ou critérios de adesão e as correlações de força que se expressam em seu desenho. No Bolsa Família, isso inclui as condicionalidades de educação e saúde, o papel do Cadastro Único como instrumento de focalização e a relação entre União e municípios. Na educação integral, inclui os critérios de adesão das escolas, a gratificação de incentivo, a relação entre SEDUC e Coordenadorias Regionais de Educação e a regulação da carga horária e da matriz curricular. Essa mediação mobiliza Souza (2006), sobre tipologias de políticas públicas, e Lima e D'Ascenzi (2013), sobre implementação, e permite perguntar: que arranjos de poder se materializam em cada política, e quem participa de sua gestão?
+### 6.1.3 A mediação ideológica
+A terceira mediação examina qual concepção de sustentabilidade social se encontra implícita ou explícita em cada política. Conforme se discutiu no capítulo teórico, ao menos três concepções disputam o sentido desse conceito: a neoliberal, centrada na autonomia individual e na formação de capital humano; a do Estado de bem-estar, centrada na inclusão social por meio de direitos universais; e a contra-hegemônica, centrada na capacidade de manutenção satisfatória das necessidades básicas, desdobradas em reprodução material, biológica e simbólica. A pergunta aqui é: qual dessas concepções cada política materializa em seu desenho, e o que isso revela sobre o projeto de sociedade subjacente à ação do Estado?
+Essas três mediações não serão tratadas isoladamente. No momento da exposição dos resultados, pretende-se articulá-las, mostrando como as dimensões econômica, política e ideológica se condicionam mutuamente. Importa observar que a comparação não opera por equivalência: o Bolsa Família é transferência de renda com condicionalidades; a educação integral é ampliação de jornada com reorganização curricular. Compará-las não significa tratá-las como alternativas excludentes, mas examinar como cada uma se posiciona diante da reprodução intergeracional das desigualdades: o Bolsa Família atua sobre a privação imediata por meio da renda; a educação integral atua, em sua formulação mais ambiciosa, sobre as condições de formação dos sujeitos.
+
+## 6.2 A mediação econômica
+
+A primeira mediação examina a materialidade orçamentária de cada política. Trata-se de perguntar, conforme anunciado na seção anterior, quanto o Estado efetivamente destina a cada uma e o que esse volume revela sobre suas prioridades materiais. Os dados quantitativos aqui mobilizados não constituem, todavia, um fim em si: são o momento empírico do percurso dialético, expressão material de relações sociais que só se tornam inteligíveis quando remetidas às mediações política e ideológica examinadas nas seções seguintes.
+
+### 6.2.1 O custo da política federal de transferência de renda pelo Bolsa Família em Rondônia (2019–2025)
+
+Os dados de custo foram extraídos do painel VIS Data 3, da Secretaria de Avaliação, Gestão da Informação e Cadastro Único (SAGI), do então Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, que disponibiliza tanto a série do Bolsa Família quanto a do Auxílio Brasil, programa que substituiu aquele entre novembro de 2021 e fevereiro de 2023 (Brasil, 2026b). Os dados cobrem a totalidade dos 52 municípios do Estado, em série mensal. Os valores nominais foram deflacionados pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), do IBGE (IBGE, 2026), e são apresentados em reais de dezembro de 2025.
+
+Trata-se, na verdade, de uma única política federal de transferência de renda examinada em três fases sucessivas: o Bolsa Família até 2021, o Auxílio Brasil entre novembro de 2021 e fevereiro de 2023, e o Bolsa Família recriado a partir de março de 2023. Tomá-las como série consolidada, e não como programas estanques, é a leitura fiel ao objeto, pois a mesma população beneficiária transita de um desenho ao outro sem solução de continuidade. A única lacuna remanescente refere-se ao Auxílio Emergencial da pandemia, programa emergencial distinto, não captado por nenhuma das duas bases e assumido, aqui, como limite explícito do estudo.
+
+A Tabela 1 reúne a série anual consolidada no recorte da pesquisa. Ela permite acompanhar, simultaneamente, as três grandezas que compõem a materialidade da política: quantas famílias o Estado alcança, quanto transfere no conjunto do exercício e quanto cabe, em média, a cada família.
+
+**Tabela 1 — Transferência de renda federal em Rondônia: cobertura, volume e valor médio (2019–2025, em R$ de dezembro de 2025)**
+
+| Ano | Famílias atendidas por mês | Valor real transferido | Valor médio real por família |
+|---|---|---|---|
+| 2019 | 77.406 | R$ 202,8 milhões | R$ 218 |
+| 2020 | 80.247 | R$ 58,6 milhões | R$ 61 |
+| 2021 | 84.097 | R$ 124,9 milhões | R$ 124 |
+| 2022 | 111.978 | R$ 607,6 milhões | R$ 452 |
+| 2023 | 126.963 | R$ 1,147 bilhão | R$ 753 |
+| 2024 | 130.095 | R$ 1,144 bilhão | R$ 733 |
+| 2025 | 131.168 | R$ 1,079 bilhão | R$ 686 |
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS (Bolsa Família) e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: o número de famílias é a média mensal do exercício, e o valor médio é ponderado pelo total transferido, e não a média das médias municipais. Os exercícios de 2020 e 2021 estão sob a lacuna do Auxílio Emergencial descrita adiante: os valores existem nos registros, mas subestimam a transferência efetivamente recebida pelas famílias no período.
+
+O Gráfico 1 dá forma visual às duas grandezas absolutas da tabela, o volume real transferido e a cobertura, e já deixa ver que uma cresce em ritmo muito distinto da outra, ponto que será decomposto adiante.
+
+**Gráfico 1 — Valor real transferido e famílias atendidas pela política federal de transferência de renda em Rondônia, por ano (2019–2025, em R$ de dezembro de 2025)**
+
+![Valor real anual transferido, em milhões de reais, e número médio mensal de famílias atendidas pela transferência de renda federal em Rondônia entre 2019 e 2025](../Dados%20pesquisa/graficos_bf/11_volume_anual_e_familias.png)
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS (Bolsa Família) e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+No exercício de 2019, tomado como referência do desenho anterior, o Bolsa Família repassou às famílias rondonienses cerca de R$ 202,8 milhões, atendendo em média 77,4 mil famílias por mês, com benefício médio de R$ 218 por família. Esse nível exprime a lógica do programa em sua configuração original: uma transferência de renda de baixo valor unitário, ainda que de larga cobertura, coerente com a concepção de focalização na extrema pobreza que presidiu sua formulação. A evolução do benefício médio real ao longo de todo o recorte, com suas três fases, está representada no Gráfico 2.
+
+**Gráfico 2 — Valor médio real por família da transferência de renda federal em Rondônia, por fase institucional (2019–2025, em R$ de dezembro de 2025)**
+
+![Valor médio real por família da transferência de renda federal em Rondônia, 2019–2025](../Dados%20pesquisa/graficos_bf/08_serie_consolidada_valor_medio.png)
+
+Fonte: elaboração própria a partir do VIS Data 3/SAGI-MDS (Bolsa Família e Auxílio Brasil); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+A leitura do gráfico exige uma advertência. Entre abril de 2020 e outubro de 2021, os valores registrados sob a rubrica do Bolsa Família despencam a montantes residuais, entre R$ 6 e R$ 51 por família, enquanto o número de famílias cadastradas permanece estável. Seria empiricamente correto, mas analiticamente falso, ler essa queda como recuo do apoio do Estado às famílias pobres. Durante a pandemia, as mesmas famílias passaram a receber o Auxílio Emergencial, de valor muito superior, e o benefício do Bolsa Família foi, para elas, suspenso ou residualizado. A transferência não caiu; migrou para outra rubrica, que a base do programa não registra. É por isso que esse intervalo aparece no gráfico como linha tracejada, sinalizando um trecho em que o dado disponível subestima o que o Estado de fato transferiu.
+
+Aqui se manifesta a exigência metodológica de não tomar o dado quantitativo como conclusão isolada. Como argumenta Frigotto (2010, p. 82), na perspectiva dialética a quantidade é uma qualidade, e o número só adquire sentido quando subordinado à compreensão da totalidade. O dado bruto, isolado, indicaria um colapso do programa; recolocado em seu movimento histórico, revela a permanência do público beneficiário sob sucessivas roupagens institucionais da política de transferência de renda. A descontinuidade da série é, ela mesma, o dado, e o que ela informa é a instabilidade do desenho federal, não a retração do gasto social.
+
+Superada a lacuna, a série consolidada revela um ponto de inflexão preciso. O Auxílio Brasil, iniciado em novembro de 2021, pagava então cerca de R$ 234 por família, valor próximo ao do antigo Bolsa Família. Entre junho e agosto de 2022, contudo, o benefício médio real saltou de cerca de R$ 205 para cerca de R$ 690, com a fixação de um piso de R$ 600, ao mesmo tempo em que a cobertura no Estado se ampliava de aproximadamente 84 mil para 127 mil famílias. A elevação substantiva do valor da transferência, portanto, não se deu com a recriação do Bolsa Família em 2023, mas em agosto de 2022, no interior do Auxílio Brasil e em pleno ano eleitoral.
+
+Esse deslocamento é justamente o que a leitura por anos fechados tenderia a apagar. A média anual de 2022, de R$ 452 por família e R$ 607,6 milhões repassados no Estado, sintetiza um ano que começou em cerca de R$ 205 e terminou acima de R$ 680. Tomado isoladamente, o valor médio anual ocultaria o momento decisivo, o que reafirma a exigência de subordinar o dado à leitura de seu movimento.
+
+O Bolsa Família recriado, em 2023, herdou e consolidou esse patamar. Ainda em valores de dezembro de 2025, o programa repassou cerca de R$ 1,15 bilhão no período de março a dezembro de 2023, R$ 1,14 bilhão em 2024 e R$ 1,08 bilhão em 2025, com benefício médio de R$ 753, R$ 733 e R$ 686 por família, respectivamente. O confronto entre o desenho de 2019 e o atual, em reais constantes, dimensiona a mudança acumulada: o benefício médio real por família passou de R$ 218, em 2019, para R$ 733, em 2024, aumento de 236%; a cobertura cresceu de 77,4 mil para 130,1 mil famílias, expansão de 68%; e o custo real da política quintuplicou, alcançando cerca de 5,6 vezes o valor de 2019.
+
+Convém decompor esse crescimento, porque suas duas parcelas têm pesos muito distintos. O Gráfico 3 põe as três grandezas da Tabela 1 num mesmo índice, com 2019 igual a 100, o que torna comparável o que os valores absolutos mantêm separado.
+
+**Gráfico 3 — Decomposição do crescimento da transferência de renda federal em Rondônia: volume, valor médio e cobertura (2019–2025, índice 2019 = 100)**
+
+![Índice do valor real total, do valor médio por família e do número de famílias atendidas pela transferência de renda federal em Rondônia entre 2019 e 2025, com base 2019 igual a 100](../Dados%20pesquisa/graficos_bf/09_indice_cobertura_e_valor.png)
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: cada série é dividida pelo seu próprio valor de 2019 e multiplicada por 100. O índice 200 indica o dobro do nível de 2019; o índice 532, 5,3 vezes esse nível. As duas séries de valor ficam abaixo de 100 em 2020 e 2021 porque, no período do Auxílio Emergencial, a base do programa não registra a transferência efetivamente paga.
+
+O afastamento entre as curvas é o dado. O volume real transferido chega a 532 em 2025, e o valor médio por família, a 314, enquanto a cobertura alcança apenas 169. Dito de outro modo, o Estado passou a gastar cinco vezes mais em termos reais, mas atende menos do que o dobro das famílias de 2019. O crescimento do dispêndio deve-se, em sua maior parte, à elevação do que cabe a cada família, e não à incorporação de novos beneficiários.
+
+O achado qualifica a leitura da política. Uma expansão de gasto pode significar tanto o alargamento do público protegido quanto o aprofundamento da proteção de quem já estava dentro. Aqui é predominantemente a segunda. A focalização, como critério de acesso, permanece: o programa elevou o piso de quem já era elegível sem alterar de modo correspondente a fronteira de quem entra. É uma inflexão de intensidade, não de abrangência, e essa distinção será decisiva quando se examinar, na mediação ideológica, a que concepção de sustentabilidade social a transferência responde.
+
+Esse movimento não é apenas de magnitude, mas de concepção do próprio benefício. A transferência reconfigurada eleva de forma expressiva o valor unitário, aproximando-se de um piso mínimo por família e afastando-se do desenho de complementação marginal da renda que caracterizava o programa original. A materialidade orçamentária registra, portanto, uma inflexão na política federal de transferência de renda, cujo sentido, todavia, só se decidirá quando examinada a concepção de sustentabilidade social que a orienta.
+
+A inflexão de intensidade tem, contudo, uma contrapartida de abrangência que só aparece quando as famílias atendidas são confrontadas com a carência que a política declara enfrentar. O Cadastro Único registra, por município e por mês, as famílias cuja renda per capita declarada as situa abaixo da linha de pobreza vigente. A Tabela 2 compara, em dezembro de cada ano, essas famílias com as atendidas pela transferência de renda.
+
+**Tabela 2 — Famílias em situação de pobreza registradas no Cadastro Único e famílias atendidas pela transferência de renda federal em Rondônia (dezembro de cada ano, 2019–2025)**
+
+| Ano | Linha de pobreza vigente (renda familiar per capita) | Famílias em pobreza, inclusive extrema pobreza | Famílias atendidas | Atendidas / em pobreza |
+|---|---|---|---|---|
+| 2019 | R$ 178 | 96.423 | 71.216 | 73,9% |
+| 2020 | R$ 178 | 96.539 | 81.853 | 84,8% |
+| 2021 | R$ 200 | 105.996 | 84.735 | 79,9% |
+| 2022 | R$ 210 | 153.059 | 127.651 | 83,4% |
+| 2023 | R$ 218 | 139.512 | 126.664 | 90,8% |
+| 2024 | R$ 218 | 123.410 | 136.491 | 110,6% |
+| 2025 | R$ 218 | 117.284 | 127.219 | 108,5% |
+
+Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b); linhas de pobreza segundo Brasil (2018; 2021a; 2022; 2023, art. 5º).
+
+Nota: famílias em pobreza são as inscritas no Cadastro Único com renda familiar per capita declarada igual ou inferior à linha vigente em cada dezembro, que muda em 2021, 2022 e 2023; a série, por isso, não é estritamente homogênea. Linhas em valores nominais.
+
+Entre 2019 e 2023, a proporção de famílias em pobreza registrada efetivamente atendidas sobe de 73,9% para 90,8%. A partir de 2024, ultrapassa 100%. O número não significa que a política atenda mais pobres do que existem. Significa que ela passou a manter famílias cuja renda superou a linha: a Lei nº 14.601/2023 conserva no programa, por até 24 meses e com metade do benefício, as famílias cuja renda per capita ultrapasse R$ 218, desde que não supere meio salário mínimo (Brasil, 2023, art. 5º e 6º).
+
+A leitura qualifica a conclusão anterior sem desfazê-la. Medida contra o público de 2019, a expansão foi sobretudo de intensidade. Medida contra a pobreza que o próprio Estado registra, foi também de abrangência, porque o programa passou a alcançar praticamente toda a carência cadastrada. A fronteira de acesso continuou definida pela renda; o que se ampliou foi o grau em que a política cobre o que ela mesma define como pobreza. No registro dos três polos, trata-se de uma universalização no interior da focalização, que aproxima a transferência de um piso de proteção do tipo bem-estar sem romper o critério de renda que a filia à gramática neoliberal.
+
+Há aqui um limite do dado que é também um dado. O Cadastro Único não mede a pobreza da população, mas a pobreza que o Estado registra: a renda é declarada pela família e só existe para a política quando captada pelo cadastro. Em 2022, as famílias em pobreza registrada passam de 106 mil para 153 mil, no mesmo ano em que o total de famílias cadastradas no Estado sobe de 284 mil para 351 mil. O tamanho da carência oscila, assim, com a linha que a define e com o próprio cadastramento. A pobreza que a transferência de renda enfrenta é uma pobreza já mediada pelo Estado, o que remete ao papel do Cadastro Único examinado na mediação política (seção 6.3.1).
+
+A distribuição territorial dos recursos completa o quadro da mediação econômica. A Tabela 3 acompanha, ano a ano, a parcela do valor real transferido que se concentra nos maiores municípios do Estado.
+
+**Tabela 3 — Concentração territorial da transferência de renda federal em Rondônia (2019–2025, em % do valor real transferido no Estado)**
+
+| Ano | Porto Velho | Cinco maiores municípios | Dez maiores municípios |
+|---|---|---|---|
+| 2019 | 32,8 | 50,0 | 63,3 |
+| 2020 | 31,9 | 49,7 | 63,2 |
+| 2021 | 30,9 | 50,2 | 63,3 |
+| 2022 | 36,4 | 53,7 | 66,0 |
+| 2023 | 37,0 | 55,3 | 67,8 |
+| 2024 | 35,3 | 55,4 | 68,8 |
+| 2025 | 38,0 | 57,8 | 70,9 |
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: a composição dos cinco e dos dez maiores é recalculada em cada exercício, de modo que a série acompanha a concentração e não um conjunto fixo de municípios. A série completa dos 52 municípios consta do Apêndice A (Tabela 12).
+
+A concentração não apenas é alta, como aumenta em todos os cortes. Porto Velho passa de 32,8% para 38,0% do valor transferido no Estado, os cinco maiores municípios de 50,0% para 57,8% e os dez maiores de 63,3% para 70,9%. Nos cinco e nos dez maiores, o movimento é contínuo a partir de 2022; em Porto Velho, a alta é interrompida apenas pelo recuo de 2024. Em todos os casos, o aumento coincide, no tempo, com a elevação do benefício examinada acima.
+
+O peso da capital é mais expressivo do que os percentuais isolados sugerem. Sozinho, Porto Velho recebe mais da metade do que se destina aos dez maiores municípios: 52% em 2019 (32,8 de 63,3 pontos) e 54% em 2025 (38,0 de 70,9). A concentração no topo é, portanto, sobretudo concentração na capital.
+
+Há aqui uma articulação que o dado agregado não mostra. A mesma inflexão que elevou o valor por família tornou a distribuição territorial mais desigual, porque o benefício maior incidiu sobre uma base de beneficiários já concentrada nos municípios de maior porte. A política ampliou a proteção sem redistribuí-la no território, e a expansão do gasto reproduziu, em escala maior, a geografia da pobreza que encontrou.
+
+Essa concentração não é anomalia, mas expressão da própria distribuição desigual da população e da pobreza no território rondoniense. Ela remete ao que Maciel (2013, p. 74) descreve como o duplo caráter das desigualdades brasileiras, que se reproduzem tanto entre as regiões quanto no interior de cada uma delas, de modo que a capital concentra simultaneamente a maior massa de beneficiários e as maiores carências.
+
+O Cadastro Único permite pôr essa afirmação à prova. Porto Velho reunia 34,0% das famílias em pobreza registradas no Estado em 2019 e 41,9% em 2025, parcelas superiores à sua participação no valor transferido, de 32,8% e 38,0%. Nos dez maiores municípios, a participação no valor transferido, de 63,3% e 70,9%, acompanha de perto a participação nas famílias em pobreza, de 62,8% e 73,8%.
+
+A concentração da transferência segue, portanto, a concentração da pobreza registrada, e a capital recebe um pouco menos do que a sua parcela da carência cadastrada. O que se concentra antes do recurso é a própria pobreza: a parcela de Porto Velho nas famílias pobres do Estado cresce quase oito pontos percentuais em seis anos.
+
+O Gráfico 4 desce ao detalhe municipal e mostra que o movimento não é uniforme entre os maiores.
+
+**Gráfico 4 — Participação dos dez maiores municípios no valor real transferido pela política federal de transferência de renda em Rondônia (2019 e 2025)**
+
+![Participação dos dez maiores municípios de Rondônia no valor real transferido pela política federal de transferência de renda, comparando 2019 e 2025](../Dados%20pesquisa/graficos_bf/10_concentracao_municipios.png)
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O contraste interno ao grupo é instrutivo. Ji-Paraná mais que dobra sua participação, de 2,7% para 5,6%, e Ariquemes e Cacoal também avançam. Em sentido inverso, Candeias do Jamari recua de 4,0% para 2,8%, Vilhena de 4,0% para 3,6% e Guajará-Mirim de 4,6% para 4,3%. Não se trata, portanto, de um deslocamento geral rumo à capital, mas de uma recomposição em que alguns polos regionais ganham peso enquanto outros municípios, inclusive alguns de forte presença do programa em 2019, perdem posição relativa.
+
+Essa distribuição territorial dos recursos adquire novo relevo…" (l. 124), o Gráfico 5 atual e o parágrafo "O que a dispersão sugere…" (l. 132). O parágrafo "Recolocada nesse movimento…" (l. 134) permanece.*
+
+Essa distribuição territorial dos recursos adquire novo relevo quando confrontada com a oferta de educação em tempo integral no Estado. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 5 representa as duas relações.
+
+**Gráfico 5 — Cobertura da transferência de renda e oferta de educação em tempo integral segundo a pobreza registrada no Cadastro Único, nos municípios de Rondônia (2025)**
+
+![Dois gráficos de dispersão com os 52 municípios de Rondônia: à esquerda, famílias em pobreza no Cadastro Único por mil habitantes contra famílias beneficiárias da transferência de renda por mil habitantes, com forte associação positiva; à direita, as mesmas famílias em pobreza contra a proporção de matrículas em tempo integral, com fraca associação negativa](../dispersao_pobreza_politicas_ro.png)
+
+Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b), dos microdados do Censo Escolar 2025 (INEP, 2026) e da população residente do Censo Demográfico 2022 (IBGE, 2023).
+
+Os dois painéis descrevem movimentos opostos. A transferência de renda acompanha a pobreza registrada quase ponto a ponto: o coeficiente de Pearson é de 0,97, o que era de esperar de uma política cuja porta de entrada é o próprio cadastro. A oferta de tempo integral segue sentido inverso: é menor onde a pobreza registrada é maior, associação que o coeficiente de Pearson estima em −0,29, significativo ao nível de 5%. O coeficiente de Spearman, de −0,25, não alcança esse nível, e a dispersão dos pontos é alta. Por isso o gráfico não traz reta ajustada: o dado indica uma tendência, não um modelo capaz de explicar a oferta de tempo integral pela pobreza.
+
+A tendência se concentra no ensino médio, etapa em que o tempo integral estadual se organiza. Nele, o coeficiente de Pearson é de −0,31, significativo ao nível de 5%. No ensino fundamental, a associação desaparece (−0,11, sem significância). O número, isolado, nada conclui. Vale aqui a advertência já formulada nesta mediação: na perspectiva dialética a quantidade é uma qualidade, e o dado só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82).
+
+Recolocada nesse movimento, a tendência inversa informa algo sobre o modo como o Estado se distribui no território. A política que assegura a manutenção imediata da vida chega com mais força justamente onde a privação é maior, ao passo que a política de potencial formativo se faz menos presente nesses mesmos territórios. Reencontra-se, no plano espacial, o duplo caráter das desigualdades de que fala Maciel (2013, p. 74), que se reproduzem entre as regiões e no interior de cada uma delas. A sustentabilidade de sobrevivência recobre o Estado de modo mais homogêneo, enquanto a possibilidade emancipatória, ainda quando ofertada, distribui-se de maneira desigual e regressiva. Essa leitura permanece provisória, restrita à oferta e não ao investimento, e só se completará no confronto econômico entre as duas políticas, uma vez incorporados os dados do PEI.
+
+Considerada isoladamente, a mediação econômica autoriza uma constatação e recusa uma conclusão. Autoriza afirmar que o Estado, por meio da política de transferência de renda, ampliou de forma real e substantiva os recursos destinados à manutenção imediata da vida das famílias mais pobres de Rondônia. Recusa, porém, decidir se esse esforço configura sustentabilidade social efetiva ou permanência na sustentabilidade de sobrevivência, pois essa é uma questão que o volume de recursos, por si, não responde. Para enfrentá-la, é preciso examinar os arranjos institucionais que conformam o programa e a concepção de sustentabilidade que nele se materializa, objeto das duas mediações seguintes.
+
+### 6.2.2 O investimento na política estadual de educação integral em Rondônia (2019–2025)
+
+Antes de medir, é preciso dizer o que se mede. O que o Estado de Rondônia mantém sob o nome de educação integral não é um programa, mas um conjunto de programas que se repartem por etapa de ensino e convivem na mesma rede, conforme reconstruído na seção 4.2.4. O Programa Escola do Novo Tempo, instituído em 2017, responde pelo Ensino Médio. O Programa de Educação Integral, instituído em 2023, responde pelos Anos Finais do Ensino Fundamental e também pelo Ensino Médio. A eles soma-se o Programa Escola em Tempo Integral, de fomento federal, ao qual o Estado aderiu em 2023.
+
+A Gerência de Educação Integral da Secretaria de Estado da Educação, em resposta a pedido formulado com fundamento na Lei nº 12.527, de 2011, informa a composição atual dessa rede (Rondônia, 2026b). A Tabela 4 a reproduz.
+
+**Tabela 4 — Rede estadual de educação integral em tempo integral em Rondônia, por programa (2026)**
+
+| Vínculo da unidade | Escolas | Municípios | Etapa atendida |
+|---|---|---|---|
+| Apenas Programa de Educação Integral | 7 | 6 | Ensino Fundamental Anos Finais e, em cinco unidades, Ensino Médio |
+| Programa de Educação Integral e Programa Escola do Novo Tempo | 5 | 5 | Anos Finais pelo primeiro, Ensino Médio pelo segundo |
+| Apenas Programa Escola do Novo Tempo | 8 | 7 | Ensino Médio |
+| **Total** | **20** | **13** | 5.407 estudantes |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: a contagem de municípios não soma, porque sete municípios abrigam unidades de mais de um vínculo. Os 13 municípios alcançados correspondem a um quarto dos 52 do Estado.
+
+Dois registros decorrem da tabela e importam à mediação econômica. O primeiro é a escala. Vinte escolas e 5.407 estudantes, em 13 dos 52 municípios, é o tamanho da política cuja materialidade orçamentária se examina a seguir, e esse tamanho deve ser tido presente quando se comparar o montante com o da transferência de renda, que alcança 131 mil famílias em todos os municípios do Estado.
+
+O segundo é que a sobreposição entre os dois programas impede tratá-los separadamente. Em treze das vinte escolas o Programa Escola do Novo Tempo organiza o Ensino Médio, e em cinco delas convive, sob o mesmo teto, com o Programa de Educação Integral no Ensino Fundamental. Adota-se, por isso, a política estadual de educação integral como unidade de medida, e não cada programa isoladamente. A distinção entre eles é recuperada adiante, quando os dados permitirem, e a subseção mostra em que medida não permitem.
+Os dados de investimento na política estadual de educação integral foram extraídos dos registros de execução orçamentária da Unidade Gestora 160001, correspondente à Secretaria de Estado da Educação, no Portal da Transparência do Estado de Rondônia (Rondônia, 2026a), para os exercícios de 2019 a 2025. O universo compreende 1,13 milhão de registros de movimentação de empenho. Adotou-se como medida o empenho líquido, isto é, o valor empenhado acrescido dos reforços e deduzidas as anulações, e os valores nominais foram deflacionados pelo IPCA, do IBGE, mês a mês pela data da nota de empenho, sendo apresentados em reais de dezembro de 2025, na mesma base da série examinada na seção anterior.
+
+A identificação do gasto exigiu um procedimento que precisa ser explicitado, pois dele depende a interpretação dos resultados. A educação integral não dispõe de ação orçamentária própria ao longo de todo o recorte, e em nenhum momento o orçamento distingue os dois programas que a compõem. Entre 2019 e 2023, a política contou com projetos-atividade praticamente exclusivos, nos quais a quase totalidade dos empenhos a nomeia. A partir de 2024, com a reformulação da estrutura programática, essa exclusividade desaparece e o gasto passa a correr por ações genéricas de manutenção do ensino. Foi necessário, portanto, identificar os empenhos pelo histórico das notas, procedimento cuja confiabilidade não pode ser presumida e foi submetida a verificação.
+
+A verificação consistiu em sorteio estratificado de 260 registros distintos, classificados individualmente quanto à pertinência ao programa. O procedimento estima em 91,9%, com intervalo de confiança de 95% entre 86,9% e 96,0%, a proporção do valor corretamente atribuída à política de educação integral. Uma varredura complementar do corpus mediu em 3,9% o gasto que o procedimento deixava escapar, decorrente da supressão de caracteres acentuados no próprio texto publicado pelo portal.
+
+A verificação foi ainda estendida à totalidade dos empenhos de capital atribuídos ao programa, examinados um a um, por concentrarem valores altos em poucos registros. O exame revelou que o projeto-atividade do programa também abriga aquisições destinadas à rede estadual como um todo, a exemplo de mobiliário e equipamentos de informática para as unidades administrativas e educacionais da Secretaria. Oito notas de empenho nessa condição foram excluídas nominalmente da série, por não satisfazerem o critério adotado. Cabe registrar, por fim, o limite que nenhuma verificação supera: trata-se do custo orçamentariamente identificável do programa, não de seu custo total. A remuneração dos professores lotados nas escolas de tempo integral corre na folha geral da Secretaria e não é separável do conjunto da rede. Os registros de pagamento da gratificação aos professores da rede de tempo integral, solicitados à Superintendência Estadual de Gestão de Pessoas (SEGEP) e ainda não disponibilizados na data desta versão, serão incorporados após a qualificação. Eles permitirão aferir a parcela do gasto específico que corresponde à folha e confrontar, por fonte independente da execução orçamentária, a série construída a partir dos empenhos.
+
+A verificação revelou, contudo, algo que a mera soma dos empenhos ocultava. O que se identifica sob a designação do programa reúne duas naturezas distintas de dispêndio. De um lado, o gasto que só existe porque o programa existe: a gratificação paga aos professores em regime de tempo integral, a formação continuada no modelo pedagógico, o material e o equipamento destinados às escolas participantes. De outro, os repasses ordinários da rede, como a alimentação escolar e os programas de apoio financeiro aos conselhos escolares, dirigidos a unidades que integram o programa, mas que as escolas receberiam igualmente se fossem de ensino regular.
+
+A Figura 1 torna visível a composição dos dois agregados a partir do próprio texto das notas. No painel do gasto específico, o vocabulário é o da gratificação e do programa de 2017: "gratificação", "novo tempo" e "PENT" respondem, cada um, por mais de dois terços do valor, enquanto os termos do modelo pedagógico e das aquisições, como formação, equipamentos e mobiliário, ocupam a periferia. No painel do repasse ordinário, o que se vê é a linguagem da rede comum, "repasse", "alimentação escolar", "conselho escolar", PNAE, PROAFI e PEALE, ligada ao programa apenas pela sigla das escolas, EEEMTI.
+
+**Figura 1 — Termos de maior peso financeiro nos históricos de empenho da política estadual de educação integral em Rondônia, por natureza do dispêndio (2019–2025)**
+
+![Duas nuvens de palavras lado a lado. À esquerda, o gasto específico da política, dominado por gratificação, novo tempo e PENT. À direita, o repasse ordinário às escolas do programa, dominado por EEEMTI, repasse, alimentação escolar, conselho escolar, PNAE, PROAFI e PEALE](../Dados%20pesquisa/graficos_pei/nuvem_historicos_educacao_integral.png)
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia, exercícios de 2019 a 2025.
+
+Nota: o tamanho de cada termo é proporcional ao valor empenhado nas notas em que ele ocorre, em reais nominais, e não à sua frequência; cada termo conta uma vez por nota. Expressões consagradas foram tratadas como termo único. Nomes de escolas, de patronos e de municípios foram excluídos por identificarem o beneficiário, e não a natureza do gasto. Painel A: 585 notas, R$ 66,0 milhões; painel B: 1.158 notas, R$ 48,5 milhões.
+
+A figura antecipa, em outro registro, o que a Tabela 8 medirá adiante: o gasto próprio da política é, em sua quase totalidade, a folha de gratificação do Ensino Médio em tempo integral. Trata-se de uma representação do texto das notas, e não de uma medida adicional. Seu valor é o de mostrar que a separação adotada na Tabela 5 corresponde a dois vocabulários distintos no próprio registro administrativo, e não a uma partição imposta pela pesquisa.
+
+A distinção não é um refinamento técnico, mas uma exigência analítica. Tomar as duas naturezas como uma só equivale a imputar ao programa o custeio ordinário da escola pública, superestimando o esforço específico do Estado na política que se examina. Por essa razão, adota-se como medida principal o gasto específico do programa, e apresenta-se a leitura ampla como referência complementar, na Tabela 5 e no Gráfico 6.
+
+**Tabela 5 — Investimento na política estadual de educação integral em Rondônia, por natureza do dispêndio (2019–2025, em R$ de dezembro de 2025)**
+
+| Exercício | Gasto específico do programa | Repasse ordinário às escolas | Total | Gasto específico / total empenhado pela SEDUC |
+|---|---|---|---|---|
+| 2019 | R$ 9,88 milhões | R$ 1,70 milhão | R$ 11,58 milhões | 0,50% |
+| 2020 | R$ 11,58 milhões | R$ 6,55 milhões | R$ 18,13 milhões | 0,58% |
+| 2021 | R$ 12,93 milhões | R$ 10,32 milhões | R$ 23,24 milhões | 0,38% |
+| 2022 | R$ 13,98 milhões | R$ 8,56 milhões | R$ 22,54 milhões | 0,43% |
+| 2023 | R$ 12,76 milhões | R$ 8,43 milhões | R$ 21,19 milhões | 0,41% |
+| 2024 | R$ 10,79 milhões | R$ 9,31 milhões | R$ 20,10 milhões | 0,30% |
+| 2025 | R$ 6,75 milhões | R$ 10,69 milhões | R$ 17,45 milhões | 0,21% |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+**Gráfico 6 — Composição do investimento na política estadual de educação integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
+
+![Composição do gasto com a política estadual de educação integral em Rondônia entre 2019 e 2025, distinguindo o gasto específico dos programas do repasse ordinário às escolas participantes](../Dados%20pesquisa/graficos_pei/composicao_gasto_pei_2019_2025.png)
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O primeiro traço a reter é a ordem de grandeza. Em nenhum exercício do período o gasto específico com a educação integral alcançou 0,6% do total empenhado pela Secretaria de Estado da Educação. A política que o Estado apresenta como carro-chefe de sua atuação educacional move, em seu componente próprio, menos de seis décimos de um por cento do orçamento da pasta responsável por ela.
+
+O segundo traço é o movimento. Entre 2019 e 2023 o investimento específico mantém-se num patamar relativamente estável, entre R$ 9,88 milhões e R$ 13,98 milhões, com máximo em 2022. A partir de 2024 esse patamar se rompe: o gasto cai para R$ 10,79 milhões e, em 2025, para R$ 6,75 milhões, retração real de 47,1% em relação a 2023. Em valores constantes, o Estado destinou ao programa, no último exercício examinado, cerca de dois terços do que lhe destinava em 2019, quando a educação em tempo integral ainda constituía experiência restrita ao Ensino Médio sob a Lei Complementar nº 940, de 10 de abril de 2017 (Rondônia, 2017). A participação no orçamento da Secretaria declina de modo mais contínuo, de 0,50% em 2019 para 0,21% em 2025.
+
+O Gráfico 7 isola a última coluna da Tabela 5 e situa a inflexão em relação à lei que institucionalizou o programa.
+
+**Gráfico 7 — Participação do gasto específico da política estadual de educação integral no total empenhado pela SEDUC (2019–2025)**
+
+![Participação percentual do gasto específico da política estadual de educação integral no total empenhado pela Secretaria de Estado da Educação de Rondônia, por exercício, entre 2019 e 2025](../Dados%20pesquisa/graficos_pei/participacao_pei_seduc.png)
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia; deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O terceiro traço é a inversão de composição que a Tabela 5 registra e o Gráfico 6 evidencia. Enquanto o gasto específico recua, o repasse ordinário às escolas do programa cresce de R$ 1,70 milhão para R$ 10,69 milhões, movimento coerente com a ampliação do número de unidades participantes. A proporção entre os dois se inverte por completo: em 2019 o gasto próprio respondia por 85,3% do total identificado, ao passo que em 2025 é o repasse ordinário que responde por 61,3%. No último exercício, portanto, o Estado transfere às escolas do programa mais recursos a título de custeio comum da rede do que investe no que o programa tem de próprio.
+
+O total, tomado sem distinção de natureza, oscilaria entre R$ 17 milhões e R$ 23 milhões e sugeriria uma trajetória de suave declínio. É essa aparência que a decomposição desfaz: o que sustenta o agregado nos últimos exercícios não é o investimento no programa, mas o custeio ordinário de uma rede que se ampliou.
+
+Reencontra-se aqui a advertência já formulada nesta mediação. O dado agregado, tomado isoladamente, indicaria continuidade do esforço estatal; recolocado em seu movimento e decomposto segundo a natureza do dispêndio, revela o oposto. Vale a lição de que na perspectiva dialética a quantidade é uma qualidade, e o número só adquire sentido quando subordinado à compreensão da totalidade (Frigotto, 2010, p. 82). A totalidade, neste caso, é o descompasso entre a trajetória normativa do programa e sua trajetória orçamentária.
+
+Esse descompasso se completa quando se examina a origem dos recursos. O portal publica, em cada nota, o código da fonte, e a leitura desse código pelas normas que o definem permite distinguir três origens: as transferências da União por meio do FNDE, os recursos do FUNDEB e o tesouro estadual. A distinção entre as duas primeiras importa, porque o FUNDEB é, em sua quase totalidade, repartição intraestadual de impostos e transferências de impostos; a complementação da União só aparece em códigos próprios, ausentes da série. A Tabela 6 apresenta o resultado.
+
+**Tabela 6 — Origem do gasto próprio com a política estadual de educação integral em Rondônia (2019–2025, em R$ de dezembro de 2025)**
+
+| Exercício | Federal (FNDE) | FUNDEB | Estadual (tesouro) | Total | Federal (%) |
+|---|---|---|---|---|---|
+| 2019 | R$ 8,97 milhões | R$ 0,76 milhão | R$ 0,16 milhão | R$ 9,88 milhões | 90,8 |
+| 2020 | R$ 11,48 milhões | — | R$ 0,10 milhão | R$ 11,58 milhões | 99,1 |
+| 2021 | R$ 8,85 milhões | R$ 3,36 milhões | R$ 0,71 milhão | R$ 12,93 milhões | 68,5 |
+| 2022 | R$ 8,99 milhões | — | R$ 4,99 milhões | R$ 13,98 milhões | 64,3 |
+| 2023 | R$ 8,02 milhões | — | R$ 4,74 milhões | R$ 12,76 milhões | 62,9 |
+| 2024 | R$ 3,38 milhões | R$ 1,28 milhão | R$ 6,13 milhões | R$ 10,79 milhões | 31,4 |
+| 2025 | R$ 2,14 milhões | — | R$ 4,61 milhões | R$ 6,75 milhões | 31,7 |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia (Rondônia, 2026a); classificação dos códigos de fonte pela Lei nº 4.337/2018 (Rondônia, 2018) e pela Portaria STN nº 710/2021 (Brasil, 2021c); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: a coluna FUNDEB reúne os códigos 18 (2019–2022) e 540 (2023–2025), que registram a repartição intraestadual do fundo; nenhuma nota da série corre pelos códigos da complementação da União (541 a 543). O travessão indica ausência de nota na origem no exercício.
+
+**Gráfico 8 — Composição do gasto próprio com a política estadual de educação integral segundo a origem da fonte (2019–2025, em R$ de dezembro de 2025)**
+
+![Composição do gasto próprio com a política estadual de educação integral em Rondônia entre 2019 e 2025, segundo a origem federal, do FUNDEB ou do tesouro estadual da fonte de recurso](../Dados%20pesquisa/graficos_pei/origem_fonte_pei.png)
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+O que a decomposição revela é uma substituição de fonte dentro de um total que encolhe. Em 2019 e 2020, o gasto próprio da política era quase inteiramente federal, com 90,8% e 99,1% de participação do FNDE, complementados pelo FUNDEB no primeiro exercício. A inflexão ocorre em 2022, quando o tesouro estadual passa a cobrir R$ 4,99 milhões da gratificação docente pela fonte vinculada à manutenção e ao desenvolvimento do ensino, e a participação federal cai a 64,3%. Ela recua em seguida para 62,9%, em 2023, e para 31,4% e 31,7%, em 2024 e 2025. A retirada federal antecede, portanto, a Lei Complementar nº 1.214/2023, e o tesouro estadual passa a responder pela maior parte do custeio de uma política que a lei de 2023 se propunha a ampliar.
+
+A leitura desse deslocamento exige cuidado. Poderia ser lido como estadualização virtuosa do programa, com o ente que o institui assumindo seu financiamento. Os valores absolutos desautorizam essa interpretação. O aporte do tesouro cresce de R$ 0,16 milhão, em 2019, para R$ 4,61 milhões, em 2025, mas o recuo federal no mesmo intervalo é de R$ 8,97 milhões para R$ 2,14 milhões, e o FUNDEB, presente em 2019, 2021 e 2024, não compensa a diferença em nenhum exercício. O estado assume parcela maior de um bolo que se reduziu, e não financia uma expansão.
+
+Convém explicitar como a origem foi decidida, já que cerca de dois terços das notas de 2021 e 2022 não trazem o detalhamento da fonte. O portal registra a fonte por um código cuja estrutura a legislação orçamentária define. Até 2022, vale a Lei nº 4.337/2018, que fixou as diretrizes orçamentárias de 2019 (Rondônia, 2018). Seu artigo 5º, § 8º, define o primeiro dígito como grupo de destinação: 1 e 3 para recursos do Tesouro, 2 e 6 para recursos de outras fontes, do exercício corrente e de exercícios anteriores, respectivamente. O § 9º define os dois dígitos seguintes como especificação da fonte, entre elas 12, recursos destinados à manutenção e ao desenvolvimento do ensino, 18, recursos transferidos pelo FUNDEB, e 21, transferência de recursos do FNDE.
+
+Os seis dígitos finais são o detalhamento da fonte, que a lei não regula, e é só ele que falta nas notas de 2021 e 2022: a fonte, transferência do FNDE, está informada. A partir de 2023, vigora a classificação padronizada pela Secretaria do Tesouro Nacional, em que 500 designa recursos não vinculados de impostos, 540 as transferências do FUNDEB relativas a impostos e 569 outras transferências do FNDE, precedidos do dígito que identifica o exercício do recurso (Brasil, 2021c, Anexos I e II). A leitura pelas normas elimina a indeterminação e evita tomar o código 18 por transferência federal, quando ele designa o FUNDEB.
+
+Resta justificar a confiança no procedimento que identificou esse gasto. Como o programa não dispõe de ação orçamentária própria a partir de 2024, sua identificação depende de um classificador aplicado ao histórico das notas de empenho, e um classificador precisa ser aferido. Sorteou-se, para isso, uma amostra estratificada de 260 históricos distintos, julgados um a um.
+
+**Tabela 7 — Amostra estratificada de validação do classificador do gasto com a política estadual de educação integral**
+
+| Estrato | Descrição | Históricos no estrato | Sorteados | Confirmados como gasto do programa | Repasse ordinário | Não é gasto do programa | Duvidosos |
+|---|---|---|---|---|---|---|---|
+| P_alto | Classificados como programa, maior valor | 118 | 60 | 45 | 5 | 2 | 8 |
+| P_med | Classificados como programa, valor médio | 472 | 50 | 4 | 42 | — | 4 |
+| P_baixo | Classificados como programa, menor valor | 590 | 40 | 6 | 29 | 1 | 4 |
+| N_susp | Não classificados, com termo correlato ao programa | 571 | 70 | 3 | 1 | 65 | 1 |
+| N_resto | Demais não classificados | 42.794 | 40 | — | — | 40 | — |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO).
+
+Nota: a unidade amostral é o histórico distinto, e não a nota individual, porque a decisão de classificação depende apenas do texto e do projeto-atividade. Os estratos P aferem a precisão do classificador; os estratos N são necessários para o recall, já que um falso negativo só pode aparecer entre os registros não classificados.
+
+O desenho da amostra merece registro. Ela não é aleatória simples sobre o conjunto dos empenhos, o que concentraria os sorteios nos registros irrelevantes e diria pouco sobre os casos difíceis. A estratificação por valor, no lado dos classificados, e a criação de um estrato de suspeitos, no lado dos não classificados, dirigem o esforço de julgamento para onde os erros efetivamente moram. O estrato N_susp é o que permite afirmar algo sobre o que o classificador possa ter deixado de fora: dos 70 registros sorteados entre os não classificados que continham termo correlato ao programa, 65 confirmaram-se corretamente excluídos.
+
+Aplicados os pesos dos estratos, a precisão estimada é de 91,9%, com intervalo de confiança de 95% entre 86,9% e 96,0%, e o furo medido é de 3,9%. A distinção entre gasto próprio e repasse ordinário, que sustenta a Tabela 5, apresenta 96,3% de concordância por valor. São margens que não comprometem a leitura das ordens de grandeza aqui discutidas, e que ficam registradas para que o leitor as considere.
+
+Quatro movimentos, portanto, convergem no mesmo biênio. A política é reorganizada pela Lei Complementar nº 1.214, de 21 de dezembro de 2023 (Rondônia, 2023), que cria o Programa de Educação Integral e o estende aos Anos Finais do Ensino Fundamental. O incentivo federal que o sustentara em sua origem se retrai, e o Estado assume a maior parte do custeio, inclusive da gratificação de incentivo, nos termos dos artigos 19 a 22 da mesma lei. O gasto específico, em valores reais, cai 47,1% entre a promulgação da lei e o último exercício examinado. E o programa deixa de dispor de ação orçamentária própria, de modo que o Estado amplia formalmente a política ao mesmo tempo em que perde a capacidade de demonstrar, na peça orçamentária, quanto nela investe.
+
+A coincidência temporal é o que confere força à leitura. Não se trata de uma retração difusa ao longo do recorte, mas de uma inflexão concentrada nos dois exercícios que sucedem imediatamente a lei de ampliação do programa. O momento em que a política ganha estatuto legal mais robusto e maior alcance formal é o mesmo em que perde recursos próprios, visibilidade orçamentária e financiamento federal.
+
+Resta perguntar o que, dentro desse montante, pertence a cada um dos dois programas. A pergunta é legítima, já que a Tabela 4 mostrou que eles se repartem por etapa de ensino, e é justamente a ela que o dado publicado se recusa a responder. Os históricos das notas de empenho nomeiam um programa em apenas parte dos registros, e quando o fazem nomeiam quase sempre o mesmo. A Tabela 8 decompõe o gasto específico segundo o programa que cada nota menciona.
+
+**Tabela 8 — Gasto específico com a educação integral em Rondônia segundo o programa nomeado na nota de empenho (2019–2025, em % do gasto específico do exercício)**
+
+| Exercício | Escola do Novo Tempo | Educação Integral | Nenhum programa nomeado |
+|---|---|---|---|
+| 2019 | 94,3 | 0,0 | 4,6 |
+| 2020 | 98,3 | 0,0 | 1,4 |
+| 2021 | 96,6 | 0,0 | 3,3 |
+| 2022 | 83,2 | 0,0 | 16,8 |
+| 2023 | 65,4 | 0,7 | 33,9 |
+| 2024 | 90,0 | 1,5 | 8,5 |
+| 2025 | 86,1 | 0,9 | 12,8 |
+
+Fonte: elaboração própria a partir dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: as linhas não somam 100% porque uma mesma nota pode mencionar os dois programas. A coluna do Projeto Guaporé foi suprimida por responder por 1,1% em 2019, 0,3% em 2020 e nada nos exercícios seguintes.
+
+A leitura da tabela é direta. Em todos os exercícios, o Programa Escola do Novo Tempo responde pela quase totalidade do gasto nomeado, e o Programa de Educação Integral não chega a 2% em nenhum deles, sequer depois de criado. O que a série mede, portanto, é predominantemente a despesa do programa de 2017, e não a do programa de 2023. A retração examinada acima é, em sua maior parte, retração do Ensino Médio em tempo integral.
+
+O achado tem uma explicação precisa, e ela não é administrativa. A gratificação paga aos professores da rede, que concentra o gasto específico, continua sendo empenhada, mês a mês, sob a designação do programa de 2017, ainda na competência de outubro de 2025. A Lei Complementar nº 1.214, de 2023, criou no artigo 19 a Gratificação de Incentivo Educacional Integral, que não aparece em nenhum histórico de empenho da Secretaria em todo o período examinado. Não se trata de resíduo de nomenclatura: o programa de 2017 não foi extinto, sua lei não foi revogada, e é sob ele que segue remunerada a maior parte do corpo docente da rede de tempo integral.
+
+Reencontra-se aqui, em outro registro, a advertência que percorre esta mediação. O dado orçamentário não permite separar o que a norma separa. A política que a lei de 2023 apresenta como reorganização aparece, na execução, como acréscimo de uma camada sobre um programa que continua a operar e a consumir os recursos. Essa distância entre a arquitetura legal e a materialidade da despesa é, ela própria, o dado, e seu sentido político será retomado na seção seguinte.
+
+Convém delimitar o alcance dessa leitura. A predominância de um dos programas nos históricos mede o que as notas nomeiam, e não necessariamente o destino final de cada real empenhado, já que um terço do gasto de 2023 não nomeia programa algum. O que a decomposição estabelece com segurança é mais modesto e suficiente: não é possível, com o dado publicado, apurar separadamente o investimento no programa criado em 2023, e qualquer afirmação sobre o custo isolado dele careceria de base empírica.
+A mediação econômica autoriza, quanto à educação integral, uma constatação simétrica à formulada a respeito da transferência de renda, e de sinal oposto. Enquanto a política federal de manutenção imediata da vida ampliou de forma real e substantiva os recursos destinados às famílias mais pobres do Estado, a política estadual de potencial formativo expandiu-se em norma e em número de escolas ao mesmo tempo em que contraía, em termos reais, o investimento que lhe é próprio. O confronto direto entre as duas grandezas, agora expressas na mesma moeda, é o objeto da seção seguinte.
+
+### 6.2.3 O confronto entre as duas políticas: manutenção e transformação da vida
+
+Esta subseção, a ser desenvolvida após a qualificação, reunirá em uma única tabela comparativa as séries anuais apresentadas nas Tabelas 1 e 5: o valor real transferido pela política federal de transferência de renda e o gasto específico com o Programa de Educação Integral, ano a ano, em reais de dezembro de 2025, acompanhados do valor médio por família beneficiária e, quando os registros da SEDUC o permitirem, do valor por escola participante. Um gráfico em índice, com 2019 igual a 100, porá as duas trajetórias no mesmo eixo. O confronto será lido à luz da distinção entre a política que assegura a manutenção imediata da vida e a política de potencial formativo, e encerrará a mediação econômica com a razão entre os dois dispêndios ao longo do recorte. Quando os registros de pagamento da gratificação, solicitados à SEGEP, forem disponibilizados, o confronto será refeito com a folha incorporada ao gasto específico, o que aproximará a medida do custo efetivo da política.
+
+## 6.3 A mediação política
+
+Se a mediação econômica pergunta quanto o Estado destina, a mediação política pergunta como esse recurso é organizado e quem participa de sua gestão. Um mesmo volume orçamentário pode materializar desenhos de poder muito distintos, e é o exame dos arranjos institucionais que permite ler, para além do montante, as correlações de força inscritas em cada política. A pergunta orientadora, formulada na seção 6.1, é: que arranjos de poder se materializam em cada política, e quem participa de sua gestão?
+
+### 6.3.1 O desenho institucional do Bolsa Família
+
+O Bolsa Família é um programa federal de gestão descentralizada. Instituído pela Lei nº 10.836, de 2004 (Brasil, 2004), e recriado pela Lei nº 14.601, de 2023 (Brasil, 2023), ele conjuga o financiamento pela União à execução pelos municípios, aos quais cabe cadastrar as famílias, ofertar os serviços de educação e saúde e monitorar o cumprimento das exigências do programa. Essa arquitetura federativa produz uma separação característica: quem financia não é quem executa. O ente que aporta os recursos, a União, transfere aos municípios a responsabilidade operacional, induzindo-os por mecanismos como o Índice de Gestão Descentralizada, que vincula repasses ao desempenho na gestão local do cadastro e das condicionalidades.
+
+O instrumento que sustenta essa engrenagem é o Cadastro Único, regulamentado, no desenho atual, pelo Decreto nº 12.064, de 2024 (Brasil, 2024). Convém não tratá-lo como registro administrativo neutro. O Cadastro Único é a tecnologia política que define quem entra e quem permanece fora do programa: ao fixar a renda per capita como critério de elegibilidade, ele institui a focalização como opção de desenho, e não como imposição técnica. A escolha por focalizar na extrema pobreza, em vez de universalizar o benefício, é ela mesma uma decisão política, com consequências sobre quem o Estado reconhece como sujeito de proteção.
+
+É nas condicionalidades que essa opção se explicita com maior nitidez. O programa exige das famílias beneficiárias contrapartidas nas áreas de educação e saúde, entre as quais a manutenção das crianças e adolescentes na escola, com frequência mínima, e o cumprimento da agenda de saúde, como o acompanhamento nutricional e a vacinação (Monnerat et al., 2007, p. 1459). A exigência não é operacionalmente inocente: transfere ao beneficiário a corresponsabilidade pela superação de sua própria pobreza e submete o recebimento do benefício a um controle permanente sobre a conduta das famílias.
+
+A literatura crítica identifica nessa engrenagem uma tensão de fundo. Monnerat et al. (2007, p. 1460) formulam-na como o deslocamento do direito incondicional para a condicionalidade do direito, e sintetizam o dilema em uma pergunta que o desenho do programa não resolve: "a contrapartida é uma cobrança indevida, já que o direito é uma prerrogativa dos membros de uma sociedade? Ou é aceitável [...]?". A pergunta importa para esta análise porque revela que a condicionalidade não é um detalhe administrativo, mas o ponto em que o desenho do programa define a natureza mesma do benefício: se direito de cidadania ou se contrato sujeito a contrapartida vigiada.
+
+A instabilidade do próprio desenho, já registrada na mediação econômica como descontinuidade da série, adquire aqui seu sentido político. A sucessão que levou do Bolsa Família ao Auxílio Brasil, instituído pela Lei nº 14.284, de 2021 (Brasil, 2021b), e de volta ao Bolsa Família, recriado em 2023, não é acidente administrativo: é a expressão, no plano institucional, de uma disputa em torno do sentido da política de transferência de renda. Cada reformulação reescreveu regras de elegibilidade, valores e condicionalidades, de modo que a mesma população foi sucessivamente renomeada conforme a correlação de forças no comando do Estado federal.
+
+O momento em que essa disputa se torna mais visível é a elevação do benefício no interior do Auxílio Brasil. Como mostrou a mediação econômica, foi entre junho e agosto de 2022, e não com a recriação do Bolsa Família em 2023, que o valor médio real por família mais que triplicou em Rondônia, com a fixação de um piso de R$ 600 às vésperas do pleito. A coincidência entre o calendário eleitoral e o salto do benefício expõe o caráter político do desenho: valores e regras da transferência de renda não decorrem de um cálculo técnico de necessidade, mas das injunções da disputa pelo poder. A descontinuidade é, portanto, um dado político tanto quanto orçamentário.
+
+Esses arranjos podem ser tipificados. Na tipologia de políticas públicas de Lowi (1972, p. 300), o Bolsa Família aproxima-se das políticas redistributivas, que operam no nível das classes sociais e deslocam recursos entre os que têm e os que não têm, categoria em que se situam medidas como o imposto de renda progressivo e a seguridade social. Tipificá-lo assim é responder, na formulação clássica de Lasswell (1984), à pergunta que define a política: "quem ganha o quê, quando e como". Mas o desenho formal não esgota a política efetivamente entregue. Como observam Lima e D'Ascenzi (2013, p. 104), "a discricionariedade dos implementadores é inevitável", pois os agentes locais detêm conhecimento das situações concretas e adaptam o plano a elas. No Bolsa Família, são os municípios que materializam as condicionalidades, e é na oferta desigual de escolas e serviços de saúde que a política desenhada se distancia da política vivida. Avaliar o programa apenas pela conformidade a seus objetivos formais, advertem os autores, leva a "desprezar os resultados reais da implementação" (Lima; D'Ascenzi, 2013, p. 106).
+
+A mediação política revela, assim, um programa cujo arranjo combina financiamento centralizado e execução descentralizada, focalização como critério e condicionalidade como forma. Esses elementos não são neutros: eles configuram um modo específico de o Estado relacionar-se com a pobreza, que reconhece a família pobre como beneficiária mediante contrapartida, e não como titular incondicional de um direito. Resta saber que concepção de sustentabilidade social esse arranjo materializa, questão que só a mediação ideológica permite enfrentar.
+
+### 6.3.2 O desenho institucional da Educação Integral
+
+Se o arranjo do Bolsa Família é federal e opera por transferência monetária, o do Programa de Educação Integral é estadual e opera por oferta de serviço educacional. A comparação entre os dois desenhos não é entre coisas equivalentes, mas entre duas formas distintas de o Estado agir sobre a reprodução da vida. A caracterização do arranjo do PEI apoia-se nos marcos legais que o instituem e regulamentam, a Lei Complementar estadual nº 1.214, de 2023 (Rondônia, 2023), e a Portaria SEDUC nº 1.861, de 2024 (Rondônia, 2024), articulados às análises de Musiau (2025) e Carvalho (2018), que examinaram sua implantação em Rondônia.
+
+A trajetória do programa em Rondônia precede sua atual configuração. O ensino de tempo integral foi implantado no Estado em 2017, sob a denominação de Escola do Novo Tempo, criada pela Lei Complementar estadual nº 940, de 10 de abril de 2017, e restrita ao Ensino Médio. Como documenta Musiau (2025, p. 90), a adoção resultou de reunião realizada em 22 de novembro de 2016 entre a Secretaria de Estado da Educação, o Instituto de Corresponsabilidade pela Educação (ICE) e o Instituto Sonho Grande, na qual se decidiu adotar, a partir de 2017, um modelo de ensino integral concebido fora do aparelho estatal. Em 2023, a Lei Complementar nº 1.214, de 21 de dezembro, criou o Programa de Educação Integral, estendendo a jornada ampliada aos Anos Finais do Ensino Fundamental e revogando a Lei estadual nº 4.202, de 2017, que regia o Projeto Guaporé. O programa de 2017 não foi alcançado por essa revogação e segue vigente, de modo que a adesão ao modelo privado, feita antes de qualquer lei estadual de educação integral, permanece regendo o Ensino Médio da rede. A institucionalização legal veio depois da adesão a um modelo já pronto, e não a desfez.
+
+Esse é o traço que distingue politicamente o PEI do Bolsa Família: sua matriz não é pública, mas resulta de uma parceria público-privada. O modelo adotado em Rondônia é o Modelo Escola da Escolha, cuja disseminação em larga escala, observa Musiau (2025, p. 58), deu-se justamente por meio da parceria público-privada firmada com o ICE. O Instituto, criado "por um grupo de empresários" (Musiau, 2025, p. 81), atua em rede com investidores como o Instituto Natura, o Instituto Sonho Grande, o Itaú BBA e grupos industriais (Musiau, 2025, p. 82). Diferentemente do Bolsa Família, cuja execução, embora descentralizada, permanece integralmente estatal, a educação integral rondoniense incorporou, em sua concepção pedagógica, na matriz curricular e na formação de professores, um modelo elaborado fora do aparelho estatal.
+
+Convém, porém, delimitar o que a pesquisa documenta e o que não alcança. A presença do ente privado é atestada para a fase de implantação: além do registro da adesão em 2016, dois empenhos de 2020, no projeto-atividade do programa, custeiam passagens, hospedagem e espaços para a Formação Introdutória do Modelo Escola da Escolha, nomeando o modelo e o Programa Escola do Novo Tempo. Somam R$ 97,8 mil em valores nominais.
+
+Depois de 2020, esse rastro desaparece. Nenhum empenho da Secretaria, até 2025, nomeia o modelo, o Instituto de Corresponsabilidade pela Educação ou qualquer outra organização congênere, e a resposta da Gerência de Educação Integral, de 2026, tampouco menciona parceiro privado. Não se pode afirmar, portanto, que uma organização privada opere hoje o programa.
+
+O que se pode afirmar é outra coisa, e talvez mais significativa. O modelo deixou de precisar de seu formulador. Seus componentes foram transpostos para a norma estadual, e é a Portaria SEDUC nº 1.861/2024 que hoje os prescreve, executados por servidores públicos e custeados pelo tesouro estadual. A racionalidade de origem privada internalizou-se no aparelho de Estado, que a reproduz por conta própria.
+Essa participação não é externa à norma: a própria Lei Complementar nº 1.214/2023, em seu artigo 28, autoriza a administração a valer-se da contribuição de organizações da sociedade civil, mediante parceria específica, com ou sem transferência de recursos financeiros. O fundamento legal da relação público-privada está, portanto, inscrito na lei que institucionaliza o programa, ainda que esta não nomeie o Instituto.
+
+Essa participação não é neutra do ponto de vista da formação. A matriz curricular do programa combina a Base Nacional Comum Curricular a uma base diversificada composta por componentes como Eletivas, Estudo Orientado e Projeto de Vida (Musiau, 2025, p. 100), sendo este último apresentado como o "coração" do modelo (Musiau, 2025, p. 89). O eixo formativo, centrado na construção do projeto de vida e no protagonismo do estudante, expressa uma concepção determinada de sujeito, que Musiau (2025, p. 53) associa à racionalidade neoliberal e à mercantilização do sistema educacional. Esses componentes não pertencem apenas à fase estudada por Musiau: a Portaria SEDUC nº 1.861, de 2024, que regulamenta o PEI vigente, define entre seus eixos o Projeto de Vida, o Protagonismo, o Estudo Orientado, as Eletivas e os Guias de Aprendizagem, elementos-assinatura do mesmo modelo, o que confirma sua continuidade no programa atual. Quem concebe o currículo concebe a formação, e no PEI essa concepção foi, em parte, delegada a uma organização privada.
+
+No plano da governança, o arranjo opera por adesão das escolas e por incentivo seletivo ao corpo docente. A Lei Complementar nº 1.214/2023 exige do professor do PEI dedicação de quarenta horas semanais a uma única unidade escolar, distribuídas nos dois turnos (art. 9º), e institui a Gratificação de Incentivo Educacional Integral (GIEI), custeada pelo Estado e não incorporável aos vencimentos (arts. 19 a 22). Para o professor em regência, a GIEI é de R$ 900,00 mensais; para as funções de coordenação, alcança R$ 3.500,00. Trata-se de incentivo condicionado à atuação no programa, e não de parcela permanente da carreira. Carvalho (2018, p. 133) já identificara, entre os docentes das escolas de tempo integral em Rondônia, essa gratificação por dedicação como um dos fatores de motivação para o ingresso e a permanência no modelo. Uma mudança marca a distância entre o arranjo de 2017 e o atual, e ela é de fonte, não de programa: enquanto as gratificações da rede eram custeadas com recursos federais, passaram a ser financiadas com recursos do próprio Estado, que assumiu o custo da política.
+
+A mesma norma regula o trabalho docente pelos critérios do modelo. O desempenho do professor é aferido segundo o "Modelo de Gestão utilizado nas escolas do Programa de Educação Integral, denominado Tecnologia de Gestão Educacional - TGE" (Rondônia, 2024, p. 13). A TGE é a tecnologia de gestão do Modelo Escola da Escolha, desenvolvida em 2004 no Ginásio Pernambucano e inspirada, segundo o próprio Instituto, na "mensagem educativa de Norberto Odebrecht" (ICE, 2016 apud Musiau, 2025, p. 126). A Portaria prevê, ainda, a exclusão do servidor por "não adaptação ao modelo do programa" (Rondônia, 2024, p. 14). A permanência no programa, e com ela a gratificação, depende, portanto, da adesão ao modelo, e não apenas do exercício da docência.
+
+A literatura sobre outra organização privada com atuação nas redes públicas ajuda a dimensionar esse mecanismo. Na revisão de 64 trabalhos sobre o Instituto Ayrton Senna, Silva e Jacomini (2018, p. 935) registram que o estabelecimento de metas e resultados a cumprir "independentemente das condições para sua realização" intensificou o trabalho docente e que a separação entre quem planeja e quem executa tornou esse trabalho "alienado". Os casos não são idênticos, pois o instituto é outro e esta pesquisa não ouviu os professores do programa rondoniense. O desenho normativo do PEI, contudo, contém os mesmos dispositivos: metas, avaliação pela conformidade ao modelo e permanência condicionada.
+
+Esses arranjos podem ser tipificados por contraste com o Bolsa Família. Se este se aproxima das políticas redistributivas na tipologia de Lowi (1972, p. 300), o PEI aproxima-se antes das políticas distributivas e regulatórias: não desloca renda entre classes, mas organiza a oferta de um serviço a um público selecionado por adesão, regulando currículo, jornada e trabalho docente. Também aqui o desenho formal não esgota a política entregue. Num modelo de adesão, a discricionariedade dos implementadores, que Lima e D'Ascenzi (2013, p. 104) consideram inevitável, incide sobre quais escolas aderem, com que estrutura e com que corpo docente, de modo que a educação integral efetivamente ofertada varia conforme as condições desiguais de cada município e de cada unidade.
+
+A mediação política revela, assim, dois arranjos de natureza distinta. O Bolsa Família é uma política pública de transferência de renda, de execução estatal e alcance redistributivo, ainda que condicionada. O Programa de Educação Integral é uma política de oferta educacional que, em seu desenho rondoniense, incorpora um ente privado na definição do que e de como se ensina, e opera por adesão seletiva de escolas e docentes. Resta saber que concepção de sustentabilidade social cada um desses arranjos materializa, questão que só a mediação ideológica permite enfrentar.
+
+## 6.4 A mediação ideológica
+
+As mediações econômica e política descreveram quanto o Estado destina a cada política e como cada uma se organiza. Resta a pergunta que as atravessa: que concepção de sustentabilidade social cada política materializa em seu desenho, e o que isso revela sobre o projeto de sociedade subjacente à ação estatal? A resposta mobiliza a tipologia construída no capítulo teórico, segundo a qual ao menos três concepções disputam o sentido da sustentabilidade social: a neoliberal, centrada na formação de capital humano e na responsabilização individual; a do Estado de bem-estar, centrada nos direitos universais e na desmercadorização; e a contra-hegemônica, centrada na reprodução social plena e na emancipação dos sujeitos. Classificar cada política nesses polos não é rotulá-la, mas explicitar o projeto de sociedade que seu desenho põe em movimento.
+
+### 6.4.1 O Bolsa Família entre a focalização neoliberal e o piso redistributivo
+
+O desenho do Bolsa Família, examinado na mediação política, opera na gramática neoliberal. A focalização na extrema pobreza, a seleção pela renda per capita e, sobretudo, a condicionalidade que exige contrapartidas em educação e saúde inscrevem o programa em uma concepção que responsabiliza o beneficiário pela superação de sua própria condição. Nesse registro, a transferência não é reconhecida como direito incondicional de cidadania, mas concedida mediante conduta vigiada, o que aproxima o programa do polo em que a proteção social se subordina à lógica da corresponsabilização individual.
+
+Seria apressado, contudo, encerrar aí a classificação. A mediação econômica revelou que a expansão real do benefício, que elevou o valor médio por família de R$ 218, em 2019, para R$ 733, em 2024, tem alcance materialmente redistributivo, no sentido estrito de que recursos custeados por tributação geral são deslocados para as famílias mais pobres do Estado, ampliando suas condições imediatas de vida. Esse efeito aproxima o programa, em sua substância, de um elemento próprio do polo do bem-estar, ainda que sem a universalidade que o caracteriza.
+
+A cautela tem fundamento histórico, pois nem toda proteção focalizada é, por definição, neoliberal. Em sua história da questão social, Castel mostra que os reformadores do século XIX conceberam o social como um conjunto de práticas para atenuar o déficit material e moral das classes inferiores, intervenção cujo sentido ele resume assim: "trata-se de amenizar a miséria, não de repensar, a partir dela, as condições da existência de um poder" (Castel, 1998 apud Ferreira, 2007, p. 144). Foi a sociedade salarial do século XX que deslocou a proteção para o campo do direito, e a crise contemporânea é a do enfraquecimento dessa condição salarial e das proteções a ela vinculadas (Ferreira, 2007, p. 142-144). Castel não escreve a partir do materialismo histórico-dialético, e sua reconstrução, centrada na sociedade salarial e nas proteções a ela vinculadas, situa-se no horizonte do polo do Estado de bem-estar. É mobilizado aqui como reconstrução histórica da proteção social, e não como chave interpretativa.
+
+O Bolsa Família situa-se nesse terreno ambíguo. Guarda da assistência clássica a finalidade de amenizar a miséria sem tocar as condições que a produzem, mas o faz sob a forma de programa instituído em lei e financiado por tributação geral, que a crise da sociedade salarial tornou permanente. Classificá-lo apenas como neoliberal apagaria essa história.
+
+O programa materializa, portanto, uma concepção contraditória de sustentabilidade social: neoliberal em sua forma, focalizada e condicionada, mas redistributiva em seu efeito material. O que ele não realiza é o polo contra-hegemônico. A transferência de renda atua sobre a privação imediata, garantindo a manutenção da vida, mas não sobre as determinações estruturais que reproduzem a pobreza, nem sobre as condições de formação e autonomia dos sujeitos. É, na formulação adotada por esta pesquisa, uma sustentabilidade de sobrevivência, e não de emancipação, o que confirma, no plano ideológico, a hipótese que orienta a investigação.
+
+### 6.4.2 A educação integral: a ideia emancipatória e sua captura neoliberal
+
+Com a educação integral, a mediação ideológica encontra sua tensão mais aguda, e ela exige distinguir dois planos que não coincidem: a educação integral como ideia e o Programa de Educação Integral como ele se materializou em Rondônia.
+
+Como ideia, a educação integral filia-se ao polo contra-hegemônico. A tradição que a formulou, discutida no capítulo sobre as duas políticas, concebe a ampliação da jornada e da formação não como preparação para o mercado, mas como formação humana em sentido pleno, orientada à autonomia e à emancipação do sujeito, na direção da escola unitária de inspiração gramsciana. É nessa acepção que a hipótese desta pesquisa aposta na educação integral como a política capaz de gerar sustentabilidade social efetiva, atuando sobre as condições de formação, e não apenas sobre a privação imediata.
+
+O Programa de Educação Integral efetivamente implantado em Rondônia, todavia, não coincide com essa ideia. Como mostrou a mediação política, sua arquitetura formativa provém do Modelo Escola da Escolha, concebido por uma organização privada e hoje incorporado à norma estadual. O eixo dessa arquitetura, centrado no Projeto de Vida e no protagonismo do estudante, que a Portaria SEDUC nº 1.861/2024 mantém como estruturante, expressa, na leitura de Musiau (2025, p. 53), uma racionalidade neoliberal. O protagonismo aqui mobilizado não é o da formação crítica para a autonomia, mas o do sujeito responsabilizado por gerir a si mesmo como capital, na exata concepção que a teoria do capital humano, criticada por Frigotto (2010, p. 82), converte a educação em investimento individual e ajuste funcional ao mercado. A forma institucional que a educação integral assumiu em Rondônia aproxima-se, assim, do polo neoliberal, o mesmo que preside o desenho do Bolsa Família.
+
+A Portaria SEDUC nº 1.861/2024 permite dar a essa leitura materialidade documental, pois é nela que a concepção de sujeito do programa se inscreve como norma. O art. 3º define o Projeto de Vida como "documento elaborado pelo estudante, que expressa metas e define prazos por meio de um plano de ação, com vistas à realização das suas perspectivas em relação ao futuro", e o Protagonismo como a condição de estudantes que vão "assumindo gradualmente a responsabilidade de seus conhecimentos, aprendizagem e da criação do seu Projeto de Vida" (Rondônia, 2024, p. 3).
+
+A gramática é a mesma que a norma reserva à gestão da escola. No mesmo artigo, o Plano de Ação é definido como "tecnologia de gestão escolar de natureza estratégica", que "envolve diagnóstico, definição de premissas, objetivos, indicadores e metas a serem alcançadas" (Rondônia, 2024, p. 3). Metas, prazos e plano de ação governam a unidade escolar e, pela mesma Portaria, a vida do estudante. A racionalidade gerencial que preside a escola é transposta para a formação do sujeito.
+
+O peso desse eixo na matriz curricular mostra que não se trata de componente acessório. No Ensino Médio, o Projeto de Vida ocupa duas aulas semanais em cada uma das três séries, 240 aulas no total, o dobro das 120 atribuídas a Filosofia, a Sociologia ou a História. Somam-se a ele a Tutoria, com outras 240 aulas, os Clubes de Protagonismo, com 84 horas, e o Pós-Médio, com 40 aulas (Rondônia, 2024, p. 17). A distribuição do tempo escolar é, ela mesma, uma decisão sobre o que formar.
+
+Também a forma de avaliar o componente diz o que se espera do estudante. O art. 26 prescreve que o Projeto de Vida seja avaliado pela "verificação sistemática dos comportamentos observáveis do estudante, quanto ao investimento na construção do plano de ação de seu projeto de vida cotidianamente", e enumera as habilidades a observar: "autoconhecimento, autonomia, autorregulação, compromisso, iniciativa, planejamento, resolutividade, responsabilidade pessoal e social" (Rondônia, 2024, p. 12). O que se afere não é a apropriação de um conhecimento, mas a conformidade de uma conduta, e o vocabulário do "investimento" na própria trajetória ecoa a teoria do capital humano criticada por Frigotto (2010, p. 82).
+
+A norma carrega, além disso, o léxico de seu formulador. A Portaria atribui ao coordenador os "três centros de resultado", a cumprir "levando em consideração os 4 (quatro) pilares da educação, a prática educativa da pedagogia da presença e a educação interdimensional" (Rondônia, 2024, p. 5), e define os Clubes de Protagonismo como espaço de "formação do jovem autônomo, solidário e competente" (Rondônia, 2024, p. 3).
+
+Essas categorias não nasceram na Secretaria. Os quatro pilares da educação, a pedagogia da presença e a educação interdimensional são os temas do Caderno de Formação do ICE dedicado aos princípios educativos do Modelo Escola da Escolha (Musiau, 2025, p. 62). O ICE elaborou, para o ensino médio em período integral, a Escola da Escolha e a Pedagogia da Presença, modelos que referenciam propostas curriculares em onze estados (Lopes, 2024, p. 8), lista em que Rondônia não figura, embora o estado tenha aderido ao modelo em 2016. O Instituto tem, desde 2003, o jovem e seu Projeto de Vida como foco, num modelo em que este é ao mesmo tempo eixo orientador e componente curricular (Braggio; Silva, 2023, p. 13). A genealogia, porém, ultrapassa o próprio ICE: a adaptação dos quatro pilares da Unesco à realidade brasileira deve-se a Antônio Carlos Gomes da Costa, autor de *A presença da pedagogia*, obra editada pelo Instituto Ayrton Senna (Demogalski; Silva, 2023, p. 15). As mesmas categorias circulam, assim, entre institutos empresariais distintos que disputam a formação da juventude.
+
+Isso permite precisar o que a mediação política apenas indicou na seção 6.3.2: a internalização do modelo no aparelho estatal alcança também o vocabulário com que a norma descreve o estudante. Na leitura gramsciana adotada na seção 2.3, o Estado ampliado, constituído pelo Estado e pela sociedade civil, forma o consenso por meio de seus aparelhos de hegemonia (Borja, 2023, p. 91). O caso rondoniense mostra uma forma particular dessa atuação: a direção ideológica deixa de depender da presença de quem a formulou e passa a ser exercida pelo próprio aparelho estatal, com aparência de neutralidade técnica. Silva e Jacomini (2018, p. 931), ao examinarem a atuação do Instituto Ayrton Senna nas redes públicas, mostram que a adesão de professores e gestores aos parâmetros do instituto consolidou um "consenso passivo", sinal de que a busca pela hegemonia "não se restringe ao núcleo do Estado, mas se encontra também na sociedade civil". Em Rondônia, dá-se um passo além: o consenso, uma vez obtido, é codificado em portaria.
+
+O que essa forma faz com a desigualdade é o ponto em que a literatura converge. Por meio do projeto de vida, introduz-se na escola um conjunto de comportamentos que remetem ao nível individual as soluções para problemas sociais históricos e estruturais (Macedo; Silva, 2022 apud Lopes, 2024, p. 6). Demogalski e Silva (2023, p. 13), ao examinarem materiais do Instituto Ayrton Senna para o Novo Ensino Médio, chegam ao mesmo diagnóstico: o material restringe a função da escola "à elaboração do projeto de vida de cada jovem, sem questionar a origem e as razões das desigualdades, depositando no indivíduo a capacidade de enfrentar as reconhecidas desigualdades". Para as autoras, esses materiais promovem "a formação de um trabalhador explorável e, por outro lado, a formação de um cidadão expropriado" (Demogalski; Silva, 2023, p. 20).
+
+Lopes (2024, p. 5) interpreta esse movimento, em registro pós-estrutural, como uma educação moral voltada a "gerenciar as subjetividades do futuro". Esta pesquisa aproveita o achado documental da autora sem adotar seu quadro teórico. Lida pelo materialismo histórico-dialético, a dimensão moral que ela descreve é direção ideológica: a produção do consenso pelo qual o estudante passa a tomar como responsabilidade pessoal o que é determinação de classe.
+
+É nesse ponto que as duas políticas examinadas se encontram na mesma pessoa. Braggio e Silva (2023, p. 17) advertem: "Entre os alunos de baixa renda, por exemplo, que buscam se inserir precocemente no mercado de trabalho, as escolhas podem ser relacionadas diretamente às necessidades econômicas". O estudante de baixa renda a que as autoras se referem pertence ao mesmo estrato que o Bolsa Família alcança. Uma política garante-lhe a subsistência; a outra atribui-lhe a responsabilidade por um futuro cujas "escolhas" a necessidade econômica já conformou. A relação entre as duas não é de alternativa, mas de complementaridade contraditória, ponto que a seção 6.5 retoma.
+
+Duas cautelas delimitam o alcance desta leitura. A primeira é que a Portaria é a política prescrita, não a praticada. Como adverte Lopes (2024, p. 15), "não há garantias de que as prescrições curriculares atribuídas ao projeto de vida sejam praticadas tal e qual foram normatizadas", e esta pesquisa não observou salas de aula.
+
+A segunda cautela é de escopo. A literatura nacional mostra que o empreendedorismo e a parceria público-privada aparecem nos documentos estaduais como "caminhos para o Novo Ensino Médio" (Braggio; Silva, 2023, p. 16), mas os materiais de Projeto de Vida adotados pela rede rondoniense e o Referencial Curricular do Ensino Médio, onde a educação financeira e o empreendedorismo estariam prescritos, não foram examinados. Registre-se, por fim, que o levantamento nacional de Braggio e Silva (2023, p. 14) não incluiu Rondônia, por indisponibilidade dos documentos do estado. A leitura da norma rondoniense aqui apresentada preenche, em escala modesta, essa lacuna.
+
+Do conjunto dessa análise decorre a leitura mais delicada desta mediação, que convém enunciar como interpretação e não como constatação: o conjunto das evidências permite compreender a educação integral rondoniense como uma ideia contra-hegemônica reconfigurada por uma racionalidade neoliberal. Trata-se, em termos gramscianos, de um transformismo: uma demanda de potencial emancipador é absorvida pela ordem que ela poderia contestar e convertida em instrumento da própria reprodução dessa ordem. O potencial emancipatório que a hipótese atribui à educação integral não é falseado pelos dados. O que a análise sugere é que a forma concreta assumida no Estado o mantém, em larga medida, por realizar. A distinção importa porque preserva o núcleo da hipótese, ao mesmo tempo que a complexifica: a sustentabilidade social efetiva permanece uma possibilidade da educação integral como projeto, mas uma possibilidade que a implementação rondoniense, ao adotar uma concepção formativa de origem privada e orientação mercantil, deixa em larga medida por realizar.
+
+Há um modo de submeter essa leitura à prova que não depende de aderir à crítica aqui formulada. A própria Lei Complementar nº 1.214, de 2023, declara, no artigo 1º, que o programa se destina à articulação entre modelo pedagógico e modelo de gestão para fins de elevação dos índices de desempenho. O critério é, ele mesmo, o da racionalidade gerencial que se vem descrevendo. Cabe, então, perguntar o que o programa realiza segundo o padrão que escolheu para si.
+
+Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026b). A Tabela 9 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
+
+**Tabela 9 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
+
+| Município | Escola | 2017 | 2019 | 2021 | 2023 |
+|---|---|---|---|---|---|
+| Alta Floresta D'Oeste | Juscelino Kubitschek de Oliveira | 5,0 | 5,5 | 5,4 | 5,4 |
+| Ariquemes | Heitor Villa-Lobos | 4,9 | 4,8 | — | 5,1 |
+| Buritis | Marechal Rondon | — | 4,4 | — | 4,6 |
+| Cacoal | Clodoaldo Nunes de Almeida | — | — | — | 4,0 |
+| Cacoal | Josino Brito | — | 4,9 | 4,8 | 4,7 |
+| Espigão D'Oeste | 7 de Setembro | 5,1 | 5,0 | 4,8 | 5,0 |
+| Guajará-Mirim | Simon Bolívar | 3,6 | 4,5 | — | 4,1 |
+| Jaru | Capitão Sílvio de Farias | — | 5,5 | 5,7 | 4,5 |
+| Ji-Paraná | Jovem Gonçalves Vilela | 4,0 | 4,1 | — | 4,5 |
+| Ji-Paraná | Alejandro Yague Mayor | 4,8 | 6,0 | 5,6 | 5,8 |
+| Porto Velho | Brasília | 4,4 | 4,9 | — | 4,7 |
+| Rolim de Moura | Cândido Portinari | 5,2 | 5,7 | — | 5,1 |
+| Vilhena | Marechal Rondon | 4,0 | 4,2 | 4,6 | 4,2 |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: o travessão indica índice não divulgado para a escola no ano, e não desempenho nulo. Em 2021, o índice não foi calculado para sete das treze unidades. A relação é a das escolas que integraram o programa no período, e não coincide inteiramente com a rede atual da Tabela 4: a unidade de Vilhena deixou o programa e a de Porto Velho incorporada mais recentemente ainda não dispõe de série.
+
+Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 90,8% do gasto próprio, conforme a Tabela 6. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
+
+A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 10 reúne seus resultados para as escolas do programa entre 2023 e 2025.
+
+**Tabela 10 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
+
+| Ano | Proficiência em Língua Portuguesa | Abaixo do básico em Língua Portuguesa | Proficiência em Matemática | Abaixo do básico em Matemática |
+|---|---|---|---|---|
+| 2023 | 268,2 | 23,7% | 265,9 | 40,1% |
+| 2024 | 278,2 | 16,8% | 263,9 | 44,0% |
+| 2025 | 269,9 | 22,3% | 265,8 | 40,5% |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: médias simples das doze escolas com resultado nos três anos, na escala do Sistema de Avaliação da Educação Básica. A décima terceira unidade da rede não foi avaliada em 2023.
+
+**Gráfico 9 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
+
+![Proficiência média em Língua Portuguesa e em Matemática nas escolas do Programa Escola do Novo Tempo em Rondônia, entre 2023 e 2025, na escala do Sistema de Avaliação da Educação Básica](../Dados%20pesquisa/graficos_pei/saero_proficiencia_2023_2025.png)
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO, de 11 de setembro de 2026.
+
+O que as duas áreas descrevem é um movimento sem acumulação. Em Língua Portuguesa há ganho expressivo em 2024, de dez pontos, e perda de oito no ano seguinte, de modo que o saldo do triênio é de menos de dois pontos. Em Matemática não há sequer esse movimento: a proficiência de 2025 é praticamente a de 2023. A proporção de estudantes abaixo do básico em Matemática permanece entre 40% e 44% nos três anos, ou seja, dois em cada cinco estudantes de um programa de jornada ampliada não alcançam o patamar mínimo na área.
+
+Não se localizou explicação oficial para a oscilação nas divulgações consultadas da Secretaria de Estado da Educação, que apresentam resultados agregados da rede, sem comentar a variação por escola ou por programa. Duas hipóteses de ordem técnica podem, porém, ser examinadas. A primeira é a troca da série avaliada. Nas edições de 2023 e de 2024, o sistema aferiu a 2ª série do ensino médio (Pontes, 2023; Santos, 2025), de modo que a alta de 2024 em Língua Portuguesa não decorre de mudança de série; para 2025, os dados fornecidos pela Secretaria não identificam a série avaliada.
+
+A segunda hipótese é a variação na participação. A proporção média de estudantes avaliados nas escolas do programa foi de 86% em 2023, 95% em 2024 e 89% em 2025, e o pico de Língua Portuguesa coincide com a edição de maior participação, e não com a de menor. A composição dos avaliados, portanto, não explica a alta.
+
+Resta um limite de desenho. Cada edição afere uma turma diferente de estudantes, de modo que a série compara grupos sucessivos, e não a trajetória dos mesmos jovens ao longo do programa. Três pontos em três turmas distintas não autorizam conclusão sobre o efeito da jornada ampliada. Autorizam apenas a constatação de que, no período, a política não produziu melhora acumulada e visível no indicador que a própria Secretaria elegeu para acompanhá-la.
+
+Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 11 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
+
+**Tabela 11 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
+
+| Área | Escolas do programa | Rede estadual | Escolas acima da média estadual | Abaixo do básico | Escolas que alcançam o padrão proficiente |
+|---|---|---|---|---|---|
+| Língua Portuguesa | 244,7 | 234 | 10 de 12 | 19,5% | nenhuma |
+| Matemática | 245,8 | 234 | 9 de 12 | 36,5% | nenhuma |
+
+Fonte: elaboração própria a partir da resposta da Gerência de Educação Integral da SEDUC/RO ao pedido de acesso à informação, de 11 de setembro de 2026.
+
+Nota: 639 estudantes previstos e 582 avaliados. O padrão de desempenho é o atribuído pela própria avaliação estadual a cada escola. Em Língua Portuguesa, as doze unidades são classificadas no padrão básico; em Matemática, dez no básico e duas abaixo do básico.
+
+O resultado é de dupla face, e convém reter as duas. As escolas do programa superam a média da rede estadual em ambas as áreas, e em dez das doze unidades no caso da leitura, o que não é pouco e não deve ser descartado. Ao mesmo tempo, nenhuma das doze alcança o padrão proficiente em nenhuma das áreas, e duas ficam abaixo do básico em Matemática, onde mais de um terço dos estudantes não atinge o patamar mínimo.
+
+As escolas de jornada ampliada apresentam, portanto, resultados superiores aos da rede comum, sem alcançarem o patamar que o modelo anuncia. Vale, contudo, a mesma cautela: a comparação com a média estadual não é um contrafactual. As escolas do programa não foram sorteadas, e as unidades selecionadas para a jornada ampliada podem diferir das demais em infraestrutura, composição do corpo docente e perfil socioeconômico do alunado, fatores que esta pesquisa não controla.
+Resta enunciar, com o cuidado devido, uma convergência que atravessa as duas etapas. No Ensino Médio, o recuo de 2025 coincide com o exercício em que o gasto específico caiu a R$ 6,75 milhões, o menor da série, e no Ensino Fundamental a única medição disponível encontra a política a meio caminho entre a rede comum e o padrão que ela promete. A coincidência é sugestiva e não pode ser mais do que isso. O percurso desta pesquisa não autoriza atribuir-lhe causalidade, pois não há grupo de comparação, a composição da rede mudou no período e fatores territoriais, demográficos e institucionais não foram controlados. O que se pode afirmar é mais estrito, e basta ao argumento: no período examinado, os índices que a própria lei estabeleceu como finalidade do programa não apresentaram elevação sustentada.
+
+Esse resultado é compatível com a leitura desenvolvida acima, ainda que não a demonstre. Um modelo que desloca para o estudante a responsabilidade pelo próprio percurso, sob a forma do Projeto de Vida e do protagonismo, e que o faz enquanto o Estado reduz o investimento que lhe é próprio, encontra dificuldade para sustentar o que promete em qualquer dos dois registros: no da formação humana, que a concepção adotada deixa de lado, e no do desempenho, que ela elege. O conjunto das evidências aponta, assim, para uma reconfiguração que não se compensa por ganhos de eficiência.
+Lida em seu conjunto, a mediação ideológica revela um padrão que atravessa as duas políticas. Tanto o Bolsa Família, ao expandir o gasto sob a forma da focalização condicionada, quanto o Programa de Educação Integral, ao prometer formação integral sob um desenho de mercado, operam no interior da mesma gramática neoliberal. Nenhuma das duas, em sua materialidade rondoniense, realiza plenamente o polo contra-hegemônico da sustentabilidade social, ainda que uma delas, a educação integral, carregue em sua concepção a possibilidade de fazê-lo. Resta articular as três mediações em uma síntese que permita responder à pergunta que abriu a investigação.
+
+## 6.5 A articulação das mediações
+
+Esta seção, a ser desenvolvida após a qualificação, articulará os resultados das três mediações em uma síntese dialética e retomará a hipótese formulada na introdução. Nela se examinará em que medida a política federal de transferência de renda, neoliberal na forma da focalização e redistributiva em seu efeito, permanece no plano da sustentabilidade de sobrevivência, e em que medida o Programa de Educação Integral, concebido como ideia contra-hegemônica e implementado sob um modelo de racionalidade mercantil, realiza ou deixa por realizar o potencial de sustentabilidade social efetiva que a hipótese lhe atribui. A síntese apoiar-se-á no confronto econômico da subseção 6.2.3 e nos arranjos institucionais e concepções examinados nas mediações política e ideológica.
+
+<!-- 6.5 depende de: (a) confronto econômico de 6.2.3; (b) discussão das mediações política e ideológica com o orientador (áudio de 07/09/2026); (c) critério dele para substituir o termo 'desenho'. -->
+<!-- GANCHOS de 6.2/6.3 já honrados em 6.3.1 e 6.3.2 (classificação de polo + distinção ideia/implementação do PEI). Em 6.4, retomar: BF = sobrevivência (neoliberal na forma, redistributivo no efeito); PEI-RO = ideia contra-hegemônica capturada pelo desenho neoliberal. -->

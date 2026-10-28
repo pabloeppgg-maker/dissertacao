@@ -6,6 +6,8 @@ BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de B
 
 BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Revista Marx e o Marxismo**, Niterói, v. 11, n. 21, p. 79-93, jul./dez. 2023.
 
+BRAGGIO, Ana Karine; SILVA, Rosangela da. O projeto de vida no Novo Ensino Médio. **Revista Ibero-Americana de Estudos em Educação**, Araraquara, v. 18, e023041, 2023.
+
 BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
 BRASIL. Decreto nº 9.396, de 30 de maio de 2018. Altera o Decreto nº 5.209, de 17 de setembro de 2004, e o Decreto nº 7.492, de 2 de junho de 2011, para reajustar valores referenciais de caracterização das situações de pobreza e de extrema pobreza e os de benefícios do Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 1 jun. 2018.
@@ -44,7 +46,11 @@ CRESWELL, John W. **Projeto de pesquisa**: métodos qualitativo, quantitativo e 
 
 CURY, Carlos Roberto Jamil. **Educação e contradição**: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
 
+DEMOGALSKI, Tiffany; SILVA, Monica Ribeiro da. O Instituto Ayrton Senna e a reforma do ensino médio: uma análise dos materiais produzidos para o Ensino Médio Integral de Tempo Integral (EMITI) em Santa Catarina. **Revista Exitus**, Santarém, v. 13, p. 1-22, e023045, 2023. DOI: 10.24065/2237-9460.2023v13n1ID2216.
+
 ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. **Lua Nova**, São Paulo, n. 24, p. 85-116, set. 1991.
+
+FERREIRA, João Roberto Resende. As metamorfoses da questão social: uma crônica do salário. **Educativa**, Goiânia, v. 10, n. 1, p. 141-144, jan./jun. 2007. Resenha da obra de: CASTEL, Robert. **As metamorfoses da questão social**: uma crônica do salário. Tradução de Iraci D. Poleti. Petrópolis: Vozes, 1998.
 
 FREITAS, Juarez. **Sustentabilidade**: direito ao futuro. 4. ed. Belo Horizonte: Fórum, 2019.
 
@@ -79,6 +85,8 @@ LASSWELL, Harold D. **Política**: quem ganha o quê, quando, como. Tradução d
 LIMA, Glaucilene Sebastiana Nogueira; COLARES, Maria Lília Imbiriba Sousa. Pedagogia histórico-crítica e educação integral: reflexões sobre a formação humana emancipatória. **Acta Scientiarum. Education**, Maringá, v. 45, e60501, 2023. DOI: 10.4025/actascieduc.v45i1.60501.
 
 LIMA, Luciana Leite; D'ASCENZI, Luciano. Implementação de políticas públicas: perspectivas analíticas. **Revista de Sociologia e Política**, Curitiba, v. 21, n. 48, p. 101-110, dez. 2013.
+
+LOPES, Alice Casimiro. Ensino médio: criando um projeto moral para gerenciar o futuro dos jovens. **Cadernos de Pesquisa**, São Paulo, v. 54, e11191, 2024.
 
 LOWI, Theodore J. Four systems of policy, politics, and choice. **Public Administration Review**, v. 32, n. 4, p. 298-310, 1972.
 
@@ -151,6 +159,8 @@ SCHULTZ, Theodore W. **O capital humano**: investimentos em educação e pesquis
 SEN, Amartya. **Desenvolvimento como liberdade**. São Paulo: Companhia das Letras, 1999.
 
 SILVA, Cintia Adélia da. **Trabalho e educação**: o sistema estadual de educação integral frente às mudanças do mundo do trabalho na Zona Franca de Manaus. 2023. Tese (Doutorado em Educação) — Universidade Federal do Amazonas, Manaus, 2023.
+
+SILVA, Fernando Xavier; JACOMINI, Marcia Aparecida. Relação público-privado na educação: produção acadêmica sobre o Instituto Ayrton Senna (2002-2015). **Revista Diálogo Educacional**, Curitiba, v. 18, n. 58, p. 922-948, jul./set. 2018. DOI: 10.7213/1981-416X.18.058.AO03.
 
 SOUZA, Celina. Políticas públicas: uma revisão da literatura. **Sociologias**, Porto Alegre, ano 8, n. 16, p. 20-45, jul./dez. 2006.
 
