@@ -46,6 +46,20 @@ Qualquer trecho escrito deve deixar explícito em qual desses três polos um aut
 /.claude/agents/ buscador-artigos
 ```
 
+## Versionamento (git e GitHub)
+
+- Repositório git (branch `main`) com cópia no GitHub, em repositório **privado**: https://github.com/pabloeppgg-maker/dissertacao (`origin`, desde 29/10/2026). Depois de cada alteração pedida, fazer commit e `git push`.
+- **Identidade dos commits:** `-c user.name="João Pablo Claudino Lima" -c user.email="pabloeppgg@gmail.com"` (não há `user.name` global neste PC). No PowerShell 5.1, passar a mensagem por arquivo (`-F`), porque aspas dentro de `-m` quebram o comando.
+- **Push a partir do Claude Code:** o terminal não é interativo e o Git Credential Manager recusa o login. Antes do push, rodar `Remove-Item Env:GIT_TERMINAL_PROMPT -ErrorAction SilentlyContinue; $env:GCM_INTERACTIVE="always"`.
+- **Não versionar:**
+  - os PDFs de `literatura/`;
+  - os CSVs de empenho de `Dados pesquisa/dados_empenho_seduc/`, que passam do limite de 100 MB do GitHub e foram tirados do histórico em 29/10/2026;
+  - os dados de remuneração de `Dados pesquisa/remuneracao_seduc/`, que têm nomes e salários de servidores;
+  - o áudio da qualificação.
+
+  Versiona-se o texto, os scripts e os `.docx` de conferência. O `.gitignore` tem as regras.
+- Qualquer arquivo novo acima de 100 MB é recusado pelo GitHub: deixar fora do git antes do commit, em vez de reescrever o histórico depois.
+
 ## Estilo de redação
 
 - **Travessões com parcimônia.** Evite o uso excessivo de travessões (—) como recurso de aposto ou ênfase. Não use travessões como muleta para encaixar orações intercaladas; prefira reescrever a frase, ou usar vírgulas, parênteses ou dois-pontos. Como regra prática, evite mais de um par de travessões por parágrafo e nunca empilhe incisos entre travessões numa mesma frase. Reserve o travessão para os casos em que ele é de fato a melhor pontuação.
