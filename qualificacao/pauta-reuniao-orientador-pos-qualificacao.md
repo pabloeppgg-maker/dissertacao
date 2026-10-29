@@ -17,6 +17,16 @@
   - contra a mesma base de pobreza, a transferência acompanha a carência (r = 0,97) e o tempo integral vai no sentido inverso, de forma fraca (r = −0,29, concentrada no ensino médio).
 - **SAERO:** sem explicação oficial para a oscilação; mesma série avaliada em 2023 e 2024; o texto agora diz que três turmas distintas não autorizam conclusão sobre efeito.
 - **Evidências de efeito da educação integral em RO:** não há estudo de efeito sobre renda, emprego ou pobreza. Fora do estado, os estudos medem proficiência, e parte deles é financiada pelos próprios institutos do modelo (ICE, Instituto Sonho Grande). Proposta: declarar a lacuna.
+- **Mediação ideológica ampliada (28/10/2026), ainda não vista pelo senhor (E26, com E5, E15, E18 e E25):** a Portaria SEDUC 1.861/2024 passou a ser lida como documento em que a ideologia se materializa. Os trechos novos estão no Cap. 6 e no `.docx` de conferência de 28/10.
+  - **6.3.2:** o professor é avaliado pela TGE, a tecnologia de gestão do ICE, e pode ser excluído por "não adaptação ao modelo" (Portaria, p. 13-14). A TGE remonta ao Ginásio Pernambucano e à "mensagem educativa de Norberto Odebrecht" (ICE, 2016 apud Musiau, 2025, p. 126).
+  - **6.4.1:** com Castel (via Ferreira, 2007), o Bolsa Família é lido como terreno ambíguo, e não só neoliberal.
+  - **6.4.2:** a Portaria define Projeto de Vida e Protagonismo, dá 240 aulas ao componente e avalia o estudante por "comportamentos observáveis". O léxico do modelo é rastreado até os cadernos do ICE (Musiau, 2025, p. 62) e até o Instituto Ayrton Senna. O consenso fica codificado em portaria, ancorado no Estado ampliado da seção 2.3. O trecho termina nos limites da análise: é a política prescrita, não a praticada.
+  - **Leituras indicadas pela banca incorporadas:** Lopes (2024), Braggio e Silva (2023), Demogalski e Silva (2023), Silva e Jacomini (2018) e a resenha de Castel por Ferreira (2007). As páginas foram conferidas nos PDFs, a revisão de texto foi aplicada e o verificador ABNT está sem erros (84 referências).
+  - **Ainda em aberto:**
+    - o livro de Castel, para trocar o *apud*;
+    - o Referencial Curricular de RO, para a educação financeira (E18);
+    - Gramsci no Cap. 2 (E5);
+    - as correlações de força em 6.3 (E25).
 - **Versionamento no GitHub (29/10/2026):** o projeto inteiro (texto, referências, scripts, base de empenhos e produto técnico) tem cópia num repositório privado, https://github.com/pabloeppgg-maker/dissertacao. O histórico mostra o que mudou no texto em resposta a cada apontamento da banca e vai servir de base para a carta-resposta. Os PDFs da literatura, os CSVs brutos de empenho e o áudio da arguição ficam fora.
 
 ## 2. Decisão central: reorientar o problema da pesquisa (15 min)
@@ -69,7 +79,7 @@ Hoje são dois. O examinador leu uma proposta de cinco, um para cada etapa do tr
 ## 5. Questões conceituais para validar (8 min)
 
 1. **Sustentabilidade social contra-hegemônica (E10, E11):** é categoria dialética ou construída pela pesquisa a partir do referencial? A banca aceita qualquer uma das duas, desde que o texto diga qual é e mostre a passagem de trabalho, necessidades humanas, emancipação e formação omnilateral para a categoria.
-2. **"Nem tudo é neoliberalismo" (E15, E25):** matizar a classificação do Bolsa Família (neoliberal, social-democrata, outro?). Leituras indicadas: Castel, *As metamorfoses da questão social*; Harvey, *O neoliberalismo*. O dado novo ajuda: a cobertura de toda a pobreza registrada aproxima o programa de um piso de bem-estar, sem romper a focalização.
+2. **"Nem tudo é neoliberalismo" (E15, E25):** matizar a classificação do Bolsa Família (neoliberal, social-democrata, outro?). Leituras indicadas: Castel, *As metamorfoses da questão social*; Harvey, *O neoliberalismo*. O dado novo ajuda: a cobertura de toda a pobreza registrada aproxima o programa de um piso de bem-estar, sem romper a focalização. Já há uma primeira redação em 6.4.1, com Castel via Ferreira (ver informe): o senhor concorda com a leitura do programa como "terreno ambíguo"?
 3. **Omnilateralidade (E29):** o examinador duvida da categoria, dada a divisão social do trabalho, e sugere a politecnia como mais próxima. Mantemos "formação omnilateral politécnica", como está na hipótese, com mais cuidado conceitual?
 4. **"Ordenamento" no Cap. 3 (E14):** na gravação não ficou claro o que o examinador quis dizer sobre a ordem do Estado de bem-estar no capítulo. O senhor entendeu?
 
