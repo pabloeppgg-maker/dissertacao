@@ -4,6 +4,8 @@ Controle das respostas aos comentários da banca. Fonte: `COMENTÁRIOS sobre dis
 
 Este arquivo serve de base para a carta-resposta à banca. Cada item registra o apontamento, a resposta e onde ela foi aplicada.
 
+**Versionamento:** desde 29/10/2026 o projeto tem cópia no GitHub, em repositório privado: https://github.com/pabloeppgg-maker/dissertacao. O histórico de commits mostra o que mudou no texto em resposta a cada apontamento. A versão de 28/10 (E5, E15, E18, E25, E26 e as leituras da seção F) está em `bddbc70`, e o `.docx` de conferência dela em `23294b5`. A gravação `.mp3` da qualificação não vai para o GitHub e fica só no disco; a transcrição e este arquivo estão versionados.
+
 **Status:** ✅ feito · 🔄 em andamento · ⏳ aguardando decisão · ⬜ a fazer
 
 ---
