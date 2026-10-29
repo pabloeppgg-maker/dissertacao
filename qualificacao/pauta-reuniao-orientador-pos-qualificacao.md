@@ -17,6 +17,7 @@
   - contra a mesma base de pobreza, a transferência acompanha a carência (r = 0,97) e o tempo integral vai no sentido inverso, de forma fraca (r = −0,29, concentrada no ensino médio).
 - **SAERO:** sem explicação oficial para a oscilação; mesma série avaliada em 2023 e 2024; o texto agora diz que três turmas distintas não autorizam conclusão sobre efeito.
 - **Evidências de efeito da educação integral em RO:** não há estudo de efeito sobre renda, emprego ou pobreza. Fora do estado, os estudos medem proficiência, e parte deles é financiada pelos próprios institutos do modelo (ICE, Instituto Sonho Grande). Proposta: declarar a lacuna.
+- **Versionamento no GitHub (29/10/2026):** o projeto inteiro (texto, referências, scripts, base de empenhos e produto técnico) tem cópia num repositório privado, https://github.com/pabloeppgg-maker/dissertacao. O histórico mostra o que mudou no texto em resposta a cada apontamento da banca e vai servir de base para a carta-resposta. Os PDFs da literatura, os CSVs brutos de empenho e o áudio da arguição ficam fora.
 
 ## 2. Decisão central: reorientar o problema da pesquisa (15 min)
 
@@ -75,12 +76,14 @@ Hoje são dois. O examinador leu uma proposta de cinco, um para cada etapa do tr
 ## 6. Decisões de forma e produto (4 min)
 
 1. **Capítulo em nova página (A2):** a banca disse que não precisa começar em página nova. A NBR 14724 e o modelo do PPGPP costumam pedir o contrário. Qual regra seguimos?
-2. **Produto técnico (D1):** ideia já acertada com o orientador. Levar a versão preliminar `produto-tecnico/relatorio-tecnico-gasto-educacao-integral.docx` (15 p.): relatório técnico à SEDUC/GEI com a metodologia de identificação e monitoramento do gasto com a educação em tempo integral, a base de dados dos empenhos e a regra de classificação. Enquadra-se no art. 42, § 1º, incisos II, X e XIII da Resolução CONSEA nº 732/2024. Decidir:
+2. **Produto técnico (D1):** ideia já acertada com o orientador. Levar a versão preliminar `scripts/produto-tecnico/relatorio-tecnico-gasto-educacao-integral.docx` (15 p., também no GitHub): relatório técnico à SEDUC/GEI com a metodologia de identificação e monitoramento do gasto com a educação em tempo integral, a base de dados dos empenhos e a regra de classificação. Enquadra-se no art. 42, § 1º, incisos II, X e XIII da Resolução CONSEA nº 732/2024. Decidir:
    - o produto vai como apêndice da dissertação ou como volume separado?
    - o orientador figura como coautor do produto ou só como orientador?
    - entrega à SEDUC/GEI antes ou depois da defesa?
    - o PPGPP tem norma complementar sobre o formato do produto (art. 6º, VII)?
    - as seis recomendações da seção 7 estão no tom certo para um documento dirigido à Secretaria?
+   - a ficha técnica diz "código disponível": publicamos a regra e a base num repositório aberto, separado da dissertação, para a SEDUC e os conselhos poderem replicar?
+3. **Acesso do orientador ao repositório:** o senhor quer acesso de leitura ao GitHub, para acompanhar as versões, ou seguimos com os `.docx` de conferência?
 
 ## 7. Encaminhamentos (3 min)
 
