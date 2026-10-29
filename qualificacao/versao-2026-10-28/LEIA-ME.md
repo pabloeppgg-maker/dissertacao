@@ -36,4 +36,13 @@ Base: `../proposta-bloco4-mediacao-ideologica.md` (fichamento com páginas confe
    - As páginas seguem a numeração impressa da tese.
 4. **Educação financeira e empreendedorismo (E18):** declarado como limite. Falta o Referencial Curricular de RO do Ensino Médio e os materiais de Projeto de Vida da rede.
 5. **Títulos completos:** o de Braggio e Silva foi confirmado pela lista de referências de Lopes (2024, p. 16), que dá o mesmo título e a mesma revista, volume e número do artigo. O de Demogalski e Silva foi conferido no PDF em 28/10: acrescentados o subtítulo, as p. 1-22 e o DOI. A ordem dos autores é Demogalski; Silva (o nome do arquivo, "Silva e Demogalski", está invertido). As p. 13, 15 e 20 citadas no texto também foram confirmadas.
-6. **Verificador ABNT e geração do .docx:** exigem Python, ausente neste computador.
+6. ~~**Verificador ABNT e geração do .docx:** exigem Python, ausente neste computador.~~ **Resolvido em 28/10.** Com o Python 3.12 instalado, o verificador saiu `OK` e foi gerado o `dissertacao_para_conferencia_2026-10-28.docx`. Os ajustes de ABNT (Ferreira sem o segundo negrito) foram feitos só no `REFERENCIAS.md` da raiz; o desta pasta é retrato do dia e não foi alterado.
+
+## Versionamento (GitHub)
+
+Desde 29/10/2026 o projeto está no repositório privado https://github.com/pabloeppgg-maker/dissertacao. Esta versão corresponde a dois commits:
+
+- `bddbc70`: a versão em si (esta pasta, o `06-resultados.md` e o `REFERENCIAS.md` levados à raiz, e os originais em `_raiz-anterior-2026-09-25/`);
+- `23294b5`: o `.docx` de conferência e os ajustes do verificador ABNT.
+
+Para comparar com o texto anterior à versão, basta o diff de `bddbc70` no GitHub ou `git show bddbc70 -- capitulos/06-resultados.md`.
