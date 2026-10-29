@@ -42,7 +42,7 @@ Este arquivo serve de base para a carta-resposta à banca. Cada item registra o 
 
 | # | Pág. | Apontamento | Proposta | Status |
 |---|---|---|---|---|
-| D1 | 92 | Qual é a ideia do produto que sairá da dissertação? | Acertado com o orientador: relatório técnico à SEDUC/GEI com metodologia de identificação e monitoramento do gasto com a educação em tempo integral + base de dados dos empenhos (Res. CONSEA 732/2024, art. 42, § 1º, II, X e XIII). Versão preliminar em `produto-tecnico/` (28/09), a discutir na reunião pós-qualificação | 🔄 |
+| D1 | 92 | Qual é a ideia do produto que sairá da dissertação? | Acertado com o orientador: relatório técnico à SEDUC/GEI com metodologia de identificação e monitoramento do gasto com a educação em tempo integral + base de dados dos empenhos (Res. CONSEA 732/2024, art. 42, § 1º, II, X e XIII). Versão preliminar em `scripts/produto-tecnico/` (28/09), a discutir na reunião pós-qualificação. Versionada no GitHub desde 29/10, com a base e o `regra_pei.py` | 🔄 |
 
 ## Comentários de apreço (sem ação)
 
