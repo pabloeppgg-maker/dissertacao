@@ -7,6 +7,10 @@
 # ** cobre também as subpastas (artigos citados/capN, artigos não citados).
 literatura/**/*.pdf
 
+# Extratos de empenho da SEDUC (CSVs de até 110 MB; o GitHub recusa arquivos acima de 100 MB).
+# Os arquivos continuam no disco, apenas fora do controle de versão.
+Dados pesquisa/dados_empenho_seduc/*.csv
+
 # Sistema
 Thumbs.db
 desktop.ini
