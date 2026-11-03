@@ -99,7 +99,7 @@ Hoje são dois. O examinador leu uma proposta de cinco, um para cada etapa do tr
 
 - **Comentários escritos do examinador (cerca de 16 páginas):** ele disse que vai enviar. Quem envia, e quando? Pela gravação, a proposta passaria pela avaliação "do mestre Henrique Amorim" (nome a confirmar).
 - **Leituras indicadas, sem acesso aberto, a providenciar:** Azevedo, *A educação como política pública*; Castel; Harvey; Behring e Boschetti.
-- **Tese citada na arguição:** provavelmente uma dissertação da Unisinos sobre a parceria SEDUC-RO/ICE na Escola do Novo Tempo (2017–2022). Confirmar com o examinador.
+- **Tese citada na arguição (E18):** identificada em 25/09. É a tese de doutorado em Educação de Musiau (Unisinos, 2025) sobre a parceria público-privada da Escola do Novo Tempo em Rondônia (2017–2022), já citada no Cap. 6 (6.3.2 e 6.4.2). No áudio, o examinador a descreveu como estudo de um programa de São Paulo; basta confirmar com ele que é essa.
 - **Cronograma até a defesa:** prazo de depósito e ordem de trabalho: problema e objetivos → Caps. 2 e 3 (conceitos) → Cap. 5 (quadro metodológico, E20) → Cap. 6 (mediações política e ideológica, E25 e E26) → Cap. 7.
 
 ---

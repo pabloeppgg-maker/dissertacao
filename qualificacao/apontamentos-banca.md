@@ -16,7 +16,7 @@ Este arquivo serve de base para a carta-resposta à banca. Cada item registra o 
 | 4. Hipótese | C2 e E16 |
 | 5. Questões conceituais | E10 e E11, E15 e E25 (validar o "terreno ambíguo" de 6.4.1), E29 e E14 |
 | 6. Forma e produto | A2, D1 (com a pergunta sobre publicar a regra e a base em repositório aberto) e o acesso do orientador ao GitHub |
-| 7. Encaminhamentos | comentários escritos do examinador, livros sem acesso aberto (seção F), tese citada (E18) e cronograma (E20, E25, E26) |
+| 7. Encaminhamentos | comentários escritos do examinador, livros sem acesso aberto (seção F), tese citada (E18, já identificada: Musiau, 2025) e cronograma (E20, E25, E26) |
 
 Depois da reunião, registrar aqui as decisões, item por item.
 
@@ -147,4 +147,4 @@ Na pasta `literatura/indicacoes-banca/` (acesso aberto, baixados em 25/09/2026):
 
 Livros sem acesso aberto (comprar ou buscar na biblioteca): Azevedo, *A educação como política pública* (E7); Castel, *As metamorfoses da questão social* (E15); Harvey, *O neoliberalismo: história e implicações* (E15); Behring e Boschetti, *Política social: fundamentos e história* (E9). Netto (2001), "Cinco notas a propósito da 'questão social'", *Temporalis* n. 3 (E9): procurar no site da ABEPSS.
 
-Em aberto: a tese sobre o programa de São Paulo (E18) e as teses recentes do Serviço Social do Rio sobre o Bolsa Família (E9).
+Em aberto: as teses recentes do Serviço Social do Rio sobre o Bolsa Família (E9). A tese indicada no E18, que o examinador descreveu como estudo de um programa de São Paulo, foi identificada em 25/09: é Musiau (2025), sobre a Escola do Novo Tempo em Rondônia, já citada no Cap. 6.
