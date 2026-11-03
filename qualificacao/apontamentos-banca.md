@@ -6,6 +6,20 @@ Este arquivo serve de base para a carta-resposta à banca. Cada item registra o 
 
 **Versionamento:** desde 29/10/2026 o projeto tem cópia no GitHub, em repositório privado: https://github.com/pabloeppgg-maker/dissertacao. O histórico de commits mostra o que mudou no texto em resposta a cada apontamento. A versão de 28/10 (E5, E15, E18, E25, E26 e as leituras da seção F) está em `bddbc70`, e o `.docx` de conferência dela em `23294b5`. A gravação `.mp3` da qualificação não vai para o GitHub e fica só no disco; a transcrição e este arquivo estão versionados.
 
+**Pauta da reunião com o orientador:** `pauta-reuniao-orientador-pos-qualificacao.md` e `.docx`, iguais desde 03/11/2026, com data ainda a definir. Os itens que dependem de decisão do orientador entram nela assim:
+
+| Seção da pauta | Itens |
+|---|---|
+| 1. Informe | A, B e C1, C3 e C4 (feitos). Também o andamento de E5, E15, E18, E25 e E26 (versão de 28/10, ainda não vista pelo orientador) e o GitHub |
+| 2. Reorientar o problema | E1, E2, E3 e E12 |
+| 3. Objetivos específicos | E4 |
+| 4. Hipótese | C2 e E16 |
+| 5. Questões conceituais | E10 e E11, E15 e E25 (validar o "terreno ambíguo" de 6.4.1), E29 e E14 |
+| 6. Forma e produto | A2, D1 (com a pergunta sobre publicar a regra e a base em repositório aberto) e o acesso do orientador ao GitHub |
+| 7. Encaminhamentos | comentários escritos do examinador, livros sem acesso aberto (seção F), tese citada (E18) e cronograma (E20, E25, E26) |
+
+Depois da reunião, registrar aqui as decisões, item por item.
+
 **Status:** ✅ feito · 🔄 em andamento · ⏳ aguardando decisão · ⬜ a fazer
 
 ---
