@@ -274,6 +274,15 @@ Apontamentos da banca acompanhados em `qualificacao/apontamentos-banca.md`. A pr
 - Gramsci no Cap. 2 (E5);
 - ~~verificador ABNT e geração do `.docx`~~ ✔ feitos em 28/10. Instalado Python 3.12 portátil neste PC (`%LOCALAPPDATA%\Programs\Python312`, com python-docx e pywin32). O verificador saiu `OK` depois de dois ajustes: a obra resenhada na entrada de Ferreira ficou sem negrito, e o verificador passou a ignorar intervalos de anos no título, como o "(2002-2015)" de Silva e Jacomini. **`.docx` de conferência: `dissertacao_para_conferencia_2026-10-28.docx`**, gerado por `paginar_sumario.py` (73 títulos e legendas paginados).
 
+**Pauta da reunião com o orientador** (`qualificacao/pauta-reuniao-orientador-pos-qualificacao.md` e `.docx`, data da reunião ainda a definir). Atualizada em 29/10 e 03/11/2026, e o `.md` e o `.docx` estão iguais.
+- **Informe (seção 1):** entraram a mediação ideológica de 28/10 (6.3.2, 6.4.1, 6.4.2, leituras da banca e pendências) e o GitHub.
+- **Seção 5, item 2:** passou a remeter à redação de 6.4.1 e pede que o orientador valide a leitura do Bolsa Família como "terreno ambíguo".
+- **Seção 6:**
+  - o produto técnico com o caminho `scripts/produto-tecnico/`;
+  - a pergunta sobre publicar a regra e a base num repositório aberto;
+  - o item 3, sobre dar ao orientador acesso de leitura ao GitHub.
+- **O `.docx` estava atrasado em relação ao `.md`:** no produto técnico ainda trazia as três opções anteriores a 28/09 (nota técnica, painel, relatório por município). Foi alinhado ao `.md`, e a redação antiga continua recuperável pelo git. Os trechos foram inseridos com python-docx sobre o próprio `.docx`, sem regerar, para manter a formatação; a conferência visual no Word deu 5 páginas.
+
 ## Referências — skill `referencias-abnt` (15/09/2026)
 
 Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos-nbr6023.md` com os modelos por tipo e o resumo da **Emenda 1:2025** lida do PDF do orientador + `scripts/conferir_referencias.py`). **Rodar o verificador antes de todo `.docx` de entrega**: `python .claude/skills/referencias-abnt/scripts/conferir_referencias.py` (ordem, homônimos, forma, cruzamento citação ↔ referência nos dois sentidos; sai `OK` hoje).
