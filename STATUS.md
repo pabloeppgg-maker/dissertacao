@@ -282,6 +282,7 @@ Apontamentos da banca acompanhados em `qualificacao/apontamentos-banca.md`. A pr
   - a pergunta sobre publicar a regra e a base num repositório aberto;
   - o item 3, sobre dar ao orientador acesso de leitura ao GitHub.
 - **O `.docx` estava atrasado em relação ao `.md`:** no produto técnico ainda trazia as três opções anteriores a 28/09 (nota técnica, painel, relatório por município). Foi alinhado ao `.md`, e a redação antiga continua recuperável pelo git. Os trechos foram inseridos com python-docx sobre o próprio `.docx`, sem regerar, para manter a formatação; a conferência visual no Word deu 5 páginas.
+- **Correção de 03/11 (E18):** a seção 7 da pauta tratava a tese citada na arguição como "provavelmente uma dissertação da Unisinos" a confirmar. Ela já tinha sido identificada em 25/09: é Musiau (2025), tese de doutorado sobre a Escola do Novo Tempo em Rondônia, já citada em 6.3.2 e 6.4.2. A pauta, no `.md` e no `.docx`, passou a dizer isso; resta só confirmar com o examinador, que no áudio a descreveu como estudo de São Paulo. Na seção F do `apontamentos-banca.md`, a tese saiu da lista de "em aberto".
 
 ## Referências — skill `referencias-abnt` (15/09/2026)
 
