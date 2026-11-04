@@ -284,6 +284,10 @@ Apontamentos da banca acompanhados em `qualificacao/apontamentos-banca.md`. A pr
 - **O `.docx` estava atrasado em relação ao `.md`:** no produto técnico ainda trazia as três opções anteriores a 28/09 (nota técnica, painel, relatório por município). Foi alinhado ao `.md`, e a redação antiga continua recuperável pelo git. Os trechos foram inseridos com python-docx sobre o próprio `.docx`, sem regerar, para manter a formatação; a conferência visual no Word deu 5 páginas.
 - **Correção de 03/11 (E18):** a seção 7 da pauta tratava a tese citada na arguição como "provavelmente uma dissertação da Unisinos" a confirmar. Ela já tinha sido identificada em 25/09: é Musiau (2025), tese de doutorado sobre a Escola do Novo Tempo em Rondônia, já citada em 6.3.2 e 6.4.2. A pauta, no `.md` e no `.docx`, passou a dizer isso; resta só confirmar com o examinador, que no áudio a descreveu como estudo de São Paulo. Na seção F do `apontamentos-banca.md`, a tese saiu da lista de "em aberto".
 
+## Versão com as sugestões da banca — `dissertação_sugestao_banca/` (04/11/2026)
+
+Versão separada para a reunião com o orientador, a pedido do autor, com título, problema, objetivos e hipótese reorientados e as demais sugestões da banca aplicáveis com as fontes disponíveis. **A raiz não mudou.** E1 a E4 continuam dependendo da decisão do orientador. Detalhes, itens não aplicados e pontos a discutir em `dissertação_sugestao_banca/LEIA-ME.md`. Word: `dissertacao_sugestao_banca_2026-11-04.docx` (117 p.); verificador ABNT `OK`.
+
 ## Referências — skill `referencias-abnt` (15/09/2026)
 
 Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos-nbr6023.md` com os modelos por tipo e o resumo da **Emenda 1:2025** lida do PDF do orientador + `scripts/conferir_referencias.py`). **Rodar o verificador antes de todo `.docx` de entrega**: `python .claude/skills/referencias-abnt/scripts/conferir_referencias.py` (ordem, homônimos, forma, cruzamento citação ↔ referência nos dois sentidos; sai `OK` hoje).
