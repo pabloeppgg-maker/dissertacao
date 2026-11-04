@@ -25,7 +25,7 @@ Versão de trabalho para a reunião com o orientador. **Não substitui a dissert
 | Inter-relação dialética; políticas não concorrentes (C2, E16) | Hipótese no Cap. 1, repetida nos Caps. 3, 4, 5, 6.5 e 7 |
 | Reprodução social, dominação de classe, necessidades humanas (E13) | 3.5, 6.5 e Cap. 7 |
 | Estatuto da categoria e passagem das categorias à sustentabilidade social (E10, E11) | Nova seção 3.5 |
-| Cuidado com a omnilateralidade; politecnia mais próxima (E29) | 3.5, hipótese e 4.2.4 |
+| Cuidado com a omnilateralidade; politecnia mais próxima (E29) | 3.5, hipótese e 4.2.5 |
 | Gramsci, aparelhos privados de hegemonia, relações de classe (E5, E6) | 2.3, com Borja (2023, p. 80-83) |
 | Mediação depois de Mascaro (E8) | 2.2, parágrafo logo após a citação |
 | Síntese do examinador sobre as duas políticas (E19) | 6.5 |
