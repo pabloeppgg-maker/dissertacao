@@ -295,6 +295,7 @@ Versão separada para a reunião com o orientador, a pedido do autor, com títul
 - **Evidências empíricas de Musiau (2025)** em 6.4.2, com o Quadro 4 e as páginas conferidas (catorze entrevistas em três escolas; Cadernos do ICE). Em 6.5, o indício da bolsa de permanência (p. 71-73).
 - Word: `dissertacao_sugestao_banca_2026-11-09.docx` (124 p.); verificador ABNT `OK`. Texto novo ainda sem validação do orientador; pontos de atenção no `LEIA-ME.md` da versão.
 - Ferramenta: PyMuPDF, pypdf e cryptography instalados no Python portátil (o PDF de Musiau é cifrado).
+- **Castel (tarde de 09/11):** conceitos fundamentados em 2.2 (propriedade social, sociedade salarial, filiação e desfiliação, supranumerários, bifurcação, sociedade salarial incompleta no Brasil), com Nardi (2003) e Ferreira (2007); aplicação ao Bolsa Família em 6.4.1. Nardi entrou nas referências (85). Word: `dissertacao_sugestao_banca_2026-11-09-castel.docx` (126 p.). Os dois PDFs "artigo_castel" em `literatura/indicacoes-banca/` são idênticos.
 
 ## Referências — skill `referencias-abnt` (15/09/2026)
 

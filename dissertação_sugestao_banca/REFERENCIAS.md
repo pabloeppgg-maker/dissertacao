@@ -120,6 +120,8 @@ MOURA, Dante Henrique; LIMA FILHO, Domingos Leite; SILVA, Mônica Ribeiro. Polit
 
 MUSIAU, Paulo Malicka. **Escola do Novo Tempo**: o ensino de período integral no estado de Rondônia, uma parceria público-privada (de 2017 a 2022). 2025. Tese (Doutorado em Educação) — Universidade do Vale do Rio dos Sinos (Unisinos), São Leopoldo, 2025.
 
+NARDI, Henrique Caetano. A propriedade social como suporte da existência: a crise do individualismo moderno e os modos de subjetivação contemporâneos. **Psicologia & Sociedade**, v. 15, n. 1, p. 37-56, jan./jun. 2003.
+
 NETTO, José Paulo. **Introdução ao estudo do método de Marx**. São Paulo: Expressão Popular, 2011.
 
 NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para além da formação politécnica. **Revista Brasileira de Educação**, Rio de Janeiro, v. 12, n. 34, p. 137-151, jan./abr. 2007.

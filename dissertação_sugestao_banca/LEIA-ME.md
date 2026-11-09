@@ -2,7 +2,13 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-09.docx` (124 páginas). O verificador ABNT saiu `OK`, com 84 referências. Nenhuma entrada nova foi necessária. A versão de 04/11 (`..._2026-11-04.docx`, 117 páginas) fica guardada para comparação.
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-09-castel.docx` (126 páginas), que traz também a fundamentação de Castel (abaixo). Ele saiu com o sufixo `-castel` porque o `..._2026-11-09.docx` estava aberto no Word e não pôde ser sobrescrito; este último fica como a versão de antes de Castel. O verificador ABNT saiu `OK`, com 85 referências.
+
+## Castel (09/11/2026, tarde)
+
+A pedido, os conceitos principais de Castel passaram a ter fundamentação teórica em **2.2**, em seis parágrafos e uma citação longa: questão social e "o social" como regulação não mercantil; propriedade social e o indivíduo "negativo"; sociedade salarial e filiação; integrados, vulneráveis e desfiliados; nova questão social, re-mercadorização e supranumerários; a bifurcação; a sociedade salarial incompleta no Brasil e o "pacote mínimo de direitos direcionado aos pobres". O último parágrafo situa Castel no polo do bem-estar, com a crítica de Bacqué e Sintomer (perspectiva durkheimiana, "dominação digna"). Em **6.4.1**, um parágrafo novo lê o Bolsa Família com esses conceitos: ele não é propriedade social em sentido estrito, e Castel alertava para a "pseudo-integração pela dependência".
+
+Fontes: **Nardi (2003)**, *Psicologia & Sociedade*, v. 15, n. 1, p. 37-56 (entrada nova nas referências), e a resenha de **Ferreira (2007)**, que já era usada. Páginas conferidas nos PDFs. Os dois arquivos salvos como "artigos sobre Castel" (`literatura/indicacoes-banca/artigo_castel.pdf` e `artigo_castel2.pdf`) são **o mesmo PDF** (Nardi); se havia um segundo artigo, ele não chegou à pasta. Corrigidos também dois títulos que saíam com asteriscos no Word (o gerador não converte itálico com `*`). A versão de 04/11 (`..._2026-11-04.docx`, 117 páginas) fica guardada para comparação.
 
 ## Alterações de 09/11/2026
 
