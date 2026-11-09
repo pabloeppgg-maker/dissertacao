@@ -288,6 +288,14 @@ Apontamentos da banca acompanhados em `qualificacao/apontamentos-banca.md`. A pr
 
 Versão separada para a reunião com o orientador, a pedido do autor, com título, problema, objetivos e hipótese reorientados e as demais sugestões da banca aplicáveis com as fontes disponíveis. **A raiz não mudou.** E1 a E4 continuam dependendo da decisão do orientador. Detalhes, itens não aplicados e pontos a discutir em `dissertação_sugestao_banca/LEIA-ME.md`. Word: `dissertacao_sugestao_banca_2026-11-04.docx` (117 p.); verificador ABNT `OK`.
 
+**09/11/2026, na mesma versão (a raiz continua sem mudança):**
+- **Cap. 7 redigido**: resposta ao problema (7.1), objetivo geral e os cinco específicos um a um (7.2), hipótese (7.3), limites e agenda (7.4) e produto técnico (7.5).
+- **Quadro 3 (Lowi)** no fim de 6.3.2, com as duas políticas lado a lado; Lowi (1972, p. 299-300) e Souza (2006, p. 28) conferidos nos PDFs.
+- **Suprimidos** a Tabela 3 (Porto Velho, cinco e dez maiores) e o Gráfico 4 (dez maiores) de 6.2.1, criticados na banca (B2, E23). Tabelas 4-12 → 3-11 e Gráficos 5-9 → 4-8.
+- **Evidências empíricas de Musiau (2025)** em 6.4.2, com o Quadro 4 e as páginas conferidas (catorze entrevistas em três escolas; Cadernos do ICE). Em 6.5, o indício da bolsa de permanência (p. 71-73).
+- Word: `dissertacao_sugestao_banca_2026-11-09.docx` (124 p.); verificador ABNT `OK`. Texto novo ainda sem validação do orientador; pontos de atenção no `LEIA-ME.md` da versão.
+- Ferramenta: PyMuPDF, pypdf e cryptography instalados no Python portátil (o PDF de Musiau é cifrado).
+
 ## Referências — skill `referencias-abnt` (15/09/2026)
 
 Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos-nbr6023.md` com os modelos por tipo e o resumo da **Emenda 1:2025** lida do PDF do orientador + `scripts/conferir_referencias.py`). **Rodar o verificador antes de todo `.docx` de entrega**: `python .claude/skills/referencias-abnt/scripts/conferir_referencias.py` (ordem, homônimos, forma, cruzamento citação ↔ referência nos dois sentidos; sai `OK` hoje).

@@ -2,7 +2,21 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-04.docx` (117 páginas). O verificador ABNT saiu `OK`, com 84 referências. Nenhuma entrada nova foi necessária.
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-09.docx` (124 páginas). O verificador ABNT saiu `OK`, com 84 referências. Nenhuma entrada nova foi necessária. A versão de 04/11 (`..._2026-11-04.docx`, 117 páginas) fica guardada para comparação.
+
+## Alterações de 09/11/2026
+
+| Pedido | O que mudou | Onde |
+|---|---|---|
+| Conclusão com resposta à pergunta e aos objetivos | Cap. 7 redigido: 7.1 resposta ao problema; 7.2 objetivo geral e os cinco específicos, um a um; 7.3 a hipótese (confirmada, complexificada e sem teste, por parte); 7.4 limites e agenda; 7.5 produto técnico | Cap. 7 |
+| Quadro de Lowi das duas políticas | Novo **Quadro 3**: probabilidade e ponto de aplicação da coerção, tipo predominante, exemplos de Lowi, arena, como a arena aparece em Rondônia e o que a tipologia não alcança. Páginas conferidas: Lowi (1972, p. 299-300) e Souza (2006, p. 28) | Fim de 6.3.2 |
+| Banca criticou os gráficos do BF com a capital e os cinco maiores | Suprimidos a Tabela 3 (Porto Velho, cinco e dez maiores), o Gráfico 4 (dez maiores) e os nove parágrafos que os comentavam. Retirada também uma linha solta de instrução que tinha ficado no texto. A série dos 52 municípios continua no Apêndice A, agora citada junto do gráfico de dispersão | 6.2.1; Quadro 2 do Cap. 5 |
+| Evidências empíricas de Musiau sobre a apropriação neoliberal | Seis parágrafos e o novo **Quadro 4** (dez dimensões, com a página de cada evidência): origem da adesão, divisão de papéis, formação, supervisão do ICE, gestão por metas, avaliação semanal, protagonismo seletivo, concepção de formação, trabalho docente, tempo e espaço. Citação longa do Professor E. Também a contraprova (docentes que defendem o modelo e "táticas" de não cumprimento) e o alcance (Ensino Médio, 2017-2022) | 6.4.2 |
+| (decorrência) | 6.5 ganhou um indício para a hipótese da inter-relação: ao menos quatro entrevistados de Musiau defendem uma bolsa de permanência para o estudante de baixa renda (p. 71-73) | 6.5 e 7.3 |
+
+**Renumeração.** Tabelas 4 a 12 passaram a 3 a 11 (a do Apêndice A é agora a Tabela 11) e Gráficos 5 a 9 passaram a 4 a 8, também nas remissões do texto e do Quadro 2. Os Quadros 3 e 4 são novos.
+
+**A validar com o orientador.** O Cap. 7 e os blocos novos de 6.3.2 e 6.4.2 foram escritos sem a etapa de validar antes a estrutura. Pontos de atenção: (1) o Cap. 7 calcula uma razão de cerca de 160 vezes entre o valor transferido pelo BF e o gasto específico da educação integral em 2025, que a 6.2.3 ainda vai formalizar; (2) a tese de Musiau usa Certeau, Ball e Laval, e o texto declara que aproveita só os achados empíricos; (3) as falas dos entrevistados são citadas como "(Professor E apud Musiau, 2025, p. 127)".
 
 ## Antes e depois
 
@@ -33,7 +47,7 @@ Versão de trabalho para a reunião com o orientador. **Não substitui a dissert
 | Capítulo não começa em página nova (A2) | Gerador do Word; só Referências e Apêndices abrem página |
 | Qual é o produto técnico (D1) | Cap. 7 |
 
-A seção **6.5 agora tem uma primeira redação**, que antes era só a indicação de conteúdo. Ela usa apenas dados que já estão no Cap. 6 e depende da 6.2.3, ainda não escrita. O Cap. 7 continua como indicação de conteúdo, reescrita pelo novo problema.
+A seção **6.5 agora tem uma primeira redação**, que antes era só a indicação de conteúdo. Ela usa apenas dados que já estão no Cap. 6 e depende da 6.2.3, ainda não escrita. O Cap. 7 ganhou redação completa em 09/11 (ver acima).
 
 Páginas conferidas nos PDFs para o texto novo: Borja (2023, p. 80-83) e Saviani (2007, p. 154, 155, 161 e 164). As demais citações do texto novo repetem páginas já conferidas.
 

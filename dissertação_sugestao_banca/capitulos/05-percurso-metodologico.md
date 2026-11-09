@@ -48,18 +48,18 @@ O Quadro 2 sintetiza a passagem das três mediações às dimensões em que elas
 
 | Mediação | Dimensão observável | Transferência de renda federal | Educação integral estadual | Onde se analisa | Situação |
 |---|---|---|---|---|---|
-| Econômica | Volume e trajetória dos recursos | Valor real transferido, 2019–2025 (Brasil, 2026b) | Gasto específico e repasse ordinário às escolas (Rondônia, 2026a) | 6.2.1 e 6.2.2 (Tabelas 1 e 5) | Disponível |
+| Econômica | Volume e trajetória dos recursos | Valor real transferido, 2019–2025 (Brasil, 2026b) | Gasto específico e repasse ordinário às escolas (Rondônia, 2026a) | 6.2.1 e 6.2.2 (Tabelas 1 e 4) | Disponível |
 | Econômica | Intensidade por atendido | Valor médio real por família (Brasil, 2026b) | Gasto por estudante das escolas do programa (Rondônia, 2026a; INEP, 2026) | 6.2.1 (Gráfico 2) e 6.2.2 | Parcial: gasto por estudante a levantar |
-| Econômica | Origem e estabilidade do financiamento | Financiamento federal contínuo, com a lacuna do período do Auxílio Emergencial, de 2020 a 2021 | Participação das fontes federal e estadual no gasto próprio (Rondônia, 2018; Brasil, 2021c) | 6.2.1 e 6.2.2 (Tabela 6) | Disponível |
-| Econômica | Peso no orçamento do órgão responsável | Não se aplica | Participação do gasto específico no total empenhado pela SEDUC | 6.2.2 (Gráfico 7) | Disponível |
-| Econômica | Distribuição territorial e carência | Concentração municipal e cobertura da pobreza registrada no Cadastro Único (Brasil, 2026a) | Oferta de tempo integral por município (INEP, 2026) | 6.2.1 (Tabelas 2 e 3; Gráficos 4 e 5) | Disponível |
+| Econômica | Origem e estabilidade do financiamento | Financiamento federal contínuo, com a lacuna do período do Auxílio Emergencial, de 2020 a 2021 | Participação das fontes federal e estadual no gasto próprio (Rondônia, 2018; Brasil, 2021c) | 6.2.1 e 6.2.2 (Tabela 5) | Disponível |
+| Econômica | Peso no orçamento do órgão responsável | Não se aplica | Participação do gasto específico no total empenhado pela SEDUC | 6.2.2 (Gráfico 6) | Disponível |
+| Econômica | Distribuição territorial e carência | Cobertura da pobreza registrada no Cadastro Único, por município (Brasil, 2026a) | Oferta de tempo integral por município (INEP, 2026) | 6.2.1 (Tabela 2; Gráfico 4) | Disponível |
 | Política | Desenho e regras de acesso | Elegibilidade, condicionalidades e regra de proteção (Brasil, 2023; 2024) | Critérios de adesão das escolas, jornada e matriz curricular (Rondônia, 2023; 2024) | 6.3.1 e 6.3.2 | Disponível |
 | Política | Atores, gestão e correlação de forças | Relação entre União e municípios; Cadastro Único como instrumento de focalização | SEDUC e Coordenadorias Regionais; parceria com o ICE e o Instituto Sonho Grande (Musiau, 2025) | 6.3.1 e 6.3.2 | Parcial: relações de força a aprofundar |
-| Política | Implemen­tação e trabalho docente | Famílias atendidas diante da pobreza registrada | Escolas e municípios da rede; gratificação e jornada docente | 6.2.1 (Tabela 2) e 6.2.2 (Tabela 4) | Parcial: folha da gratificação solicitada à SEGEP |
+| Política | Implemen­tação e trabalho docente | Famílias atendidas diante da pobreza registrada | Escolas e municípios da rede; gratificação e jornada docente | 6.2.1 (Tabela 2) e 6.2.2 (Tabela 3) | Parcial: folha da gratificação solicitada à SEGEP |
 | Ideológica | Concepções de pobreza, de Estado e de direitos | Objetivos e critérios da Lei nº 14.601/2023 | Finalidades da Lei Complementar nº 1.214/2023 e do modelo Escola da Escolha | 6.4.1 e 6.4.2 | Disponível |
 | Ideológica | Concepção de formação | Não se aplica | Projeto de Vida, protagonismo e educação financeira no currículo e nos materiais de formação | 6.4.2 | Parcial: trechos curriculares a levantar |
 | Condições e resultados | Condições de vida | Somente a renda declarada no Cadastro Único | Não se aplica | 6.2.1 | Limite das fontes |
-| Condições e resultados | Acesso, permanência e desempenho | Não se aplica | IDEB e SAERO das escolas do programa (Rondônia, 2026b; Pontes, 2023; Santos, 2025); rendimento escolar (INEP, 2026) | 6.4.2 (Tabelas 9 a 11) | Parcial: rendimento a levantar |
+| Condições e resultados | Acesso, permanência e desempenho | Não se aplica | IDEB e SAERO das escolas do programa (Rondônia, 2026b; Pontes, 2023; Santos, 2025); rendimento escolar (INEP, 2026) | 6.4.2 (Tabelas 8 a 10) | Parcial: rendimento a levantar |
 
 Fonte: elaboração própria.
 
