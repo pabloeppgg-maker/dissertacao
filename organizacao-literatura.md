@@ -173,3 +173,17 @@ Critério: casamento das citações (sobrenome+ano) dos capítulos escritos com 
 - s.d. - Políticas Públicas e Desenvolvimento em Rondônia desafios de uma agenda de pesquisa.pdf
 - transferir (3).pdf
 - transferir (4).pdf
+
+## Inclusões de 11/11/2026 (versão `dissertação_sugestao_banca/`)
+
+Mesmo critério: cada PDF citado vai para a subpasta de cada capítulo que o cita, renomeado no padrão `Autor - Ano - Título.pdf`. Os originais foram apagados depois de conferido o hash das cópias.
+
+| Arquivo | Origem | Citado em | Subpastas |
+|---|---|---|---|
+| Nardi - 2003 - A propriedade social como suporte da existencia.pdf | `indicacoes-banca/artigo_castel.pdf` (o `artigo_castel2.pdf` era cópia idêntica e foi apagado) | 2.2 e 6.4.1 | cap2, cap6 |
+| Ferreira - 2007 - As metamorfoses da questao social (resenha de Castel).pdf | `indicacoes-banca/seer,+180-614-1-CE.pdf` | 2.2 e 6.4.1 | cap2, cap6 |
+| Maciel - 2014 - Trabalho e vulnerabilidade a questao social na obra de Robert Castel.pdf (Fabrício Maciel) | `indicacoes-banca/mpessanha,+VERTICES+v16+n2_Artigo07 (1).pdf` | 2.2 e 6.4.1 | cap2, cap6 |
+| Rondonia - 2021 - Referencial curricular para o ensino medio de Rondonia.pdf | `literatura/referencial_curricular_ro.pdf` | 5.3.1, Quadro 2 e 6.4.2 | cap5, cap6 |
+| Rondonia - 2022 - Portaria SEDUC 3037 matrizes curriculares do Novo Ensino Medio.pdf | `literatura/PORTARIA-N.-3037-2022-...pdf` | 5.3.1, Quadro 2 e 6.4.2 | cap5, cap6 |
+
+Paginação: no Referencial, a página impressa é a do PDF menos 1; na Portaria nº 3.037, vale a página do PDF (rodapé SEI "Page n of 20"; o Anexo II, matriz do tempo integral, é a p. 22).

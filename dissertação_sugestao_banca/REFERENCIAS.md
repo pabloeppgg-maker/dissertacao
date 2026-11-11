@@ -98,6 +98,8 @@ MACIEL, Antônio Carlos. **O método histórico-crítico de produção acadêmic
 
 MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. **Revista de Estudos Interdisciplinares**, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
 
+MACIEL, Fabrício. Trabalho e vulnerabilidade: a questão social na obra de Robert Castel. **Vértices**, Campos dos Goytacazes, v. 16, n. 2, p. 113-128, maio/ago. 2014. DOI: 10.5935/1809-2667.20140021.
+
 MANACORDA, Mario Alighiero. **Marx e a pedagogia moderna**. 2. ed. Campinas: Alínea, 2007.
 
 MARTINS, Marcos Francisco. Gramsci, educação e escola unitária. **Educação e Pesquisa**, São Paulo, v. 47, e226099, 2021. DOI: 10.1590/S1678-4634202147226099.
@@ -139,6 +141,10 @@ PONTES, Emanuelle. Aplicação do Sistema de Avaliação Educacional de Rondôni
 RONDÔNIA. Lei Complementar nº 940, de 10 de abril de 2017. Institui o Programa Escola do Novo Tempo no âmbito do Estado de Rondônia. **Diário Oficial do Estado de Rondônia**, Porto Velho, 10 abr. 2017.
 
 RONDÔNIA. **Lei nº 4.337, de 24 de julho de 2018**. Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2019. Porto Velho: Casa Civil, 2018. Documento SEI nº 2399646, processo nº 0005.235331/2018-56.
+
+RONDÔNIA. Secretaria de Estado da Educação. **Referencial curricular para o ensino médio de Rondônia**. Porto Velho: SEDUC, 2021.
+
+RONDÔNIA. Secretaria de Estado da Educação. **Portaria nº 3.037, de 31 de março de 2022**. Implanta as matrizes curriculares unificadas do Novo Ensino Médio nas escolas da rede pública estadual de ensino e orienta o desenvolvimento do currículo nas diferentes modalidades de ensino e formas de oferta dessa etapa. Porto Velho: SEDUC, 2022.
 
 RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. **Diário Oficial do Estado de Rondônia**, Porto Velho, 21 dez. 2023.
 

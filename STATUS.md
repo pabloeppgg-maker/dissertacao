@@ -296,6 +296,7 @@ Versão separada para a reunião com o orientador, a pedido do autor, com títul
 - Word: `dissertacao_sugestao_banca_2026-11-09.docx` (124 p.); verificador ABNT `OK`. Texto novo ainda sem validação do orientador; pontos de atenção no `LEIA-ME.md` da versão.
 - Ferramenta: PyMuPDF, pypdf e cryptography instalados no Python portátil (o PDF de Musiau é cifrado).
 - **Castel (tarde de 09/11):** conceitos fundamentados em 2.2 (propriedade social, sociedade salarial, filiação e desfiliação, supranumerários, bifurcação, sociedade salarial incompleta no Brasil), com Nardi (2003) e Ferreira (2007); aplicação ao Bolsa Família em 6.4.1. Nardi entrou nas referências (85). Word: `dissertacao_sugestao_banca_2026-11-09-castel.docx` (126 p.). Os dois PDFs "artigo_castel" em `literatura/indicacoes-banca/` são idênticos.
+- **11/11/2026, E18 e E26:** Portaria SEDUC nº 3.037/2022 e Referencial Curricular do EM de RO (2021) em 6.4.2. Empreendedorismo como eixo, educação financeira no Pós-Médio e Avaliação Semanal (240 aulas) na matriz do tempo integral; nenhum dos documentos cita o ICE. **Fabrício Maciel (2014)** em 2.2 e 6.4.1. PDFs movidos para `artigos citados/` (caps. 2, 5 e 6), registrados em `organizacao-literatura.md`. Word `dissertacao_sugestao_banca_2026-11-11.docx` (130 p.); ABNT `OK`, 88 referências.
 
 ## Referências — skill `referencias-abnt` (15/09/2026)
 

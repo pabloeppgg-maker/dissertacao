@@ -2,7 +2,25 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-09-castel.docx` (126 páginas), que traz também a fundamentação de Castel (abaixo). Ele saiu com o sufixo `-castel` porque o `..._2026-11-09.docx` estava aberto no Word e não pôde ser sobrescrito; este último fica como a versão de antes de Castel. O verificador ABNT saiu `OK`, com 85 referências.
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-11.docx` (130 páginas; verificador ABNT `OK`, 88 referências), com as alterações de 11/11 descritas logo abaixo. A versão anterior é a `..._2026-11-09-castel.docx` (126 páginas).
+
+## Alterações de 11/11/2026: currículo estadual (E18, E26) e Fabrício Maciel
+
+- **6.4.2, sete parágrafos novos** com a Portaria SEDUC nº 3.037/2022 (matrizes do Novo Ensino Médio) e o Referencial Curricular para o Ensino Médio de Rondônia (2021):
+  - o **empreendedorismo** é eixo dos itinerários (Portaria, p. 7 e 9);
+  - o Projeto de Vida deve formar "uma postura empreendedora, ética e responsável para transitar no mundo do trabalho" (Portaria, p. 13; Referencial, p. 35);
+  - a **educação financeira** aparece no Pós-Médio (Portaria, p. 16) e, no Referencial, só como tema transversal e em exemplos de consumo doméstico (p. 243 e 620);
+  - a matriz do **tempo integral** (Portaria, p. 22) institui a **Avaliação Semanal** com 240 aulas, o dobro de Sociologia, Filosofia ou História, e confirma pela norma o que os professores de Musiau relatam;
+  - os documentos **não citam o ICE**: o texto conclui convergência de vocabulário, não autoria privada.
+- A ressalva de que o currículo "não foi examinado" saiu de 6.4.2; ficam pendentes só os materiais didáticos de Projeto de Vida (também em 5.3.1, no Quadro 2 e em 7.4). O Cap. 7 (7.2) ganhou uma frase com esses achados.
+- **Fabrício Maciel (2014)**, *Vértices*, v. 16, n. 2:
+  - em 2.2: zona de vulnerabilidade, a nova questão social como questionamento da função integradora do trabalho, individualismo negativo, Castel como "definidor do Welfare" e um parágrafo com a crítica a partir da periferia (fomentar a "agregação");
+  - em 6.4.1: a ajuda social que "legitima a meritocracia", lida junto às condicionalidades.
+- **Arquivos**: os cinco PDFs foram para `literatura/artigos citados/` nas subpastas dos capítulos que os citam (ver `organizacao-literatura.md`).
+
+## Versões anteriores
+
+A `..._2026-11-09-castel.docx` (126 páginas) traz também a fundamentação de Castel (abaixo). Ele saiu com o sufixo `-castel` porque o `..._2026-11-09.docx` estava aberto no Word e não pôde ser sobrescrito; este último fica como a versão de antes de Castel. O verificador ABNT saiu `OK`, com 85 referências.
 
 ## Castel (09/11/2026, tarde)
 
