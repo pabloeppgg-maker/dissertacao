@@ -187,3 +187,13 @@ Mesmo critério: cada PDF citado vai para a subpasta de cada capítulo que o cit
 | Rondonia - 2022 - Portaria SEDUC 3037 matrizes curriculares do Novo Ensino Medio.pdf | `literatura/PORTARIA-N.-3037-2022-...pdf` | 5.3.1, Quadro 2 e 6.4.2 | cap5, cap6 |
 
 Paginação: no Referencial, a página impressa é a do PDF menos 1; na Portaria nº 3.037, vale a página do PDF (rodapé SEI "Page n of 20"; o Anexo II, matriz do tempo integral, é a p. 22).
+
+## Inclusões de 18/11/2026 (versão `dissertação_sugestao_banca/`): Castel pelos artigos
+
+O autor não teve acesso ao livro *As metamorfoses da questão social*; Castel é citado pelos artigos que o reconstroem. Os três PDFs vieram do pacote do Academia.edu em `Downloads/` (extraído em `Downloads/castel_academia/`), copiados com o padrão `Autor - Ano - Título.pdf`. Ficaram fora: o PDF digitalizado de 52 páginas `807783732-CASTEL-...pdf` (trecho do livro, sem texto) e a resenha de 4 páginas do mesmo pacote (imagem sem texto).
+
+| Arquivo | Citado em | Subpastas | Paginação |
+|---|---|---|---|
+| Brandao - 2002 - Conceitos e coisas Robert Castel a desfiliacao e a pobreza urbana.pdf | 2.2 e 6.4.1 | cap2, cap6 | PDF p. 1 = p. 141 (*Emancipação*, v. 2, n. 1) |
+| Diogenes - 2012 - Coesao social em Robert Castel.pdf | 2.2 | cap2 | PDF p. 1 = p. 11 (*Sociedade em Debate*, v. 18, n. 2); usa a 5ª ed. do livro (Vozes, 2005) |
+| Maciel - 2019 - Exclusao ou desfiliacao social Robert Castel.pdf (Fabrício Maciel) | 2.2 e 6.4.1 | cap2, cap6 | PDF p. 1 = p. 94 (*Terceiro Milênio*, v. 12, n. 1) |

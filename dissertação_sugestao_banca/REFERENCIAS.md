@@ -8,6 +8,8 @@ BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Rev
 
 BRAGGIO, Ana Karine; SILVA, Rosangela da. O projeto de vida no Novo Ensino Médio. **Revista Ibero-Americana de Estudos em Educação**, Araraquara, v. 18, e023041, 2023.
 
+BRANDÃO, André Augusto. Conceitos e coisas: Robert Castel, a "desfiliação" e a pobreza urbana no Brasil. **Emancipação**, Ponta Grossa, v. 2, n. 1, p. 141-157, 2002.
+
 BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
 BRASIL. Decreto nº 9.396, de 30 de maio de 2018. Altera o Decreto nº 5.209, de 17 de setembro de 2004, e o Decreto nº 7.492, de 2 de junho de 2011, para reajustar valores referenciais de caracterização das situações de pobreza e de extrema pobreza e os de benefícios do Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 1 jun. 2018.
@@ -47,6 +49,8 @@ CRESWELL, John W. **Projeto de pesquisa**: métodos qualitativo, quantitativo e 
 CURY, Carlos Roberto Jamil. **Educação e contradição**: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
 
 DEMOGALSKI, Tiffany; SILVA, Monica Ribeiro da. O Instituto Ayrton Senna e a reforma do ensino médio: uma análise dos materiais produzidos para o Ensino Médio Integral de Tempo Integral (EMITI) em Santa Catarina. **Revista Exitus**, Santarém, v. 13, p. 1-22, e023045, 2023. DOI: 10.24065/2237-9460.2023v13n1ID2216.
+
+DIÓGENES, Elione Maria Nogueira. Coesão social em Robert Castel: implicações no enfrentamento da questão social. **Sociedade em Debate**, Pelotas, v. 18, n. 2, p. 11-25, jul./dez. 2012.
 
 ESPING-ANDERSEN, Gøsta. As três economias políticas do welfare state. **Lua Nova**, São Paulo, n. 24, p. 85-116, set. 1991.
 
@@ -99,6 +103,8 @@ MACIEL, Antônio Carlos. **O método histórico-crítico de produção acadêmic
 MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. **Revista de Estudos Interdisciplinares**, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
 
 MACIEL, Fabrício. Trabalho e vulnerabilidade: a questão social na obra de Robert Castel. **Vértices**, Campos dos Goytacazes, v. 16, n. 2, p. 113-128, maio/ago. 2014. DOI: 10.5935/1809-2667.20140021.
+
+MACIEL, Fabrício. Exclusão ou desfiliação social? Robert Castel e uma sociologia política para a periferia do capitalismo. **Terceiro Milênio**: revista crítica de sociologia e política, Campos dos Goytacazes, v. 12, n. 1, p. 94-108, jan./jun. 2019.
 
 MANACORDA, Mario Alighiero. **Marx e a pedagogia moderna**. 2. ed. Campinas: Alínea, 2007.
 
