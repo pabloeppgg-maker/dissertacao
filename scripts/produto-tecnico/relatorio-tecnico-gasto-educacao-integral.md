@@ -23,13 +23,14 @@ abstract: |
 | Público-alvo | Conselhos de acompanhamento e controle social do FUNDEB, órgãos de controle e sociedade civil organizada em torno da educação pública; Gerência de Educação Integral e área de planejamento da SEDUC/RO |
 | Abrangência | Rede estadual de educação em tempo integral: 20 escolas, 13 municípios, 5.407 estudantes (dados da GEI, 2026) |
 | Período | Exercícios de 2019 a 2025, em reais de dezembro de 2025 |
-| Fonte dos dados | Registros públicos de execução orçamentária da UG 160001 (SEDUC/RO) no Portal da Transparência do Estado de Rondônia |
+| Fonte dos dados | Registros públicos de execução orçamentária da UG 160001 (SEDUC/RO) no Portal da Transparência do Estado de Rondônia; matrículas dos microdados do Censo Escolar (INEP) |
 | Replicabilidade | Integral: dados abertos, regra documentada (Apêndice B), código disponível |
 
 # 1 Síntese para o gestor
 
 - **O gasto próprio da educação integral caiu 47,1% em termos reais entre 2023 e 2025**, de R$ 12,76 milhões para R$ 6,75 milhões, em reais de dezembro de 2025. Em 2025, o Estado aplicou no programa cerca de dois terços do que aplicava em 2019.
 - **A queda coincide com a ampliação legal da política.** A Lei Complementar nº 1.214/2023 estendeu o tempo integral aos Anos Finais do Ensino Fundamental. Nos dois exercícios seguintes, o gasto específico recuou, e sua participação no orçamento empenhado da SEDUC, que nunca passou de 0,6%, caiu a 0,21% em 2025.
+- **O gasto próprio por estudante caiu 43,6% em dois anos.** Dividido pelas matrículas em tempo integral das 20 escolas da rede, o gasto específico ficou perto de R$ 2 mil por estudante ao ano de 2019 a 2023 e caiu para R$ 1.139 em 2025, enquanto as matrículas recuavam só 6,2%. A queda não se explica por redução do público atendido.
 - **O repasse ordinário às escolas do programa superou o gasto próprio.** Em 2025, 61,3% do que chega às escolas de tempo integral é custeio comum da rede (alimentação escolar, PROAFI, PEALE), que elas receberiam se fossem escolas regulares.
 - **O financiamento federal recuou antes da lei de 2023.** A participação do FNDE no gasto próprio caiu de 90,8% (2019) para 31,7% (2025), e a retirada começa em 2022. O tesouro estadual cobre hoje a maior parte de um montante menor.
 - **O orçamento não mostra quanto se investe no programa de 2023.** Desde 2024 a política não tem ação orçamentária própria. Em 2025, 86% do gasto específico ainda é empenhado sob o Programa Escola do Novo Tempo, de 2017, e o de 2023 não passa de 1%. A principal recomendação é recriar uma rubrica própria (seção 7).
@@ -182,18 +183,39 @@ O Programa de Educação Integral de 2023 não chega a 2% do gasto nomeado em ne
 
 Com os dados publicados, portanto, não é possível apurar separadamente o investimento no programa de 2023.
 
+## 5.4 Gasto por estudante
+
+**Tabela 5 — Gasto específico por estudante em tempo integral nas escolas da rede estadual (2019–2025, R$ de dezembro de 2025)**
+
+| Exercício | Escolas com matrícula em tempo integral | Matrículas em tempo integral | Das quais no Ensino Médio | Gasto específico por estudante | Por estudante do Ensino Médio |
+|---|---|---|---|---|---|
+| 2019 | 16 | 4.961 | 3.458 | 1.991 | 2.857 |
+| 2020 | 19 | 5.704 | 3.872 | 2.030 | 2.991 |
+| 2021 | 19 | 6.315 | 4.345 | 2.047 | 2.975 |
+| 2022 | 20 | 6.275 | 4.106 | 2.228 | 3.405 |
+| 2023 | 20 | 6.321 | 4.175 | 2.019 | 3.056 |
+| 2024 | 20 | 6.388 | 4.006 | 1.689 | 2.693 |
+| 2025 | 20 | 5.929 | 3.548 | 1.139 | 1.904 |
+
+Fonte: elaboração própria a partir de INEP (2026), Rondônia (2026a) e Rondônia (2026b).
+
+Nota: matrículas em tempo integral nos Anos Finais e no Ensino Médio das 20 escolas da rede de 2026, na data de referência do Censo de cada ano. Uma das escolas consta da relação da GEI com o código INEP 11024969; no Censo, o código da escola de mesmo nome em Alta Floresta D'Oeste é 11024968.
+
+O gasto específico por estudante manteve-se perto de R$ 2 mil ao ano até 2023 e caiu para R$ 1.139 em 2025, recuo de 43,6%. No mesmo intervalo, as matrículas recuaram 6,2%. No Ensino Médio, etapa que concentra o gasto nomeado, o recuo foi de 37,7%. A rede atende quase o mesmo número de estudantes com bem menos recurso próprio por estudante.
+
 # 6 Limites da medida
 
 - **Custo identificável não é custo total.** A remuneração básica dos professores lotados nas escolas de tempo integral corre na folha geral da SEDUC e não é separável pelos empenhos. Os registros de pagamento da gratificação foram solicitados à SEGEP e serão incorporados quando disponibilizados, o que permitirá conferir a série por uma fonte independente.
 - **Identificação pelo texto.** A partir de 2024, sem ação própria, o gasto é reconhecido pelo histórico das notas. A aferição (seção 4.4) mede o erro, mas não o elimina.
 - **Detalhamento da fonte ausente em 2021 e 2022.** Cerca de dois terços das notas desses exercícios não trazem os seis dígitos finais do código de fonte. A origem foi decidida pelos três primeiros dígitos, que a norma define.
 - **Programas não separáveis.** Pelo motivo exposto em 5.3, a medida é da política estadual de educação em tempo integral como um todo.
+- **Rede fixa no gasto por estudante.** A Tabela 5 aplica a todos os exercícios a relação de escolas de 2026. Escolas que só depois passaram ao tempo integral entram com zero matrícula nos anos anteriores.
 
 # 7 Recomendações à SEDUC/RO
 
 1. **Recriar uma ação orçamentária própria para a educação em tempo integral** no Plano Plurianual e na Lei Orçamentária Anual, com subdivisão ou marcador que distinga o Programa de Educação Integral (LC nº 1.214/2023) do Programa Escola do Novo Tempo (LC nº 940/2017). É a medida que devolve ao orçamento a capacidade de mostrar o que se investe, e torna dispensável a reconstrução feita neste relatório.
 2. **Registrar separadamente os dois programas vigentes.** A Lei Complementar nº 1.214/2023 revogou apenas a Lei nº 4.202/2017, do Projeto Guaporé (art. 33), e manteve a Lei Complementar nº 940/2017 (Rondônia, 2023), e a Gerência de Educação Integral confirma que os dois programas seguem em vigor (Rondônia, 2026b). O orçamento deve refletir essa convivência, e nas escolas do Programa de Educação Integral a gratificação deve ser empenhada e paga como Gratificação de Incentivo Educacional Integral, instituída pelo art. 19 da lei de 2023.
-3. **Padronizar o histórico das notas de empenho** do programa, com o nome oficial do programa e a identificação da escola beneficiária, e publicar sempre o detalhamento completo da fonte de recursos.
+3. **Padronizar o histórico das notas de empenho** do programa, com o nome oficial do programa e a identificação da escola beneficiária pelo código INEP, e publicar sempre o detalhamento completo da fonte de recursos. A relação oficial das escolas também deve ser conferida com o Censo Escolar: uma delas consta com código INEP divergente (5.4).
 4. **Distinguir, nos relatórios de gestão, o gasto específico do repasse ordinário** às escolas de tempo integral, para que o custeio comum da rede não seja apresentado como investimento no programa.
 5. **Acompanhar a composição do financiamento.** A retirada do financiamento federal desde 2022 precisa ser compensada ou, ao menos, registrada, sob pena de a expansão prevista em lei ocorrer com recursos decrescentes por escola.
 6. **Adotar a rotina anual de monitoramento** descrita na seção 8, até que a recomendação 1 seja implementada.
@@ -208,7 +230,7 @@ Como usa apenas dados abertos, a rotina pode ser repetida por qualquer um desses
 
 | Etapa | O que fazer | Quando |
 |---|---|---|
-| 1. Coleta | Baixar do Portal da Transparência os empenhos da UG 160001 do exercício encerrado | Fevereiro |
+| 1. Coleta | Baixar do Portal da Transparência os empenhos da UG 160001 do exercício encerrado e, quando publicados, os microdados do Censo Escolar do mesmo ano | Fevereiro |
 | 2. Classificação | Aplicar a regra do Apêndice B (ou o script `regra_pei.py`) e revisar uma a uma as notas de capital classificadas como gasto específico | Fevereiro e março |
 | 3. Aferição | Sortear ao menos 60 históricos entre os classificados e 40 entre os não classificados com termo correlato, e julgá-los | Março |
 | 4. Indicadores | Calcular os indicadores do quadro seguinte, em valores reais | Março |
@@ -224,7 +246,7 @@ Fonte: elaboração própria.
 | I2. Peso no orçamento da educação | I1 / total empenhado pela SEDUC | 0,21% |
 | I3. Grau de especificidade | I1 / (gasto específico + repasse ordinário) | 38,7% |
 | I4. Dependência federal | Parcela de I1 em fontes do FNDE | 31,7% |
-| I5. Gasto específico por estudante | I1 / matrículas em tempo integral no exercício | A calcular com a matrícula do exercício |
+| I5. Gasto específico por estudante | I1 / matrículas em tempo integral (Anos Finais e Ensino Médio) das escolas da rede, segundo o Censo Escolar | R$ 1.139 |
 | I6. Opacidade | Parcela de I1 cujo histórico não nomeia programa algum | 12,8% |
 
 Fonte: elaboração própria.
@@ -234,6 +256,8 @@ Fonte: elaboração própria.
 BRASIL. Ministério da Economia. Secretaria do Tesouro Nacional. **Portaria nº 710, de 25 de fevereiro de 2021**. Estabelece a classificação das fontes ou destinações de recursos a ser utilizada por Estados, Distrito Federal e Municípios. Texto atualizado até a Portaria STN/MF nº 1.701, de 4 de agosto de 2025. Brasília, DF: STN, 2021. Disponível em: https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/fonte-ou-destinacao-de-recursos. Acesso em: 18 set. 2026.
 
 IBGE. **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**: número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
+
+INEP. **Microdados do Censo Escolar da Educação Básica**: 2019 a 2025. Brasília, DF: Inep, 2026. Disponível em: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar. Acesso em: 18 nov. 2026.
 
 RONDÔNIA. Controladoria-Geral do Estado. **Portal da Transparência do Estado de Rondônia**: despesas por empenho da Unidade Gestora 160001 (Secretaria de Estado da Educação), exercícios de 2019 a 2025. Porto Velho: CGE-RO, 2026a. Disponível em: https://transparencia.ro.gov.br/. Acesso em: 10 ago. 2026.
 
