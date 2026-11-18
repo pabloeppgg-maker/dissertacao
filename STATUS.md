@@ -328,6 +328,7 @@ Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos
 ## Pendências conhecidas (ver também `CLAUDE.md`)
 
 - **Dados reais dos 52 municípios de RO** — ✔ lado **Bolsa Família** coletado e processado (VIS Data 3, em `dados pesquisa/`); falta o lado **Educação Integral/PEI** (investimento via SEDUC/Transparência-RO). Nunca usar dado simulado como real no Cap. 6.
+- **Folha das gratificações docentes (SEGEP) — solicitada em 18/11/2026** por e-mail a cgrh@segep.ro.gov.br: rubricas da gratificação da Escola do Novo Tempo (LC 940/2017), da GIEI (LC 1.214/2023) e do Projeto Guaporé (Lei 4.202/2017), de jan/2019 a dez/2025, com valor e número de servidores por mês e, se houver, por função, escola ou município e fonte de recurso; dados agregados, sem identificar servidores (LGPD, LAI). Serve a E24 (gasto com profissionais e por aluno) e à separação GIEI × Novo Tempo em 6.2.2. Os Caps. 5 e 7 da versão da banca já dizem "solicitada à SEGEP". Aguardando resposta.
 - **Triangulação IPS × ISS** ainda não confirmada com o orientador.
 - ~~**"Quadro Cintia"** (tabela comparativa de concepções de Estado) ainda não incorporado.~~ ✔ Incorporado em 15/07/2026 como **Quadro 1** no Cap. 2 (seção 2.1), adaptado aos três polos a partir de Silva (2023, p. 193, = Cintia Adélia da Silva) e Maciel (2022).
 - Toda citação de página precisa ser conferida no PDF de `literatura/` (skill `citar-com-pagina`) — os rascunhos importados trazem páginas que valem reconferir.
