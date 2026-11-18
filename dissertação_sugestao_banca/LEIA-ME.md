@@ -21,6 +21,7 @@ O orientador aprovou mudar o problema, os objetivos e a hipótese conforme a ban
 - **Ressalva explícita:** a GIEI não aparece nos empenhos, e parte da queda de 2024 e 2025 pode ser pagamento migrado para notas genéricas de folha. A folha pedida à SEGEP decide. O gasto por estudante fica pendente (falta a série anual de matrículas).
 - **Renumeração:** Tabelas 8 a 11 passaram a 9 a 12 (a do Apêndice A é a Tabela 12); o Gráfico 8 passou a 9. O Quadro 2 do Cap. 5 ganhou a linha "Prioridade relativa entre as duas políticas". A 6.5 deixou de dizer que depende da 6.2.3.
 - **Gerador:** as legendas de tabela e de ilustração agora ficam presas ao conteúdo seguinte (`keep_with_next`), para não sobrarem sozinhas no pé da página.
+- **Arredondamento corrigido:** o valor de 2021 nas Tabelas 1 e 8 passou de 124,9 para 125,0 (o dado é R$ 124,97 milhões). A raiz e as versões congeladas mantêm 124,9.
 - **A validar com o orientador:** a leitura "totalidade federativa" (União e Estado como um só Estado) e a ressalva sobre 2024 e 2025.
 
 ## Alterações de 11/11/2026: currículo estadual (E18, E26) e Fabrício Maciel
