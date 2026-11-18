@@ -2,7 +2,7 @@
 
 # 7 CONSIDERAÇÕES FINAIS
 
-Esta dissertação partiu de uma pergunta que recusa o registro do custo-benefício: como o Bolsa Família e a educação integral, enquanto formas de intervenção do Estado, incidem sobre dimensões distintas da reprodução social e do enfrentamento das desigualdades em Rondônia, e que contradições, limites e possibilidades resultam dessa intervenção? Estas considerações retomam a pergunta à luz das três mediações, respondem ao objetivo geral e a cada objetivo específico, avaliam a hipótese e registram o que a pesquisa não alcançou.
+Esta dissertação partiu de uma pergunta que recusa o registro do custo-benefício: como o Bolsa Família e a educação integral, enquanto formas de intervenção do Estado, incidem sobre dimensões distintas da reprodução social e do enfrentamento das desigualdades em Rondônia, que prioridades do Estado se expressam no gasto público destinado a cada uma, e que contradições, limites e possibilidades resultam dessa intervenção? Estas considerações retomam a pergunta à luz das três mediações, respondem ao objetivo geral e a cada objetivo específico, avaliam a hipótese e registram o que a pesquisa não alcançou.
 
 ## 7.1 Resposta ao problema de pesquisa
 
@@ -11,6 +11,8 @@ As duas políticas incidem sobre momentos distintos da reprodução social. O Bo
 As contradições de cada uma têm sinais opostos. No Bolsa Família, a forma contradiz o efeito. O programa é focalizado e condicionado, gramática que o aproxima do polo neoliberal, mas seu efeito material é redistributivo, pois desloca recursos da tributação geral para as famílias mais pobres. Entre 2019 e 2025, ele se ampliou em intensidade e em cobertura.
 
 Na educação integral, a norma contradiz a materialidade. O Estado ampliou a política em lei e em número de escolas enquanto reduzia, em termos reais, o investimento que lhe é próprio. E a concepção formativa que poderia sustentar uma sustentabilidade emancipatória foi apropriada por um modelo de origem empresarial, hoje inscrito na norma estadual.
+
+O gasto público mostra as prioridades que a norma não declara. Entre 2019 e 2025, a transferência de renda, financiada pela União, ampliou-se, enquanto o gasto próprio da política de formação, que passou a depender sobretudo do tesouro estadual, contraiu-se. A prioridade revelada não está na diferença de escala entre as duas despesas, que comparam políticas de natureza distinta, mas no sentido em que cada uma se moveu, como se detalha em 7.2.
 
 O limite é comum às duas. Nenhuma delas, por si, toca as determinações de classe que reproduzem as desigualdades. A transferência de renda as acomoda, ao amenizar a privação sem alterar as relações que a produzem. A educação integral, na forma que assumiu em Rondônia, tende a convertê-las em responsabilidade individual, por meio do Projeto de Vida e do protagonismo. Por caminhos diferentes, as duas operam no interior da mesma gramática.
 

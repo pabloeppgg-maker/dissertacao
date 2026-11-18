@@ -2,7 +2,17 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-11.docx` (130 páginas; verificador ABNT `OK`, 88 referências), com as alterações de 11/11 descritas logo abaixo. A versão anterior é a `..._2026-11-09-castel.docx` (126 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-18.docx` (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 18/11/2026: o gasto volta ao problema e ao título
+
+O orientador aprovou mudar o problema, os objetivos e a hipótese conforme a banca, **desde que a análise dos gastos seja mantida de alguma forma**. O objetivo (b) e a hipótese já tratavam dos recursos; faltavam o problema e o título.
+
+- **Problema** (Caps. 1, 5 e 7): ganhou a oração "que prioridades do Estado se expressam no gasto público destinado a cada uma". O gasto entra como expressão de prioridades, e não como medida de custo-benefício.
+- **Título**: "uma análise comparativa da intervenção do Estado e do gasto público no Bolsa Família e na educação integral em Rondônia".
+- **Resumo, resumen e abstract**: a primeira frase passou a incluir "e o gasto público que as sustenta".
+- **7.1**: um parágrafo novo responde à oração nova do problema. Ele usa apenas o que 7.2 já afirma e remete a ela.
+- Objetivos e hipótese não mudaram.
 
 ## Alterações de 11/11/2026: currículo estadual (E18, E26) e Fabrício Maciel
 
@@ -46,8 +56,8 @@ Fontes: **Nardi (2003)**, *Psicologia & Sociedade*, v. 15, n. 1, p. 37-56 (entra
 
 | | Versão atual | Esta versão |
 |---|---|---|
-| **Título** | Políticas públicas e sustentabilidade social: um estudo comparativo entre os custos do Bolsa Família e o investimento em educação integral no Estado de Rondônia | Políticas públicas e sustentabilidade social: uma análise comparativa das formas de intervenção do Estado sobre a reprodução social pelo Bolsa Família e pela educação integral em Rondônia |
-| **Problema** | Que programa oferece maior retorno social ao Estado de Rondônia, o Bolsa Família ou a Educação Integral? | Como o Bolsa Família e a educação integral, enquanto formas de intervenção do Estado, incidem sobre dimensões distintas da reprodução social e do enfrentamento das desigualdades em Rondônia, e que contradições, limites e possibilidades resultam dessa intervenção? |
+| **Título** | Políticas públicas e sustentabilidade social: um estudo comparativo entre os custos do Bolsa Família e o investimento em educação integral no Estado de Rondônia | Políticas públicas e sustentabilidade social: uma análise comparativa da intervenção do Estado e do gasto público no Bolsa Família e na educação integral em Rondônia (18/11; antes, "das formas de intervenção do Estado sobre a reprodução social pelo Bolsa Família e pela educação integral em Rondônia") |
+| **Problema** | Que programa oferece maior retorno social ao Estado de Rondônia, o Bolsa Família ou a Educação Integral? | Como o Bolsa Família e a educação integral, enquanto formas de intervenção do Estado, incidem sobre dimensões distintas da reprodução social e do enfrentamento das desigualdades em Rondônia, que prioridades do Estado se expressam no gasto público destinado a cada uma, e que contradições, limites e possibilidades resultam dessa intervenção? |
 | **Objetivo geral** | Analisar a eficácia da sustentabilidade social rondoniense por meio do confronto entre os custos operacionais do Bolsa Família e o investimento na educação integral | Analisar, pela articulação das mediações econômica, política e ideológica, como o Bolsa Família e a educação integral intervêm sobre a reprodução social e o enfrentamento das desigualdades sociais e educacionais em Rondônia, no período de 2019 a 2025 |
 | **Objetivos específicos** | Dois: mapear a trajetória orçamentária; avaliar se a educação integral é estratégia de sustentabilidade ou política mitigatória | Cinco, os lidos pelo examinador: trajetória histórica e institucional; recursos públicos; arranjos e sujeitos; concepções de Estado e de sustentabilidade; articulação das três mediações |
 | **Hipótese** | O Bolsa Família garante uma sustentabilidade de sobrevivência; a educação integral é a política de maior potencial para a sustentabilidade social efetiva, pela formação omnilateral politécnica | As duas políticas não são concorrentes, mas momentos de uma mesma totalidade, com inter-relação dialética e contraditória: a renda pode manter o estudante na escola, e a formação pode ajudá-lo a sair da pobreza e do programa. Nenhuma, por si, toca as determinações de classe. A sustentabilidade efetiva é possibilidade, e a inter-relação é hipótese interpretativa, sem teste direto |
@@ -89,7 +99,7 @@ Páginas conferidas nos PDFs para o texto novo: Borja (2023, p. 80-83) e Saviani
 
 ## Pontos a levar ao orientador
 
-1. **O título não veio da banca.** O examinador não propôs um título. Este foi derivado da frase dele: "mais análise comparativa das formas de intervenção do Estado". A palavra "custos" sai do título.
+1. **O título não veio da banca.** O examinador não propôs um título. Este foi derivado da frase dele: "mais análise comparativa das formas de intervenção do Estado". A palavra "custos" sai do título. Em 18/11, por condição do orientador, o título passou a nomear o "gasto público".
 2. **Problema da banca ou problema da pauta?** Esta versão usa só a sugestão da banca. A pauta traz outra formulação, que acrescenta a anotação do orientador de 01/09 ("por que não têm surtido efeito"). Esse acréscimo afirma de antemão um resultado, o tipo de risco que a banca apontou em E12. É preciso escolher.
 3. **Tensão com o trabalho do próprio orientador.** O conceito de sustentabilidade social nasceu de um balanço que comparava custo e benefício do Projeto Burareiro (Maciel et al., 2024, p. 17), e a seção 3.5 cita essa origem. A crítica da banca ao custo-benefício atinge esse ponto de partida.
 4. **Omnilateralidade.** A hipótese deixou de falar em "formação omnilateral politécnica": a omnilateralidade virou horizonte crítico, e a politecnia, a referência mais próxima. É uma mudança teórica de peso, e o orientador pode discordar.
