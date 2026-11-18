@@ -100,3 +100,20 @@ fig.subplots_adjust(left=0.085, right=0.985, top=0.86, bottom=0.10)
 saida = os.path.join(DEST, "confronto_bf_pei_indice.png")
 fig.savefig(saida, dpi=300, facecolor="white", bbox_inches="tight")
 print("[figura]", saida)
+
+# ------------------------------------------- gasto por estudante (Tabela 9)
+# Matrículas em tempo integral (Anos Finais + Ensino Médio) nas 20 escolas da
+# rede de 2026, extraídas do Censo Escolar por matriculas_escolas_programa_censo.py.
+m = pd.read_csv(os.path.join(DADOS, "matriculas_escolas_programa_2019_2025.csv"),
+                sep=";", decimal=",")
+m["integral"] = m["QT_MAT_FUND_AF_INT"].fillna(0) + m["QT_MAT_MED_INT"].fillna(0)
+e = m.groupby("ano")[["integral", "QT_MAT_MED_INT"]].sum()
+e["escolas_com_integral"] = m[m.integral > 0].groupby("ano").co_entidade.nunique()
+e["gasto_especifico"] = ei["NUCLEO"]
+e["por_estudante"] = e.gasto_especifico / e.integral
+e["por_estudante_em"] = e.gasto_especifico / e.QT_MAT_MED_INT
+e["indice_por_estudante"] = 100 * e.por_estudante / e.por_estudante[2019]
+csv2 = os.path.join(DADOS, "gasto_por_estudante_pei.csv")
+e.to_csv(csv2, sep=";", decimal=",", index_label="Ano")
+print("[tabela]", csv2)
+print(e.round(1).to_string())

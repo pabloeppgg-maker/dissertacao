@@ -109,7 +109,7 @@ A leitura qualifica a conclusão anterior sem desfazê-la. Medida contra o públ
 
 Há aqui um limite do dado que é também um dado. O Cadastro Único não mede a pobreza da população, mas a pobreza que o Estado registra: a renda é declarada pela família e só existe para a política quando captada pelo cadastro. Em 2022, as famílias em pobreza registrada passam de 106 mil para 153 mil, no mesmo ano em que o total de famílias cadastradas no Estado sobe de 284 mil para 351 mil. O tamanho da carência oscila, assim, com a linha que a define e com o próprio cadastramento. A pobreza que a transferência de renda enfrenta é uma pobreza já mediada pelo Estado, o que remete ao papel do Cadastro Único examinado na mediação política (seção 6.3.1).
 
-A distribuição territorial completa o quadro da mediação econômica. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 4 representa as duas relações. A série municipal da transferência de renda, com famílias atendidas e valor real transferido nos 52 municípios, consta do Apêndice A (Tabela 12).
+A distribuição territorial completa o quadro da mediação econômica. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 4 representa as duas relações. A série municipal da transferência de renda, com famílias atendidas e valor real transferido nos 52 municípios, consta do Apêndice A (Tabela 13).
 
 **Gráfico 4 — Cobertura da transferência de renda e oferta de educação em tempo integral segundo a pobreza registrada no Cadastro Único, nos municípios de Rondônia (2025)**
 
@@ -326,11 +326,31 @@ As duas trajetórias atravessam três momentos. Entre 2019 e 2021, a série da t
 
 O resultado se sustenta na leitura ampla. Somado o repasse ordinário às escolas, o investimento na educação integral recua 17,7% entre 2023 e 2025 e só fica acima do patamar de 2019 porque o repasse cresceu enquanto o gasto próprio encolhia (Tabela 4). O que se contrai, em qualquer das duas leituras, é o componente que só existe porque a política existe.
 
+A retração tampouco se explica por uma redução do público atendido. A Tabela 9 divide o gasto específico pelas matrículas em tempo integral, nos Anos Finais do Ensino Fundamental e no Ensino Médio, das vinte escolas que compõem a rede em 2026, segundo os microdados do Censo Escolar (INEP, 2026).
+
+**Tabela 9 — Gasto específico com a educação integral por estudante em tempo integral nas escolas da rede estadual, por exercício (2019–2025, em R$ de dezembro de 2025)**
+
+| Exercício | Escolas com matrícula em tempo integral | Matrículas em tempo integral | Das quais no Ensino Médio | Gasto específico por estudante | Gasto específico por estudante do Ensino Médio |
+|---|---|---|---|---|---|
+| 2019 | 16 | 4.961 | 3.458 | 1.991 | 2.857 |
+| 2020 | 19 | 5.704 | 3.872 | 2.030 | 2.991 |
+| 2021 | 19 | 6.315 | 4.345 | 2.047 | 2.975 |
+| 2022 | 20 | 6.275 | 4.106 | 2.228 | 3.405 |
+| 2023 | 20 | 6.321 | 4.175 | 2.019 | 3.056 |
+| 2024 | 20 | 6.388 | 4.006 | 1.689 | 2.693 |
+| 2025 | 20 | 5.929 | 3.548 | 1.139 | 1.904 |
+
+Fonte: elaboração própria a partir dos microdados do Censo Escolar da Educação Básica de 2019 a 2025 (INEP, 2026), da relação de escolas informada pela Gerência de Educação Integral da SEDUC/RO (Rondônia, 2026b) e dos registros de execução orçamentária da UG 160001 (SEDUC/RO); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: matrículas em tempo integral nos Anos Finais e no Ensino Médio, na data de referência do Censo de cada ano. A rede é a de 2026, aplicada a todos os exercícios; escolas que ainda não ofertavam tempo integral entram com zero. A última coluna usa só o Ensino Médio, etapa do programa de 2017, que concentra o gasto nomeado (Tabela 7). O código INEP de uma das escolas na relação da Secretaria (11024969) não consta do Censo; usou-se o 11024968, da escola de mesmo nome em Alta Floresta D'Oeste.
+
+Entre 2019 e 2023, o gasto específico por estudante em tempo integral manteve-se em torno de R$ 2 mil por ano, com máximo em 2022. Em 2025, caiu para R$ 1.139, recuo de 43,6% em relação a 2023, enquanto as matrículas recuaram 6,2%. Tomado só o Ensino Médio, o recuo é de 37,7%. A política não encolheu porque atende menos estudantes: atende quase o mesmo número com muito menos recurso próprio por estudante. A diferença entre a matrícula do Censo de 2025 (5.929) e os 5.407 estudantes informados pela Secretaria para 2026 (Tabela 3) decorre da data de referência e não altera a ordem de grandeza.
+
 Lido à luz das mediações, o confronto diz algo sobre o Estado e algo sobre a relação entre as políticas. Sobre o Estado, mostra que a prioridade efetivamente assumida, tomado o Estado em sua totalidade federativa, recaiu sobre a reprodução imediata da vida e da força de trabalho, e não sobre a formação dos sujeitos. Essa prioridade, porém, não é decisão de um único ente. A expansão da transferência foi decidida pela União. A contração da educação integral ocorreu na esfera estadual e coincidiu com a retirada do financiamento federal: entre 2023 e 2025, os recursos do FNDE no gasto próprio caíram de R$ 8,02 milhões para R$ 2,14 milhões, e o tesouro estadual, que assumira parte do custeio desde 2022, não compensou a perda, ficando em R$ 4,61 milhões em 2025, abaixo dos R$ 4,74 milhões de 2023 (Tabela 5).
 
 Sobre a relação entre as políticas, o confronto afasta uma leitura que a razão poderia sugerir. A educação integral não perdeu recursos para a transferência de renda: as duas despesas correm em orçamentos de entes distintos, e a expansão de uma não financiou a contração da outra. O dado confirma, no plano econômico, que as duas políticas não são alternativas concorrentes. A distância entre elas não resulta de uma escolha entre renda e escola, mas de duas decisões tomadas em esferas diferentes, que convergem no mesmo sentido: o Estado garante a sobrevivência e deixa a formação a cargo de um financiamento instável e decrescente.
 
-Duas medidas ficam por fazer. A primeira é o gasto por estudante, que exige a série anual de matrículas nas escolas do programa; a composição da rede informada pela Secretaria é de 2026 (Tabela 3) e não serve para dividir o gasto de exercícios anteriores. A segunda é a incorporação da folha da gratificação docente, solicitada à Superintendência Estadual de Gestão de Pessoas. Com ela será possível separar a Gratificação de Incentivo Educacional Integral da gratificação do programa de 2017 e verificar se parte da remuneração do corpo docente das escolas é empenhada em notas genéricas de folha, que o classificador não alcança. Se for, o gasto específico aumenta, e a Tabela 8 será refeita. A ressalva pesa sobretudo sobre 2024 e 2025. A Gratificação de Incentivo Educacional Integral, criada no fim de 2023, não aparece em nenhum histórico de empenho (6.2.2), e parte da retração desses exercícios pode refletir pagamentos que passaram a correr em notas genéricas. Até que a folha o esclareça, a contração de 2024 e 2025 deve ser lida como contração do gasto que o Estado identifica como próprio da política, o que já é, por si, um dado sobre a visibilidade que ele lhe concede.
+Uma medida fica por fazer: a incorporação da folha da gratificação docente, solicitada à Superintendência Estadual de Gestão de Pessoas. Com ela será possível separar a Gratificação de Incentivo Educacional Integral da gratificação do programa de 2017 e verificar se parte da remuneração do corpo docente das escolas é empenhada em notas genéricas de folha, que o classificador não alcança. Se for, o gasto específico aumenta, e as Tabelas 8 e 9 serão refeitas. A ressalva pesa sobretudo sobre 2024 e 2025. A Gratificação de Incentivo Educacional Integral, criada no fim de 2023, não aparece em nenhum histórico de empenho (6.2.2), e parte da retração desses exercícios pode refletir pagamentos que passaram a correr em notas genéricas. Até que a folha o esclareça, a contração de 2024 e 2025 deve ser lida como contração do gasto que o Estado identifica como próprio da política, o que já é, por si, um dado sobre a visibilidade que ele lhe concede.
 
 Encerra-se assim a mediação econômica. Ela estabelece o que o Estado fez com seus recursos, mas não por que o fez nem que concepção de sustentabilidade social essa escolha materializa. Essas perguntas cabem às mediações política e ideológica, examinadas a seguir.
 
@@ -510,9 +530,9 @@ Do conjunto dessa análise decorre a leitura mais delicada desta mediação, que
 
 Há um modo de submeter essa leitura à prova que não depende de aderir à crítica aqui formulada. A própria Lei Complementar nº 1.214, de 2023, declara, no artigo 1º, que o programa se destina à articulação entre modelo pedagógico e modelo de gestão para fins de elevação dos índices de desempenho. O critério é, ele mesmo, o da racionalidade gerencial que se vem descrevendo. Cabe, então, perguntar o que o programa realiza segundo o padrão que escolheu para si.
 
-Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026b). A Tabela 9 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
+Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026b). A Tabela 10 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
 
-**Tabela 9 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
+**Tabela 10 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
 
 | Município | Escola | 2017 | 2019 | 2021 | 2023 |
 |---|---|---|---|---|---|
@@ -536,9 +556,9 @@ Nota: o travessão indica índice não divulgado para a escola no ano, e não de
 
 Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 90,8% do gasto próprio, conforme a Tabela 5. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
 
-A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 10 reúne seus resultados para as escolas do programa entre 2023 e 2025.
+A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 11 reúne seus resultados para as escolas do programa entre 2023 e 2025.
 
-**Tabela 10 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
+**Tabela 11 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
 
 | Ano | Proficiência em Língua Portuguesa | Abaixo do básico em Língua Portuguesa | Proficiência em Matemática | Abaixo do básico em Matemática |
 |---|---|---|---|---|
@@ -564,9 +584,9 @@ A segunda hipótese é a variação na participação. A proporção média de e
 
 Resta um limite de desenho. Cada edição afere uma turma diferente de estudantes, de modo que a série compara grupos sucessivos, e não a trajetória dos mesmos jovens ao longo do programa. Três pontos em três turmas distintas não autorizam conclusão sobre o efeito da jornada ampliada. Autorizam apenas a constatação de que, no período, a política não produziu melhora acumulada e visível no indicador que a própria Secretaria elegeu para acompanhá-la.
 
-Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 11 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
+Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 12 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
 
-**Tabela 11 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
+**Tabela 12 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
 
 | Área | Escolas do programa | Rede estadual | Escolas acima da média estadual | Abaixo do básico | Escolas que alcançam o padrão proficiente |
 |---|---|---|---|---|---|

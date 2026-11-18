@@ -74,7 +74,7 @@ IBGE. **Censo Demográfico 2022**: população residente, área territorial e de
 
 IBGE. **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**: número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
 
-INEP. **Microdados do Censo Escolar da Educação Básica 2025**. Brasília, DF: Inep, 2026. Disponível em: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar. Acesso em: 3 ago. 2026.
+INEP. **Microdados do Censo Escolar da Educação Básica**: 2019 a 2025. Brasília, DF: Inep, 2026. Disponível em: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar. Acesso em: 18 nov. 2026.
 
 JANNUZZI, Paulo de Martino. Economia política e avaliação em políticas públicas no Brasil pós-2014. **Cadernos Saúde Coletiva**, Rio de Janeiro, v. 29, n. esp., p. 102-114, 2021.
 
