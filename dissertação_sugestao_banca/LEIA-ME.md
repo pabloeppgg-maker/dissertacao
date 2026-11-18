@@ -14,6 +14,15 @@ O orientador aprovou mudar o problema, os objetivos e a hipótese conforme a ban
 - **7.1**: um parágrafo novo responde à oração nova do problema. Ele usa apenas o que 7.2 já afirma e remete a ela.
 - Objetivos e hipótese não mudaram.
 
+**6.2.3 redigida (mesmo dia).** É o confronto entre a transferência de renda e o gasto específico com a educação integral:
+- **Tabela 8** (nova): valores, razão e índices 2019 = 100. A razão vai de 20,5 em 2019 a 159,7 em 2025; no acumulado, 55,5. Na leitura ampla, a razão de 2025 é 61,8.
+- **Gráfico 8** (novo): os dois índices no mesmo eixo, com a faixa da lacuna do Auxílio Emergencial e a linha da LC 1.214. Script `confronto_bf_pei_cap6.py` na raiz, que lê as séries das Tabelas 1 e 4 sem recalcular nada.
+- **Argumento:** a razão não é o achado; o movimento é. Entre 2023 e 2025, a transferência recua 6,0% e o gasto específico, 47,1%. A prioridade recai sobre a reprodução imediata da vida, mas não é decisão de um só ente: a expansão é da União, e a contração é estadual e coincide com a saída do FNDE, que o tesouro estadual não compensou. As políticas não disputam o mesmo orçamento, o que reforça a hipótese de que não são concorrentes.
+- **Ressalva explícita:** a GIEI não aparece nos empenhos, e parte da queda de 2024 e 2025 pode ser pagamento migrado para notas genéricas de folha. A folha pedida à SEGEP decide. O gasto por estudante fica pendente (falta a série anual de matrículas).
+- **Renumeração:** Tabelas 8 a 11 passaram a 9 a 12 (a do Apêndice A é a Tabela 12); o Gráfico 8 passou a 9. O Quadro 2 do Cap. 5 ganhou a linha "Prioridade relativa entre as duas políticas". A 6.5 deixou de dizer que depende da 6.2.3.
+- **Gerador:** as legendas de tabela e de ilustração agora ficam presas ao conteúdo seguinte (`keep_with_next`), para não sobrarem sozinhas no pé da página.
+- **A validar com o orientador:** a leitura "totalidade federativa" (União e Estado como um só Estado) e a ressalva sobre 2024 e 2025.
+
 ## Alterações de 11/11/2026: currículo estadual (E18, E26) e Fabrício Maciel
 
 - **6.4.2, sete parágrafos novos** com a Portaria SEDUC nº 3.037/2022 (matrizes do Novo Ensino Médio) e o Referencial Curricular para o Ensino Médio de Rondônia (2021):

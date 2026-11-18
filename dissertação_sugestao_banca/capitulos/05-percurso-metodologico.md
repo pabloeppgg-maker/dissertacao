@@ -51,6 +51,7 @@ O Quadro 2 sintetiza a passagem das três mediações às dimensões em que elas
 | Econômica | Volume e trajetória dos recursos | Valor real transferido, 2019–2025 (Brasil, 2026b) | Gasto específico e repasse ordinário às escolas (Rondônia, 2026a) | 6.2.1 e 6.2.2 (Tabelas 1 e 4) | Disponível |
 | Econômica | Intensidade por atendido | Valor médio real por família (Brasil, 2026b) | Gasto por estudante das escolas do programa (Rondônia, 2026a; INEP, 2026) | 6.2.1 (Gráfico 2) e 6.2.2 | Parcial: gasto por estudante a levantar |
 | Econômica | Origem e estabilidade do financiamento | Financiamento federal contínuo, com a lacuna do período do Auxílio Emergencial, de 2020 a 2021 | Participação das fontes federal e estadual no gasto próprio (Rondônia, 2018; Brasil, 2021c) | 6.2.1 e 6.2.2 (Tabela 5) | Disponível |
+| Econômica | Prioridade relativa entre as duas políticas | Valor real transferido (Brasil, 2026b) | Gasto específico (Rondônia, 2026a) | 6.2.3 (Tabela 8; Gráfico 8) | Disponível; a refazer com a folha da gratificação |
 | Econômica | Peso no orçamento do órgão responsável | Não se aplica | Participação do gasto específico no total empenhado pela SEDUC | 6.2.2 (Gráfico 6) | Disponível |
 | Econômica | Distribuição territorial e carência | Cobertura da pobreza registrada no Cadastro Único, por município (Brasil, 2026a) | Oferta de tempo integral por município (INEP, 2026) | 6.2.1 (Tabela 2; Gráfico 4) | Disponível |
 | Política | Desenho e regras de acesso | Elegibilidade, condicionalidades e regra de proteção (Brasil, 2023; 2024) | Critérios de adesão das escolas, jornada e matriz curricular (Rondônia, 2023; 2024) | 6.3.1 e 6.3.2 | Disponível |
@@ -59,7 +60,7 @@ O Quadro 2 sintetiza a passagem das três mediações às dimensões em que elas
 | Ideológica | Concepções de pobreza, de Estado e de direitos | Objetivos e critérios da Lei nº 14.601/2023 | Finalidades da Lei Complementar nº 1.214/2023 e do modelo Escola da Escolha | 6.4.1 e 6.4.2 | Disponível |
 | Ideológica | Concepção de formação | Não se aplica | Projeto de Vida, protagonismo, empreendedorismo e educação financeira no Referencial Curricular e nas Portarias nº 3.037/2022 e nº 1.861/2024 (Rondônia, 2021; 2022; 2024); Cadernos do ICE e entrevistas (Musiau, 2025) | 6.4.2 (Quadro 4) | Parcial: materiais didáticos de Projeto de Vida a levantar |
 | Condições e resultados | Condições de vida | Somente a renda declarada no Cadastro Único | Não se aplica | 6.2.1 | Limite das fontes |
-| Condições e resultados | Acesso, permanência e desempenho | Não se aplica | IDEB e SAERO das escolas do programa (Rondônia, 2026b; Pontes, 2023; Santos, 2025); rendimento escolar (INEP, 2026) | 6.4.2 (Tabelas 8 a 10) | Parcial: rendimento a levantar |
+| Condições e resultados | Acesso, permanência e desempenho | Não se aplica | IDEB e SAERO das escolas do programa (Rondônia, 2026b; Pontes, 2023; Santos, 2025); rendimento escolar (INEP, 2026) | 6.4.2 (Tabelas 9 a 11) | Parcial: rendimento a levantar |
 
 Fonte: elaboração própria.
 

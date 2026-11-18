@@ -1,4 +1,4 @@
-<!-- Autoria: João Pablo | Status: primeira redação (09/11/2026), a validar com o orientador. Usa apenas dados e páginas já conferidos nos Caps. 4 e 6. Depende ainda de 6.2.3 (confronto econômico) e da folha da gratificação (SEGEP). -->
+<!-- Autoria: João Pablo | Status: primeira redação (09/11/2026), a validar com o orientador. Usa apenas dados e páginas já conferidos nos Caps. 4 e 6. 6.2.3 redigida em 18/11/2026; depende ainda da folha da gratificação (SEGEP). -->
 
 # 7 CONSIDERAÇÕES FINAIS
 

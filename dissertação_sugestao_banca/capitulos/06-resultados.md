@@ -109,7 +109,7 @@ A leitura qualifica a conclusão anterior sem desfazê-la. Medida contra o públ
 
 Há aqui um limite do dado que é também um dado. O Cadastro Único não mede a pobreza da população, mas a pobreza que o Estado registra: a renda é declarada pela família e só existe para a política quando captada pelo cadastro. Em 2022, as famílias em pobreza registrada passam de 106 mil para 153 mil, no mesmo ano em que o total de famílias cadastradas no Estado sobe de 284 mil para 351 mil. O tamanho da carência oscila, assim, com a linha que a define e com o próprio cadastramento. A pobreza que a transferência de renda enfrenta é uma pobreza já mediada pelo Estado, o que remete ao papel do Cadastro Único examinado na mediação política (seção 6.3.1).
 
-A distribuição territorial completa o quadro da mediação econômica. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 4 representa as duas relações. A série municipal da transferência de renda, com famílias atendidas e valor real transferido nos 52 municípios, consta do Apêndice A (Tabela 11).
+A distribuição territorial completa o quadro da mediação econômica. Para uma primeira aproximação empírica, as duas políticas foram medidas contra a mesma base de carência: as famílias em pobreza registradas no Cadastro Único por mil habitantes, em dezembro de 2025. Contra essa base, tomaram-se, nos 52 municípios, a cobertura da transferência de renda, em famílias beneficiárias por mil habitantes na média de 2025, e a oferta de tempo integral, pela proporção de matrículas em jornada integral na educação básica segundo o Censo Escolar de 2025 (INEP, 2026). Cabe uma ressalva de método. O Censo registra toda matrícula em tempo integral, e não apenas a vinculada ao Programa de Educação Integral, de sorte que essa proporção é uma aproximação da presença territorial da educação integral. O Gráfico 4 representa as duas relações. A série municipal da transferência de renda, com famílias atendidas e valor real transferido nos 52 municípios, consta do Apêndice A (Tabela 12).
 
 **Gráfico 4 — Cobertura da transferência de renda e oferta de educação em tempo integral segundo a pobreza registrada no Cadastro Único, nos municípios de Rondônia (2025)**
 
@@ -294,7 +294,45 @@ A mediação econômica autoriza, quanto à educação integral, uma constataç�
 
 ### 6.2.3 O confronto entre as duas políticas: manutenção da vida e formação dos sujeitos
 
-Esta subseção, a ser desenvolvida após a qualificação, reunirá em uma única tabela comparativa as séries anuais apresentadas nas Tabelas 1 e 4: o valor real transferido pela política federal de transferência de renda e o gasto específico com o Programa de Educação Integral, ano a ano, em reais de dezembro de 2025, acompanhados do valor médio por família beneficiária e, quando os registros da SEDUC o permitirem, do valor por escola participante. Um gráfico em índice, com 2019 igual a 100, porá as duas trajetórias no mesmo eixo. O confronto será lido à luz da distinção entre a política que assegura a manutenção imediata da vida e a política de potencial formativo, e encerrará a mediação econômica com a razão entre os dois dispêndios ao longo do recorte. Quando os registros de pagamento da gratificação, solicitados à SEGEP, forem disponibilizados, o confronto será refeito com a folha incorporada ao gasto específico, o que aproximará a medida do custo efetivo da política.
+As subseções anteriores mediram cada política por si. Resta pô-las lado a lado, agora na mesma moeda, e isso exige duas precauções. A primeira é de natureza: as duas grandezas não pertencem ao mesmo ente nem ao mesmo tipo de despesa. A transferência de renda é despesa da União executada no território do Estado, decidida e financiada fora dele; o gasto específico com a educação integral é despesa da Secretaria de Estado da Educação, financiada em parte pela União e, cada vez mais, pelo tesouro estadual (Tabela 5). A segunda é de método: como se anunciou na introdução, o confronto não mede rendimento por unidade de despesa nem elege a política mais barata. O que ele pode mostrar é o movimento relativo das duas despesas, e é nesse movimento que se expressam as prioridades do Estado. A Tabela 8 reúne as duas séries das Tabelas 1 e 4.
+
+**Tabela 8 — Transferência de renda federal e gasto específico com a educação integral em Rondônia, por exercício (2019–2025, em R$ de dezembro de 2025)**
+
+| Exercício | Transferência de renda federal (R$ milhões) | Gasto específico com a educação integral (R$ milhões) | Razão entre as duas | Índice da transferência (2019 = 100) | Índice da educação integral (2019 = 100) |
+|---|---|---|---|---|---|
+| 2019 | 202,8 | 9,88 | 20,5 | 100 | 100 |
+| 2020 | 58,6 | 11,58 | 5,1 | 29 | 117 |
+| 2021 | 124,9 | 12,93 | 9,7 | 62 | 131 |
+| 2022 | 607,6 | 13,98 | 43,5 | 300 | 141 |
+| 2023 | 1.147,4 | 12,76 | 89,9 | 566 | 129 |
+| 2024 | 1.144,4 | 10,79 | 106,1 | 564 | 109 |
+| 2025 | 1.079,0 | 6,75 | 159,7 | 532 | 68 |
+
+Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS e da base do Auxílio Brasil (Brasil, 2026b) e dos registros de execução orçamentária da UG 160001 (SEDUC/RO), Portal da Transparência do Estado de Rondônia (Rondônia, 2026a); deflação pelo IPCA (IBGE), reais de dezembro de 2025.
+
+Nota: a razão divide o valor transferido pelo gasto específico do mesmo exercício. Em 2020 e 2021, a transferência está sob a lacuna do Auxílio Emergencial descrita em 6.2.1, e a razão desses anos subestima a distância real. Na leitura ampla da Tabela 4, que soma ao gasto específico o repasse ordinário às escolas, a razão de 2025 é de 61,8.
+
+A ordem de grandeza é a primeira coisa que a tabela mostra. Em 2019, para cada real do gasto específico com a educação integral, a transferência de renda movia cerca de vinte no Estado; em 2025, cerca de cento e sessenta. No acumulado dos sete exercícios, a transferência somou R$ 4,36 bilhões e o gasto específico, R$ 78,7 milhões, razão de 55,5. Para dimensionar a escala, a transferência de 2025 equivale a cerca de um terço de tudo o que a Secretaria de Estado da Educação empenhou no mesmo ano.
+
+A razão, contudo, não é o achado. Ela compara uma política que transfere renda a mais de cem mil famílias com o componente próprio de uma rede de vinte escolas, e seria sempre grande, qualquer que fosse a prioridade do Estado. O que lhe dá sentido é o fato de que ela cresce por dois movimentos de sinal contrário, que o Gráfico 8 põe no mesmo eixo.
+
+**Gráfico 8 — Transferência de renda federal e gasto específico com a educação integral em Rondônia, em índice (2019–2025, 2019 = 100, valores reais)**
+
+![Gráfico de linhas com dois índices de 2019 a 2025, base 2019 igual a 100. A transferência de renda federal cai a 29 e 62 em 2020 e 2021, na faixa da lacuna do Auxílio Emergencial, sobe a 300 em 2022 e a 566 em 2023, e fica em 564 e 532 em 2024 e 2025. O gasto específico com a educação integral sobe a 117, 131 e 141 entre 2020 e 2022, cai a 129 em 2023 e, depois da linha que marca a Lei Complementar nº 1.214, de dezembro de 2023, a 109 em 2024 e 68 em 2025](../Dados%20pesquisa/graficos_pei/confronto_bf_pei_indice.png)
+
+Fonte: elaboração própria a partir da Tabela 8.
+
+As duas trajetórias atravessam três momentos. Entre 2019 e 2021, a série da transferência está deprimida pela lacuna do Auxílio Emergencial e não admite leitura, enquanto o gasto específico com a educação integral cresce 31% em termos reais. Em 2022 e 2023, a transferência dá o salto examinado em 6.2.1, com a elevação do benefício por família, e chega a 5,7 vezes o valor de 2019; o gasto específico atinge o máximo da série em 2022 e começa a recuar. Entre 2023 e 2025, as duas despesas caem, mas em ritmos sem comparação: a transferência recua 6,0% em termos reais, e o gasto específico, 47,1%. Em 2025, a política de manutenção da vida movimenta mais de cinco vezes o que movimentava em 2019; a política de formação, dois terços.
+
+O resultado se sustenta na leitura ampla. Somado o repasse ordinário às escolas, o investimento na educação integral recua 17,7% entre 2023 e 2025 e só fica acima do patamar de 2019 porque o repasse cresceu enquanto o gasto próprio encolhia (Tabela 4). O que se contrai, em qualquer das duas leituras, é o componente que só existe porque a política existe.
+
+Lido à luz das mediações, o confronto diz algo sobre o Estado e algo sobre a relação entre as políticas. Sobre o Estado, mostra que a prioridade efetivamente assumida, tomado o Estado em sua totalidade federativa, recaiu sobre a reprodução imediata da vida e da força de trabalho, e não sobre a formação dos sujeitos. Essa prioridade, porém, não é decisão de um único ente. A expansão da transferência foi decidida pela União. A contração da educação integral ocorreu na esfera estadual e coincidiu com a retirada do financiamento federal: entre 2023 e 2025, os recursos do FNDE no gasto próprio caíram de R$ 8,02 milhões para R$ 2,14 milhões, e o tesouro estadual, que assumira parte do custeio desde 2022, não compensou a perda, ficando em R$ 4,61 milhões em 2025, abaixo dos R$ 4,74 milhões de 2023 (Tabela 5).
+
+Sobre a relação entre as políticas, o confronto afasta uma leitura que a razão poderia sugerir. A educação integral não perdeu recursos para a transferência de renda: as duas despesas correm em orçamentos de entes distintos, e a expansão de uma não financiou a contração da outra. O dado confirma, no plano econômico, que as duas políticas não são alternativas concorrentes. A distância entre elas não resulta de uma escolha entre renda e escola, mas de duas decisões tomadas em esferas diferentes, que convergem no mesmo sentido: o Estado garante a sobrevivência e deixa a formação a cargo de um financiamento instável e decrescente.
+
+Duas medidas ficam por fazer. A primeira é o gasto por estudante, que exige a série anual de matrículas nas escolas do programa; a composição da rede informada pela Secretaria é de 2026 (Tabela 3) e não serve para dividir o gasto de exercícios anteriores. A segunda é a incorporação da folha da gratificação docente, solicitada à Superintendência Estadual de Gestão de Pessoas. Com ela será possível separar a Gratificação de Incentivo Educacional Integral da gratificação do programa de 2017 e verificar se parte da remuneração do corpo docente das escolas é empenhada em notas genéricas de folha, que o classificador não alcança. Se for, o gasto específico aumenta, e a Tabela 8 será refeita. A ressalva pesa sobretudo sobre 2024 e 2025. A Gratificação de Incentivo Educacional Integral, criada no fim de 2023, não aparece em nenhum histórico de empenho (6.2.2), e parte da retração desses exercícios pode refletir pagamentos que passaram a correr em notas genéricas. Até que a folha o esclareça, a contração de 2024 e 2025 deve ser lida como contração do gasto que o Estado identifica como próprio da política, o que já é, por si, um dado sobre a visibilidade que ele lhe concede.
+
+Encerra-se assim a mediação econômica. Ela estabelece o que o Estado fez com seus recursos, mas não por que o fez nem que concepção de sustentabilidade social essa escolha materializa. Essas perguntas cabem às mediações política e ideológica, examinadas a seguir.
 
 ## 6.3 A mediação política
 
@@ -472,9 +510,9 @@ Do conjunto dessa análise decorre a leitura mais delicada desta mediação, que
 
 Há um modo de submeter essa leitura à prova que não depende de aderir à crítica aqui formulada. A própria Lei Complementar nº 1.214, de 2023, declara, no artigo 1º, que o programa se destina à articulação entre modelo pedagógico e modelo de gestão para fins de elevação dos índices de desempenho. O critério é, ele mesmo, o da racionalidade gerencial que se vem descrevendo. Cabe, então, perguntar o que o programa realiza segundo o padrão que escolheu para si.
 
-Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026b). A Tabela 8 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
+Os dados para responder foram fornecidos pela Gerência de Educação Integral da Secretaria de Estado da Educação (Rondônia, 2026b). A Tabela 9 reúne o Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo, desde o ano de implantação.
 
-**Tabela 8 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
+**Tabela 9 — Índice de Desenvolvimento da Educação Básica do Ensino Médio nas escolas do Programa Escola do Novo Tempo em Rondônia (2017–2023)**
 
 | Município | Escola | 2017 | 2019 | 2021 | 2023 |
 |---|---|---|---|---|---|
@@ -498,9 +536,9 @@ Nota: o travessão indica índice não divulgado para a escola no ano, e não de
 
 Tomadas as nove escolas com observação nos três anos comparáveis, a média sai de 4,56, em 2017, para 4,97, em 2019, e recua a 4,88, em 2023. O ganho concentra-se, portanto, na fase inicial do programa, anterior ao recorte orçamentário desta pesquisa e ainda sustentada pelo financiamento federal, que em 2019 respondia por 90,8% do gasto próprio, conforme a Tabela 5. De 2019 a 2023 não há avanço, e cinco das nove escolas recuam.
 
-A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 9 reúne seus resultados para as escolas do programa entre 2023 e 2025.
+A avaliação estadual permite descer a anos consecutivos e alcançar o período mais recente. O Sistema de Avaliação Educacional de Rondônia afere proficiência em Língua Portuguesa e Matemática, e a Tabela 10 reúne seus resultados para as escolas do programa entre 2023 e 2025.
 
-**Tabela 9 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
+**Tabela 10 — Proficiência média e proporção de estudantes abaixo do básico nas escolas do Programa Escola do Novo Tempo, segundo o Sistema de Avaliação Educacional de Rondônia (2023–2025)**
 
 | Ano | Proficiência em Língua Portuguesa | Abaixo do básico em Língua Portuguesa | Proficiência em Matemática | Abaixo do básico em Matemática |
 |---|---|---|---|---|
@@ -512,7 +550,7 @@ Fonte: elaboração própria a partir da resposta da Gerência de Educação Int
 
 Nota: médias simples das doze escolas com resultado nos três anos, na escala do Sistema de Avaliação da Educação Básica. A décima terceira unidade da rede não foi avaliada em 2023.
 
-**Gráfico 8 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
+**Gráfico 9 — Proficiência média nas escolas do Programa Escola do Novo Tempo, por área (2023–2025)**
 
 ![Proficiência média em Língua Portuguesa e em Matemática nas escolas do Programa Escola do Novo Tempo em Rondônia, entre 2023 e 2025, na escala do Sistema de Avaliação da Educação Básica](../Dados%20pesquisa/graficos_pei/saero_proficiencia_2023_2025.png)
 
@@ -526,9 +564,9 @@ A segunda hipótese é a variação na participação. A proporção média de e
 
 Resta um limite de desenho. Cada edição afere uma turma diferente de estudantes, de modo que a série compara grupos sucessivos, e não a trajetória dos mesmos jovens ao longo do programa. Três pontos em três turmas distintas não autorizam conclusão sobre o efeito da jornada ampliada. Autorizam apenas a constatação de que, no período, a política não produziu melhora acumulada e visível no indicador que a própria Secretaria elegeu para acompanhá-la.
 
-Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 10 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
+Até aqui o exame alcançou apenas o Ensino Médio, etapa do programa de 2017. Resta o outro trilho da política, os Anos Finais do Ensino Fundamental, que o Programa de Educação Integral assumiu em 2023 e cuja avaliação dispõe de um único ano. A Tabela 11 reúne o resultado de 2025 nas doze escolas avaliadas, confrontado com a média estadual da etapa.
 
-**Tabela 10 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
+**Tabela 11 — Proficiência no 9º ano nas escolas do Programa de Educação Integral e no conjunto da rede estadual de Rondônia (2025)**
 
 | Área | Escolas do programa | Rede estadual | Escolas acima da média estadual | Abaixo do básico | Escolas que alcançam o padrão proficiente |
 |---|---|---|---|---|---|
@@ -549,7 +587,7 @@ Lida em seu conjunto, a mediação ideológica revela um padrão que atravessa a
 
 ## 6.5 A articulação das mediações
 
-As três mediações permitem agora enfrentar o problema formulado na introdução sem eleger uma política vencedora. O Bolsa Família e a educação integral não são equivalentes nem concorrentes: são formas de intervenção do Estado sobre dimensões distintas da reprodução social, e é na relação entre elas que suas contradições, limites e possibilidades se tornam visíveis. Esta primeira redação depende ainda do confronto econômico da subseção 6.2.3.
+As três mediações permitem agora enfrentar o problema formulado na introdução sem eleger uma política vencedora. O Bolsa Família e a educação integral não são equivalentes nem concorrentes: são formas de intervenção do Estado sobre dimensões distintas da reprodução social, e é na relação entre elas que suas contradições, limites e possibilidades se tornam visíveis. O confronto econômico da subseção 6.2.3 mostrou que as duas despesas se separam a partir de 2022 e que essa separação não resulta de disputa entre elas por um mesmo orçamento.
 
 A transferência de renda incide sobre a preservação da vida e a reprodução da força de trabalho. Sua expansão é real: o valor médio por família passou de R$ 218, em 2019, para R$ 733, em 2024, a cobertura da pobreza registrada chegou a 108,5% em 2025, e o repasse acompanha a pobreza municipal quase ponto a ponto (r = 0,97). Sua forma, porém, é focalizada e condicionada, e seu alcance se detém na privação imediata: o programa ameniza a pobreza sem tocar as determinações de classe que a reproduzem, e nesse sentido acomoda as desigualdades.
 
@@ -563,5 +601,5 @@ O que as fontes mostram é um ponto de encontro: o estudante de baixa renda, cuj
 
 Os limites, portanto, não são os de uma política diante da outra, mas os de ambas diante das relações que reproduzem as desigualdades. As possibilidades tampouco estão dadas. A sustentabilidade social efetiva permanece um horizonte que exige financiamento próprio e estável, formação de horizonte politécnico e presença nos territórios de maior carência, além da manutenção da renda que a torna possível. Rondônia não desconhece essa alternativa, pois formulou a educação integral politécnica na experiência de Ariquemes (Maciel et al., 2024, p. 1) e não a sustentou.
 
-<!-- 6.5 depende de: (a) confronto econômico de 6.2.3; (b) discussão das mediações política e ideológica com o orientador (áudio de 07/09/2026); (c) critério dele para substituir o termo 'desenho'. -->
+<!-- 6.5 depende de: (a) confronto econômico de 6.2.3 (redigido em 18/11/2026); (b) discussão das mediações política e ideológica com o orientador (áudio de 07/09/2026); (c) critério dele para substituir o termo 'desenho'. -->
 <!-- GANCHOS de 6.2/6.3 já honrados em 6.3.1 e 6.3.2 (classificação de polo + distinção ideia/implementação do PEI). Em 6.4, retomar: BF = sobrevivência (neoliberal na forma, redistributivo no efeito); PEI-RO = ideia contra-hegemônica capturada pelo desenho neoliberal. -->

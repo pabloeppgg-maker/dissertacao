@@ -789,10 +789,11 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             longquote(s.lstrip(">").strip())
         elif re.match(r"^\*\*Tabela\b", s):
             legenda = "Tabela"
-            centered_bold(s, estilo="Legenda-Tabela")
+            centered_bold(s, estilo="Legenda-Tabela").paragraph_format.keep_with_next = True
         elif re.match(r"^\*\*(Quadro|Gráfico|Figura)\b", s):
             legenda = re.match(r"^\*\*(\w+)", s).group(1)
-            centered_bold(s, estilo="Legenda-Ilustracao")
+            # legenda presa à ilustração: não fica sozinha no pé da página
+            centered_bold(s, estilo="Legenda-Ilustracao").paragraph_format.keep_with_next = True
         elif s.startswith(("Fonte:", "Legenda:", "Nota:")):
             small_caption(s)
         else:
