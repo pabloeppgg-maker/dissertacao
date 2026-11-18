@@ -2,7 +2,7 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-18.docx` (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-18-v2.docx` (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
 
 ## Alterações de 18/11/2026: o gasto volta ao problema e ao título
 
