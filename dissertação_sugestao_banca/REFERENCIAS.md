@@ -10,6 +10,8 @@ BRAGGIO, Ana Karine; SILVA, Rosangela da. O projeto de vida no Novo Ensino Médi
 
 BRANDÃO, André Augusto. Conceitos e coisas: Robert Castel, a "desfiliação" e a pobreza urbana no Brasil. **Emancipação**, Ponta Grossa, v. 2, n. 1, p. 141-157, 2002.
 
+BRASIL. Casa Civil. **Exposição de Motivos nº 47/C.CIVIL-PR, de 20 de outubro de 2003**. Submete à Presidência da República a proposta de Medida Provisória que cria o Programa Bolsa Família. Brasília, DF: Presidência da República, 2003. Não paginado. Disponível em: https://www.planalto.gov.br/ccivil_03/Exm/2003/EM47-CCIVIL-03.htm. Acesso em: 19 nov. 2026.
+
 BRASIL. Lei nº 10.836, de 9 de janeiro de 2004. Cria o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 12 jan. 2004.
 
 BRASIL. Decreto nº 9.396, de 30 de maio de 2018. Altera o Decreto nº 5.209, de 17 de setembro de 2004, e o Decreto nº 7.492, de 2 de junho de 2011, para reajustar valores referenciais de caracterização das situações de pobreza e de extrema pobreza e os de benefícios do Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 1 jun. 2018.
@@ -22,9 +24,15 @@ BRASIL. Ministério da Economia. Secretaria do Tesouro Nacional. **Portaria nº 
 
 BRASIL. Decreto nº 11.013, de 29 de março de 2022. Altera o Decreto nº 10.852, de 8 de novembro de 2021, que regulamenta o Programa Auxílio Brasil. **Diário Oficial da União**: seção 1, edição extra, Brasília, DF, 29 mar. 2022.
 
-BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 20 jun. 2023.
+BRASIL. Lei nº 14.601, de 19 de junho de 2023. Institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 20 jun. 2023a.
+
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; Ministério do Planejamento e Orçamento; Ministério da Fazenda. **Exposição de Motivos Interministerial nº 00006/2023 MDS MPO MF, de 1º de março de 2023**. Submete à Presidência da República a proposta de Medida Provisória que institui o Programa Bolsa Família. Brasília, DF: Presidência da República, 2023b. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Exm/Exm-1164-23.pdf. Acesso em: 19 nov. 2026.
 
 BRASIL. Decreto nº 12.064, de 17 de junho de 2024. Regulamenta a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, 18 jun. 2024.
+
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **Informe Bolsa Família nº 73**: publicada nova Portaria de Gestão de Condicionalidades do Programa Bolsa Família. Brasília, DF: MDS, 24 fev. 2025a. Disponível em: https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/informes/2025/informe_bolsa_familia_n_73.pdf. Acesso em: 19 nov. 2026.
+
+BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. Portaria MDS nº 1.058, de 18 de fevereiro de 2025. Regulamenta a gestão de condicionalidades do Programa Bolsa Família. **Diário Oficial da União**: seção 1, Brasília, DF, n. 35, p. 32, 19 fev. 2025b. Texto alterado pela Portaria MDS nº 1.095, de 2 de julho de 2025.
 
 BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. **Matriz de Informação Social (MI Social)**: indicadores municipais do Cadastro Único e do Programa Bolsa Família. Brasília, DF: MDS, 2026a. Disponível em: https://aplicacoes.mds.gov.br/sagi/servicos/misocial. Acesso em: 25 set. 2026.
 

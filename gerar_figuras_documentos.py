@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figuras 2 a 7 da seção 6.4.2: recortes dos documentos oficiais da SEDUC/RO.
+"""Figuras 2 a 10 do Cap. 6: recortes de documentos oficiais (SEDUC/RO na 6.4.2; Bolsa Família na 6.3.1 e 6.4.1).
 
 Recorta, por localização do texto, os trechos citados das Portarias SEDUC nº 1.861/2024
 e nº 3.037/2022 e do caderno de Projeto de Vida do 3º ano, e marca em amarelo os
@@ -67,3 +67,22 @@ recorte('pv3', 99, '1. As suas oportunidades', 'de grande aplicação prática',
                    ('3 Resposta pessoal', 'condições financeiras para estudar')])
 recorte('pv3', 105, 'Construindo os próprios caminhos', 'nenhum emprego.', 'fig_pv3_precarizacao.png', x=(55, 530),
         destaques=[('Porém, parece que', 'tecnologias disruptivas')])
+
+# ---- Bolsa Família (seções 6.3.1 e 6.4.1): documentos oficiais da União
+N = '//arquivo.AD.SEPOG.RO.GOV.BR/User_Profiles$/01271726297/Desktop/dissertação/literatura/normas-bolsa-familia/'
+docs.update({
+    'em2003': N + 'Brasil - 2003 - Exposicao de Motivos EM 47 C.CIVIL-PR MP 132 cria o Bolsa Familia.pdf',
+    'emi2023': N + 'Brasil - 2023 - Exposicao de Motivos EMI 6 MDS MPO MF MP 1164 recria o Bolsa Familia.pdf',
+    'p1058': N + 'Brasil - 2025 - Portaria MDS 1058 gestao de condicionalidades do Bolsa Familia.pdf',
+})
+recorte('p1058', 4, 'Art. 15. As famílias', '§ 1º A aplicação do alerta', 'fig_bf_portaria1058_efeitos.png', x=(70, 775),
+        destaques=[('I - alerta', 'IV - cancelamento')])
+recorte('em2003', 2, 'Para recebimento desses benefícios', 'famílias em suas capacidades', 'fig_bf_em2003_investimento.png', x=(75, 525), margem=17,
+        destaques=[('facilitar a superação da pobreza', 'famílias em suas capacidades')])
+recorte('emi2023', 4, 'A presente proposta de Medida', 'superarem vulnerabilidades', 'fig_bf_emi2023_capital_humano.png', x=(75, 525),
+        destaques=[('Programa, reforçando', 'reprodução da pobreza.'), ('fundamental para o desenvolvimento', 'e adolescentes, visando')])
+# a margem de 17 pt traz um resto da linha anterior no topo: retira-se
+from PIL import Image, ImageDraw
+_p = os.path.join(OUT, 'fig_bf_em2003_investimento.png'); _i = Image.open(_p)
+_i = _i.crop((0, 30, _i.width, _i.height)); ImageDraw.Draw(_i).rectangle([0, 0, _i.width - 1, _i.height - 1], outline=(150, 150, 150), width=2)
+_i.save(_p, dpi=(DPI, DPI))
