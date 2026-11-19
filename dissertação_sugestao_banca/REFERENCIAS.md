@@ -64,6 +64,8 @@ FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquis
 
 GIL, Antônio Carlos. **Métodos e técnicas de pesquisa social**. 7. ed. São Paulo: Atlas, 2019.
 
+GONÇALVES, Marilene Parente; BARRETO, Ketnen Rose M.; MARTINS, Valter. Trajetória do Bolsa Família e a recomposição das estratégias de superação da fome no Brasil. **Princípios**, São Paulo, n. 169, p. 105-123, jan./abr. 2024. DOI: 10.4322/principios.2675-6609.2024.169.007.
+
 GRAMSCI, Antonio. **Concepção dialética da história**. Rio de Janeiro: Civilização Brasileira, 1968.
 
 GRAMSCI, Antonio. **Os intelectuais e a organização da cultura**. Rio de Janeiro: Civilização Brasileira, 1982.

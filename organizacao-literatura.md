@@ -197,3 +197,9 @@ O autor não teve acesso ao livro *As metamorfoses da questão social*; Castel �
 | Brandao - 2002 - Conceitos e coisas Robert Castel a desfiliacao e a pobreza urbana.pdf | 2.2 e 6.4.1 | cap2, cap6 | PDF p. 1 = p. 141 (*Emancipação*, v. 2, n. 1) |
 | Diogenes - 2012 - Coesao social em Robert Castel.pdf | 2.2 | cap2 | PDF p. 1 = p. 11 (*Sociedade em Debate*, v. 18, n. 2); usa a 5ª ed. do livro (Vozes, 2005) |
 | Maciel - 2019 - Exclusao ou desfiliacao social Robert Castel.pdf (Fabrício Maciel) | 2.2 e 6.4.1 | cap2, cap6 | PDF p. 1 = p. 94 (*Terceiro Milênio*, v. 12, n. 1) |
+
+## Inclusão de 19/11/2026 (versão `dissertação_sugestao_banca/`)
+
+| Arquivo | Origem | Citado em | Subpastas | Paginação |
+|---|---|---|---|---|
+| Goncalves, Barreto e Martins - 2024 - Trajetoria do Bolsa Familia e a recomposicao das estrategias de superacao da fome.pdf | `artigos não citados/nilson,+Princípios+169_7_pags105-123.pdf` (cópias com o mesmo hash; o original ainda está em `artigos não citados/`, à espera de decisão do autor) | 4.1.1, 6.3.1 e 6.4.1 | cap4, cap6 | PDF p. 1 = p. 105 (*Princípios*, n. 169, p. 105-123) |
