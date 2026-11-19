@@ -162,6 +162,10 @@ RONDÔNIA. Controladoria-Geral do Estado. **Portal da Transparência do Estado d
 
 RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. **Resposta à solicitação de acesso às informações e aos dados**: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026b. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
 
+RONDÔNIA. Secretaria de Estado da Educação. **Projeto de Vida**: 1º ano do Ensino Médio. Caderno do professor. Porto Velho: SEDUC, 2026c. Processo SEI nº 0029.006877/2026-33.
+
+RONDÔNIA. Secretaria de Estado da Educação. **Referencial pedagógico de Projeto de Vida**: 3º ano do Ensino Médio. Porto Velho: SEDUC, 2026d. Versão final de 3 fev. 2026.
+
 SACHS, Ignacy. **Desenvolvimento**: includente, sustentável, sustentado. Rio de Janeiro: Garamond, 2004.
 
 SANTOS, Elaine. Saero 2024: revelando indicadores e celebrando o avanço da educação em Rondônia. **Governo do Estado de Rondônia**, Porto Velho, 13 jun. 2025. Disponível em: https://rondonia.ro.gov.br/saero-2024-revelando-indicadores-e-celebrando-o-avanco-da-educacao-em-rondonia/. Acesso em: 25 set. 2026.
