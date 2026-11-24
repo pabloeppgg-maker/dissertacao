@@ -2,7 +2,19 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-19-v4.docx` (com os documentos do Bolsa Família; o anterior é o `..._2026-11-19-v3.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24.docx` (com a tabela municipal do E23; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 24/11/2026: tabela municipal (E23)
+
+A banca pediu, por município, população, famílias no Cadastro Único, famílias beneficiárias, cobertura, valor transferido e indicadores de pobreza.
+
+- **Tabela 3** (nova, 6.2.1, depois do Gráfico 4): os 52 municípios ordenados pelas famílias em pobreza no Cadastro Único (dez/2025) por mil habitantes e reunidos em quartis de 13. Indicadores como razão de somas.
+- **Quatro parágrafos de leitura:** (1) o quartil mais pobre tem pobreza mais profunda (57,6% de extrema pobreza entre os pobres, contra 32,4%); (2) a transferência é mais densa nele (111,8 atendidas por mil hab., R$ 936 por habitante, 54,2% do valor do Estado), mas a razão atendidas/em pobreza é a menor (104,0% contra 137,7%); (3) leitura cautelosa: compatível com a regra de proteção da Lei nº 14.601/2023, sem separá-la de outros fatores; (4) no ensino médio, 4,5% das matrículas em tempo integral no quartil mais pobre contra 12,0% a 13,4% nos demais (5,0% sem Porto Velho), ligado à hipótese da inter-relação.
+- **Apêndice B** (novo, Tabela 15): os 52 municípios, com população, CadÚnico, em pobreza, pobreza por mil hab., atendidas, razão atendidas/em pobreza e valor por habitante.
+- Quadro 2 (Cap. 5) atualizado. Tabelas 3 a 13 passaram a 4 a 14, também nas remissões.
+- **Gerador:** as Tabelas passaram a ter colunas proporcionais ao texto, como os Quadros; antes tinham colunas iguais, e a Tabela 3 quebrava números no meio. As tabelas antigas foram conferidas no PDF.
+- Script `../tabela_municipal_bf_pobreza.py`, que só cruza bases já existentes (CadÚnico, VIS Data, Censo 2022, Censo Escolar 2025). Verificador ABNT `OK`, 98 referências; Word com 148 páginas.
+- **A validar com o orientador:** a leitura da razão atendidas/em pobreza acima de 100% e a ligação com a hipótese no último parágrafo.
 
 ## Alterações de 18/11/2026: o gasto volta ao problema e ao título
 

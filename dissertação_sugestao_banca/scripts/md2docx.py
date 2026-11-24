@@ -349,7 +349,7 @@ def make_table(rows, com_borda=True, aberta=False):
                     run.bold = True
             if ri == 0 and com_borda:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    if com_borda and not aberta:
+    if com_borda:   # Quadros e Tabelas: colunas proporcionais ao texto (Tabela 3 e Apêndice B, 24/11)
         larguras_do_quadro(t, rows, ncol)
     return t
 
