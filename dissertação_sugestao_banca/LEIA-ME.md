@@ -2,7 +2,17 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v3.docx` (com a tabela municipal do E23, a 3.5 ampliada e o rendimento escolar do E27; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v4.docx` (com a tabela municipal do E23, a 3.5 ampliada, o rendimento escolar do E27 e as relações de força do E25; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 24/11/2026 (fim do dia): relações de força na educação integral (E25)
+
+Cinco parágrafos novos em 6.3.2, antes do Quadro 3, com fontes primárias públicas:
+- **A lei veio depois do programa:** o PEI foi implantado em 2023, em nove escolas de sete municípios (Rondônia, 2023e), e professores relataram em junho de 2023 uma transição "abrupta, sem legislação normativa e unificadora" (SINTERO, 2024).
+- **Tramitação:** a Mensagem nº 235, assinada na manhã de 13/12/2023, pedia "pronta aprovação" (Rondônia, 2023b, p. 2); na tarde do mesmo dia, em sessão extraordinária remota, o projeto foi aprovado por 20 a 0, com outros projetos do Executivo (Rondônia, 2023c, f. 1, 8); o parecer só tratou de técnica legislativa e constitucionalidade, e "Não havendo quem queira discutir" (Rondônia, 2023d).
+- **Leitura:** o conteúdo foi definido no Executivo, e o Legislativo ratificou, como faz esperar a arena distributiva de Lowi (Quadro 3); é a forma institucional do consenso passivo de 6.4.2. Ressalva: a negociação fora dos registros públicos não foi observada.
+- **Onde está o conflito:** a Indicação nº 1.600/2023 (Crispin, 2023) pede gratificação de dedicação exclusiva; o SINTERO levou ao MPRO falta de formação, materiais, conectividade, sobrecarga e estrutura, e em jan./2024 a gratificação seguia sem pagamento. As forças organizadas disputam condições e remuneração, não o modelo de formação.
+- Quadro 3 (linha da arena), Quadro 2 (correlação de forças) e 7.2 atualizados. Referências: 106; a LC 1.214 passou a Rondônia (2023a) em todas as citações.
+- **A validar com o orientador:** a leitura do consenso como "codificado em norma" e o enquadramento na arena distributiva.
 
 ## Alterações de 24/11/2026 (noite): rendimento escolar (E27, E28)
 

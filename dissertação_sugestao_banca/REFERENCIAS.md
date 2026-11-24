@@ -54,6 +54,8 @@ CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliber
 
 CRESWELL, John W. **Projeto de pesquisa**: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
 
+CRISPIN, Ismael. **Indicação nº 1.600/2023**. Indica ao Poder Executivo, extensivo à Casa Civil e à Secretaria de Estado da Educação, implantar Gratificação de Dedicação Exclusiva - GDE para os professores em efetivo exercício de docência nas escolas de tempo integral do Estado de Rondônia. Porto Velho: Assembleia Legislativa do Estado de Rondônia, 2023. Plenário das Deliberações, 29 ago. 2023. Disponível em: http://sapl.al.ro.leg.br/media/sapl/public/materialegislativa/2023/33812/indic._1600_seduc_gratif._exclusiva_tempo_integral.pdf. Acesso em: 24 nov. 2026.
+
 CURY, Carlos Roberto Jamil. **Educação e contradição**: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
 
 DEMOGALSKI, Tiffany; SILVA, Monica Ribeiro da. O Instituto Ayrton Senna e a reforma do ensino médio: uma análise dos materiais produzidos para o Ensino Médio Integral de Tempo Integral (EMITI) em Santa Catarina. **Revista Exitus**, Santarém, v. 13, p. 1-22, e023045, 2023. DOI: 10.24065/2237-9460.2023v13n1ID2216.
@@ -166,7 +168,15 @@ RONDÔNIA. Secretaria de Estado da Educação. **Referencial curricular para o e
 
 RONDÔNIA. Secretaria de Estado da Educação. **Portaria nº 3.037, de 31 de março de 2022**. Implanta as matrizes curriculares unificadas do Novo Ensino Médio nas escolas da rede pública estadual de ensino e orienta o desenvolvimento do currículo nas diferentes modalidades de ensino e formas de oferta dessa etapa. Porto Velho: SEDUC, 2022.
 
-RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. **Diário Oficial do Estado de Rondônia**, Porto Velho, 21 dez. 2023.
+RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Programa de Educação Integral — PEI no âmbito do Estado de Rondônia e revoga a Lei nº 4.202, de 2017. **Diário Oficial do Estado de Rondônia**, Porto Velho, 21 dez. 2023a.
+
+RONDÔNIA. Governadoria. **Mensagem nº 235, de 12 de dezembro de 2023**. Encaminha à Assembleia Legislativa o Projeto de Lei Complementar que institui o Programa de Educação Integral - PEI. Porto Velho: Casa Civil, 2023b. Processo SEI nº 0029.021039/2023-47. Disponível em: https://ditel.casacivil.ro.gov.br/cotel/Livros/Files/LC1214%20-%20PL.pdf. Acesso em: 24 nov. 2026.
+
+RONDÔNIA. Assembleia Legislativa. **Ata nº 096, da 43ª Sessão Extraordinária da 1ª Sessão Legislativa Ordinária da 11ª Legislatura**. Porto Velho: ALE-RO, 2023c. Sessão de 13 dez. 2023. Disponível em: http://sapl.al.ro.leg.br/media/sapl/public/sessaoplenaria/1496/ata/ata_da_43a_sessao_extra_1a_sessao_legis_ordinaria_11a_legislatura_.pdf. Acesso em: 24 nov. 2026.
+
+RONDÔNIA. Assembleia Legislativa. **Notas taquigráficas da 43ª Sessão Extraordinária**: parecer em plenário ao Projeto de Lei Complementar nº 44/2023. Porto Velho: ALE-RO, 2023d. Sessão de 13 dez. 2023. Disponível em: http://sapl.al.ro.leg.br/media/sapl/public/documentoacessorio/2023/1811/plc_44.2023.docx. Acesso em: 24 nov. 2026.
+
+RONDÔNIA. Secretaria de Estado da Educação. Escolas estaduais de Rondônia atuam com o ensino do "Programa de Educação Integral". **Portal do Governo do Estado de Rondônia**, Porto Velho, 18 dez. 2023e. Disponível em: https://rondonia.ro.gov.br/escolas-estaduais-de-rondonia-atuam-com-o-ensino-do-programa-de-educacao-integral/. Acesso em: 24 nov. 2026.
 
 RONDÔNIA. Secretaria de Estado da Educação. **Portaria nº 1.861, de 15 de fevereiro de 2024**. Regulamenta o Programa de Educação Integral. Porto Velho: SEDUC, 2024.
 
@@ -193,6 +203,8 @@ SEN, Amartya. **Desenvolvimento como liberdade**. São Paulo: Companhia das Letr
 SILVA, Cintia Adélia da. **Trabalho e educação**: o sistema estadual de educação integral frente às mudanças do mundo do trabalho na Zona Franca de Manaus. 2023. Tese (Doutorado em Educação) — Universidade Federal do Amazonas, Manaus, 2023.
 
 SILVA, Fernando Xavier; JACOMINI, Marcia Aparecida. Relação público-privado na educação: produção acadêmica sobre o Instituto Ayrton Senna (2002-2015). **Revista Diálogo Educacional**, Curitiba, v. 18, n. 58, p. 922-948, jul./set. 2018. DOI: 10.7213/1981-416X.18.058.AO03.
+
+SINTERO. SINTERO apresenta as dificuldades enfrentadas pelas/pelos profissionais do PEI em reunião com MPRO e Seduc. **Tudo Rondônia**, Porto Velho, 27 jan. 2024. Disponível em: https://www.tudorondonia.com/noticias/sintero-apresenta-as-dificuldades-enfrentadas-pelas-pelos-profissionais-do-pei-em-reuniao-com-mpro-e-seduc,117658.shtml. Acesso em: 24 nov. 2026.
 
 SOUZA, Celina. Políticas públicas: uma revisão da literatura. **Sociologias**, Porto Alegre, ano 8, n. 16, p. 20-45, jul./dez. 2006.
 

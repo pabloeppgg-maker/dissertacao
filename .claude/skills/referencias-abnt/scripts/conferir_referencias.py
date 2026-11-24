@@ -138,7 +138,10 @@ def main():
     for r in refs:
         sob, anos = sobrenome(r), anos_da_ref(r)
         citados = cit_por_sobrenome.get(sob, set())
-        ano = next((a for a in anos if a in citados), anos[-1] if anos else "")
+        # ano com letra (2023a) prevalece: um ano citado no título, como "revoga a Lei
+        # nº 4.202, de 2017", não pode tomar o lugar do ano de publicação
+        ano = (next((a for a in anos if a in citados and a[-1].isalpha()), None)
+               or next((a for a in anos if a in citados), anos[-1] if anos else ""))
         info.append((entrada(r), ano, sob, r))
 
     # ---------------------------------------------------------------- ordem

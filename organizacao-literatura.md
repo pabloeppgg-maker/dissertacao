@@ -207,3 +207,7 @@ O autor não teve acesso ao livro *As metamorfoses da questão social*; Castel �
 ## Inclusão de 24/11/2026 (versão `dissertação_sugestao_banca/`)
 
 - `artigos citados/cap3-sustentabilidade-social/Maciel, Jacomeli e Brasileiro - 2017 - Fundamentos da educacao integral politecnica da teoria a pratica.pdf`: cópia do PDF de `banca-qualificacao/` (indicação da banca), citado na seção 3.5 (p. 475-477, 481, 482 e 485).
+
+## Inclusão de 24/11/2026 (versão `dissertação_sugestao_banca/`): relações de força (E25)
+
+- Pasta nova `relacoes-de-forca-pei/`: Mensagem nº 235/2023 com o PLC 44/2023; ata e notas taquigráficas da 43ª Sessão Extraordinária da ALE-RO (13/12/2023); Indicação nº 1.600/2023; matéria do SINTERO (Tudo Rondônia, 27/01/2024) e notícia da SEDUC de 18/12/2023, as duas em HTML. Citados em 6.3.2.
