@@ -110,6 +110,8 @@ MACIEL, Antônio Carlos. **Trabalho e educação entre a economia clássica e a 
 
 MACIEL, Antônio Carlos. **O método histórico-crítico de produção acadêmica**: elementos didáticos para o trabalho pedagógico em sala de aula. Teresina: Alumia, 2023.
 
+MACIEL, Antônio Carlos; JACOMELI, Mara Regina Martins; BRASILEIRO, Tânia Suely Azevedo. Fundamentos da educação integral politécnica: da teoria à prática. **Educação & Sociedade**, Campinas, v. 38, n. 139, p. 473-488, abr./jun. 2017. DOI: 10.1590/ES0101-73302017158639.
+
 MACIEL, Antônio Carlos; SILVA, Cintia Adélia da; FRUTUOSO, Claudinei; RÉGIS, Antônio Lemos. O Projeto Burareiro de Educação Integral: contribuições teóricas de uma experiência pedagógica na Amazônia. **Revista de Estudos Interdisciplinares**, v. 6, n. 1, p. 1-22, 2024. DOI: 10.56579/rei.v6i1.1085.
 
 MACIEL, Fabrício. Trabalho e vulnerabilidade: a questão social na obra de Robert Castel. **Vértices**, Campos dos Goytacazes, v. 16, n. 2, p. 113-128, maio/ago. 2014. DOI: 10.5935/1809-2667.20140021.

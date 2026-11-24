@@ -2,7 +2,18 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24.docx` (com a tabela municipal do E23; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v2.docx` (com a tabela municipal do E23 e a 3.5 ampliada; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 24/11/2026 (tarde): seção 3.5 ampliada (E10, E11, E29)
+
+Estrutura validada pelo autor antes da redação. Fonte nova: **Maciel, Jacomeli e Brasileiro (2017)**, *Educação & Sociedade*, v. 38, n. 139, indicação da banca (`literatura/banca-qualificacao/`, copiado para `artigos citados/cap3-sustentabilidade-social/`).
+
+- **Estatuto (E10):** o primeiro parágrafo deixa de dizer que a categoria é construída "pela própria pesquisa" sem antecedente. Ela tem uma primeira formulação, "condições sustentáveis de existência" (Braga; Maciel, 2009 apud Maciel; Jacomeli; Brasileiro, 2017, p. 481), oposta ao ecodesenvolvimento (p. 485). A pesquisa herda a base material e o horizonte de superação e desloca a categoria da escola para duas políticas de Estado.
+- **Passagem (E11) e hipótese:** as duas dimensões do Burareiro, condições de existência (refeições, uniforme, saúde; a refeição "impacta diretamente no aumento de renda da família", p. 482) e formação politécnica. A inter-relação renda × formação fica inscrita na categoria; nas políticas atuais, as duas dimensões se separam em dois entes e dois orçamentos.
+- **Omnilateralidade (E29):** quatro dimensões (Marx mais a política, p. 475-476); politecnia como "princípio pedagógico" que visa ao desenvolvimento omnilateral (p. 476); integridade humana "até o limite possível" (p. 485).
+- **Critério para 6.4.2:** o tempo integral "não se enquadra" na politecnia e tende ao caráter compensador (p. 477).
+- Nove citações diretas conferidas no PDF (texto e página). Referências: 99; verificador ABNT `OK`. Word com 149 páginas.
+- **A validar com o orientador:** a leitura do próprio texto dele como "primeira formulação" da categoria e o deslocamento proposto.
 
 ## Alterações de 24/11/2026: tabela municipal (E23)
 

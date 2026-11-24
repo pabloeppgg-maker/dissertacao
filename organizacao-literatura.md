@@ -203,3 +203,7 @@ O autor não teve acesso ao livro *As metamorfoses da questão social*; Castel �
 | Arquivo | Origem | Citado em | Subpastas | Paginação |
 |---|---|---|---|---|
 | Goncalves, Barreto e Martins - 2024 - Trajetoria do Bolsa Familia e a recomposicao das estrategias de superacao da fome.pdf | `artigos não citados/nilson,+Princípios+169_7_pags105-123.pdf` (cópias com o mesmo hash; o original ainda está em `artigos não citados/`, à espera de decisão do autor) | 4.1.1, 6.3.1 e 6.4.1 | cap4, cap6 | PDF p. 1 = p. 105 (*Princípios*, n. 169, p. 105-123) |
+
+## Inclusão de 24/11/2026 (versão `dissertação_sugestao_banca/`)
+
+- `artigos citados/cap3-sustentabilidade-social/Maciel, Jacomeli e Brasileiro - 2017 - Fundamentos da educacao integral politecnica da teoria a pratica.pdf`: cópia do PDF de `banca-qualificacao/` (indicação da banca), citado na seção 3.5 (p. 475-477, 481, 482 e 485).
