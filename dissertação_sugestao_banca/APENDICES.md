@@ -3,7 +3,7 @@
 
 # APÊNDICE A — Transferência de renda federal por município de Rondônia (2019 e 2025)
 
-**Tabela 14 — Famílias atendidas e valor real transferido pela política federal de transferência de renda nos 52 municípios de Rondônia (2019 e 2025, em R$ de dezembro de 2025)**
+**Tabela 15 — Famílias atendidas e valor real transferido pela política federal de transferência de renda nos 52 municípios de Rondônia (2019 e 2025, em R$ de dezembro de 2025)**
 
 | Município | Famílias/mês 2019 | R$ mil 2019 | Famílias/mês 2025 | R$ mil 2025 | Var. real (%) | Part. 2025 (%) |
 |---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Nota: famílias/mês é a média mensal do exercício. Os municípios estão ord
 
 # APÊNDICE B — Pobreza registrada e transferência de renda federal por município de Rondônia (2025)
 
-**Tabela 15 — População, famílias no Cadastro Único, famílias em pobreza e transferência de renda federal nos 52 municípios de Rondônia (2025, em R$ de dezembro de 2025)**
+**Tabela 16 — População, famílias no Cadastro Único, famílias em pobreza e transferência de renda federal nos 52 municípios de Rondônia (2025, em R$ de dezembro de 2025)**
 
 | Município | Pop. 2022 | CadÚnico | Em pobreza | Pobreza por mil hab. | Atendidas | Atendidas / pobreza (%) | R$ por hab. |
 |---|---|---|---|---|---|---|---|
@@ -129,4 +129,4 @@ Nota: famílias/mês é a média mensal do exercício. Os municípios estão ord
 
 Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b) e da população residente do Censo Demográfico 2022 (IBGE, 2023); deflação pelo IPCA (IBGE, 2026), reais de dezembro de 2025.
 
-Nota: Pop. 2022 é a população residente no Censo Demográfico 2022. CadÚnico e Em pobreza são as famílias inscritas no Cadastro Único e as em pobreza, inclusive extrema pobreza, em dezembro de 2025; Atendidas, as famílias beneficiárias na média mensal de 2025; R$ por hab., o valor real transferido em 2025 por habitante; o total por município está na Tabela 14. Os municípios estão ordenados pelas famílias em pobreza por mil habitantes; cada bloco de 13 linhas forma um quartil da Tabela 3.
+Nota: Pop. 2022 é a população residente no Censo Demográfico 2022. CadÚnico e Em pobreza são as famílias inscritas no Cadastro Único e as em pobreza, inclusive extrema pobreza, em dezembro de 2025; Atendidas, as famílias beneficiárias na média mensal de 2025; R$ por hab., o valor real transferido em 2025 por habitante; o total por município está na Tabela 15. Os municípios estão ordenados pelas famílias em pobreza por mil habitantes; cada bloco de 13 linhas forma um quartil da Tabela 3.

@@ -50,7 +50,7 @@ Confirma-se a distinção de funções. O Bolsa Família realiza uma sustentabil
 
 Complexifica-se a parte referente à educação integral. A possibilidade emancipatória não é falseada pelos dados, mas a forma concreta assumida em Rondônia a deixa, em larga medida, por realizar, e por duas vias convergentes: a apropriação da concepção formativa por um modelo de origem privada e a retração do financiamento próprio. A política de maior potencial formativo é também a que menos recebe e a que chega menos aos territórios mais pobres.
 
-Fica sem teste a inter-relação entre as duas. Não há dado público que cruze beneficiários do Bolsa Família e matrículas no tempo integral. O indício reunido, a defesa de uma bolsa de permanência por professores do próprio programa (Musiau, 2025, p. 71-73), mostra que a renda é reconhecida como condição da permanência, mas não mede em que proporção uma política sustenta a outra.
+Fica sem teste a inter-relação entre as duas. Não há dado público que cruze beneficiários do Bolsa Família e matrículas no tempo integral. O indício reunido, a defesa de uma bolsa de permanência por professores do próprio programa (Musiau, 2025, p. 71-73), mostra que a renda é reconhecida como condição da permanência, mas não mede em que proporção uma política sustenta a outra. As taxas de rendimento acrescentam um segundo indício, também indireto: as escolas do programa têm menos abandono do que as demais escolas estaduais, mas sua matrícula de Ensino Médio caiu 31,7% de 2019 a 2025, e o abandono não registra quem sai por transferência (Tabela 14). A escola de tempo integral retém quem consegue permanecer nela, e quem consegue permanecer depende, em parte, de condições que ela não oferece.
 
 ## 7.4 Limites e agenda de pesquisa
 

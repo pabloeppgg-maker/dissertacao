@@ -2,7 +2,16 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v2.docx` (com a tabela municipal do E23 e a 3.5 ampliada; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v3.docx` (com a tabela municipal do E23, a 3.5 ampliada e o rendimento escolar do E27; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 24/11/2026 (noite): rendimento escolar (E27, E28)
+
+- **Tabela 14** (nova, 6.4.2, depois da Tabela 13 do SAERO): aprovação, reprovação e abandono, Ensino Médio e Anos Finais, 2019 a 2025, nas 20 escolas da rede (P) e nas demais estaduais (D), médias ponderadas pela matrícula do Censo. Fonte nova: Taxas de Rendimento Escolar por escola (INEP, 2026b); os microdados do Censo passaram a INEP (2026a) em todas as citações.
+- **Leitura:** no Ensino Médio, abandono de 0,1% a 2,6% no programa contra 2,8% a 8,2% nas demais; aprovação de 93,0% para 96,0% contra 84,5% para 91,0%. O dado favorece a política e não é descartado.
+- **Três cautelas (E28):** transferências não entram no abandono, e a matrícula do EM nas escolas do programa caiu 31,7% (nas demais, +23,4%); a permanência depende de poder deixar de trabalhar, segundo os entrevistados de Musiau (2025, p. 71-73); o grupo é a lista de 2026 e 2020-2021 não são comparáveis.
+- **7.3:** uma frase com o segundo indício, indireto, da inter-relação.
+- Quadro 2 atualizado. Tabelas 14 e 15 dos Apêndices passaram a 15 e 16. Script `../rendimento_escolas_programa.py`. ABNT `OK`, 100 referências; Word com 151 páginas.
+- **A validar com o orientador:** a leitura da queda da matrícula como possível saída por transferência, que o dado não confirma.
 
 ## Alterações de 24/11/2026 (tarde): seção 3.5 ampliada (E10, E11, E29)
 
