@@ -316,7 +316,7 @@ Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos
 - Cruzamento B — fontes de dados citadas: VIS Data `(Brasil, 2026)` e IPCA `(IBGE, 2026)` em 5.3.1 e 6.2.1/6.2.2; **entrada nova do Portal da Transparência** (CGE-RO, acesso 10 ago. 2026) citada como `(Rondônia, 2026a)` em 5.3.1 e 6.2.2. A resposta da GEI passou a `(Rondônia, 2026b)` (3 citações).
 - Cruzamento C — retiradas da lista por não terem PDF no acervo nem citação: Ribeiro (1986), Teixeira (1994) e Portaria 2.038/2024 (a Portaria 1.861 voltou a ser só `2024`). Lista: 69 entradas.
 - **Negrito no título (15/09/2026):** adotado o destaque da NBR 6023 (8.2), no padrão que o orientador usa em Maciel et al. (2024): título do livro/tese/documento, **periódico** no artigo, livro no capítulo, `Anais [...]` no evento, diário na lei, designação do ato na portaria avulsa; subtítulo sem destaque; obra sem autor sem destaque. Marcado com `**…**` no `.md` (o `md2docx.py` converte); o verificador aponta entrada sem negrito, com dois negritos ou com subtítulo dentro do negrito.
-- **Pendência:** `OCCHI, Bruno et al.` é a única entrada abreviada; a convenção é listar todos os autores. Falta o PDF em `literatura/` para completar.
+- **Pendência:** `OCCHI, Bruno et al.` é a única entrada abreviada; a convenção é listar todos os autores. Falta o PDF em `literatura/` para completar. **26/11/2026:** PDF baixado em `literatura/banca-pendentes-2026-11/`; os autores são Bruno Occhi, Ivana Carneiro Almeida, Jorge Fulgêncio Silva Chaves e Ciro Meneses Santos (falta completar a entrada nas duas `REFERENCIAS.md`).
 
 ## Capítulos
 
@@ -337,6 +337,7 @@ Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos
 
 - **Dados reais dos 52 municípios de RO** — ✔ lado **Bolsa Família** coletado e processado (VIS Data 3, em `dados pesquisa/`); falta o lado **Educação Integral/PEI** (investimento via SEDUC/Transparência-RO). Nunca usar dado simulado como real no Cap. 6.
 - **Folha das gratificações docentes (SEGEP) — solicitada em 18/11/2026** por e-mail a cgrh@segep.ro.gov.br: rubricas da gratificação da Escola do Novo Tempo (LC 940/2017), da GIEI (LC 1.214/2023) e do Projeto Guaporé (Lei 4.202/2017), de jan/2019 a dez/2025, com valor e número de servidores por mês e, se houver, por função, escola ou município e fonte de recurso; dados agregados, sem identificar servidores (LGPD, LAI). Serve a E24 (gasto com profissionais e por aluno) e à separação GIEI × Novo Tempo em 6.2.2. Os Caps. 5 e 7 da versão da banca já dizem "solicitada à SEGEP". Aguardando resposta.
+- **Literatura da banca, busca de 26/11/2026:** ver `literatura/banca-pendentes-2026-11/LEIA-ME.md` (Netto 2001, Bianchi 2006, Occhi et al. 2022, teses sobre o PBF, resenhas; livros sem acesso aberto listados).
 - **Triangulação IPS × ISS** ainda não confirmada com o orientador.
 - ~~**"Quadro Cintia"** (tabela comparativa de concepções de Estado) ainda não incorporado.~~ ✔ Incorporado em 15/07/2026 como **Quadro 1** no Cap. 2 (seção 2.1), adaptado aos três polos a partir de Silva (2023, p. 193, = Cintia Adélia da Silva) e Maciel (2022).
 - Toda citação de página precisa ser conferida no PDF de `literatura/` (skill `citar-com-pagina`) — os rascunhos importados trazem páginas que valem reconferir.
