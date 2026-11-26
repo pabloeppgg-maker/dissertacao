@@ -126,7 +126,7 @@ NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para al
 
 NUSSBAUM, Martha C. **Creating capabilities**: the human development approach. Cambridge: Harvard University Press, 2011.
 
-OCCHI, Bruno et al. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. **Anais [...]**. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15.
+OCCHI, Bruno; ALMEIDA, Ivana Carneiro; CHAVES, Jorge Fulgêncio Silva; SANTOS, Ciro Meneses. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. **Anais [...]**. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15. Disponível em: https://sbap.org.br/ebap/index.php/home/article/view/455. Acesso em: 26 nov. 2026.
 
 PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a construção dos Centros Educacionais Unificados em São Paulo. **Psicologia Política**, São Paulo, v. 11, n. 22, p. 329-343, jul./dez. 2011.
 
