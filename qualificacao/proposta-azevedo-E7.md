@@ -1,6 +1,6 @@
 # Proposta: Azevedo (2004) na versão da banca (E7)
 
-26/11/2026. **Apenas a estrutura, nada foi escrito nos capítulos.** É para validar antes de redigir.
+26/11/2026. **Itens 1 a 4 e o opcional do Cap. 3 (Oliveira) validados e escritos em 26/11/2026** na versão `dissertação_sugestao_banca/`. Titmuss e o "elo final" (Jobert e Muller) não foram aplicados.
 
 **Fonte:** AZEVEDO, Janete M. Lins de. **A educação como política pública**. 3. ed. Campinas: Autores Associados, 2004. (Coleção Polêmicas do Nosso Tempo, 56). A 1ª edição é de 1997. O PDF está em `literatura/691330430-A-educacao-como-politica-publica-AZEVEDO-Janete-M-Lins-de-z-lib-org.pdf`. É escaneado e **sem camada de texto**: a leitura foi feita nas imagens. Cada página do PDF tem duas do livro, com o número impresso no cabeçalho, e as páginas abaixo foram lidas nesse cabeçalho. Antes de redigir, as citações diretas serão transcritas de novo da imagem, em resolução maior.
 

@@ -1,5 +1,7 @@
 # Referências
 
+AZEVEDO, Janete M. Lins de. **A educação como política pública**. 3. ed. Campinas: Autores Associados, 2004. (Coleção Polêmicas do Nosso Tempo, 56).
+
 BARCELOS, Renata Gerhardt de; MOLL, Jaqueline. Educação integral e democracia: contextos, referências e conceitos em um campo em disputas. **Revista da FAEEBA**: Educação e Contemporaneidade, Salvador, v. 32, n. 70, p. 17-31, abr./jun. 2023.
 
 BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de Bem-Estar Social e o neoliberalismo: uma reflexão sobre a ruptura da evolução dos direitos humanos e do processo de (des)mercadorização das sociedades capitalistas. **Revista Direitos Humanos e Democracia**, Ijuí, v. 12, n. 23, p. 1-16, jan./jun. 2024.
