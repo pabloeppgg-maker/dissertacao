@@ -20,10 +20,11 @@ A busca foi feita pelo subagente `buscador-artigos`, em duas frentes, para as ob
 
 - **Harvey, *O neoliberalismo: história e implicações*** (Loyola, 2008): `../artigos não citados/David-Harvey-NEOLIBERALISMO.pdf`. Escaneado com OCR (texto com ruído), duas páginas do livro por página do PDF; para citar, conferir o fólio impresso na imagem. A busca não precisava tê-lo listado como faltante.
 
+- **Azevedo, *A educação como política pública*** (3. ed., Autores Associados, 2004): adicionado pelo autor em 26/11/2026 em `literatura/691330430-A-educacao-como-politica-publica-AZEVEDO-Janete-M-Lins-de-z-lib-org.pdf`. Escaneado sem camada de texto, com duas páginas do livro por página do PDF e o número no cabeçalho.
+
 ## Não baixados
 
 - **Livros sem acesso aberto legítimo:**
-  - Azevedo, *A educação como política pública* (Autores Associados, 1. ed. 1997; 3. ed. 2004/2008);
   - Castel, *As metamorfoses da questão social* (Vozes, 1. ed. 1998; não há edição de 2005, que é *A insegurança social*);
   - Behring e Boschetti, *Política social* (Cortez);
   - Gramsci, *Cadernos do cárcere*, v. 3 e 5 (Civilização Brasileira);
