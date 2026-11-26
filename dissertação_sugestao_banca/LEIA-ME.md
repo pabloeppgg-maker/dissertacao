@@ -2,7 +2,7 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-24-v4.docx` (com a tabela municipal do E23, a 3.5 ampliada, o rendimento escolar do E27 e as relações de força do E25; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-26.docx` (155 p.; igual à 24-v4, mais os quatro autores de Occhi et al. nas referências e a citação de 2.2 em "p. 10-11"; verificador ABNT `OK`, 106 referências). Anterior: `dissertacao_sugestao_banca_2026-11-24-v4.docx` (com a tabela municipal do E23, a 3.5 ampliada, o rendimento escolar do E27 e as relações de força do E25; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
 
 ## Alterações de 24/11/2026 (fim do dia): relações de força na educação integral (E25)
 
