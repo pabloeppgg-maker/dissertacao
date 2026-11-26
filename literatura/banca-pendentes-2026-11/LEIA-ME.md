@@ -16,11 +16,14 @@ A busca foi feita pelo subagente `buscador-artigos`, em duas frentes, para as ob
 | `resenhas/Azevedo_resenha_EducPublica_UFMT.pdf` | GOMES, Luciana Maria de Jesus Baptista. Resenha de Azevedo, 3. ed., 2008, 79 p. **Educação Pública** (UFMT) | E7 | Resenha, 4 p. |
 | `resenhas/Behring_Boschetti_resenha_Movimento_UFRGS.pdf` | COSTA, Jonatas Maia da. Resenha de *Política social: fundamentos e história*. **Movimento** (UFRGS), 2011 | E9 | Resenha, 10 p. |
 
+## Já estava no acervo
+
+- **Harvey, *O neoliberalismo: história e implicações*** (Loyola, 2008): `../artigos não citados/David-Harvey-NEOLIBERALISMO.pdf`. Escaneado com OCR (texto com ruído), duas páginas do livro por página do PDF; para citar, conferir o fólio impresso na imagem. A busca não precisava tê-lo listado como faltante.
+
 ## Não baixados
 
 - **Livros sem acesso aberto legítimo:**
   - Azevedo, *A educação como política pública* (Autores Associados, 1. ed. 1997; 3. ed. 2004/2008);
-  - Harvey, *O neoliberalismo: história e implicações* (Loyola, 2008);
   - Castel, *As metamorfoses da questão social* (Vozes, 1. ed. 1998; não há edição de 2005, que é *A insegurança social*);
   - Behring e Boschetti, *Política social* (Cortez);
   - Gramsci, *Cadernos do cárcere*, v. 3 e 5 (Civilização Brasileira);
