@@ -1,6 +1,6 @@
 # Proposta: Harvey (2008) na versão da banca (E15, com apoio a E5 e E25)
 
-26/11/2026. **Apenas a estrutura, nada foi escrito nos capítulos.** É para validar antes de redigir.
+26/11/2026. **Itens 1 a 4 validados e escritos em 26/11/2026** na versão `dissertação_sugestao_banca/`. Os opcionais do item 5 não foram aplicados. Páginas conferidas nas imagens: o fólio aparece dentro do logotipo da margem.
 
 **Fonte:** HARVEY, David. **O neoliberalismo**: história e implicações. Tradução de Adail Sobral e Maria Stela Gonçalves. São Paulo: Loyola, 2008. O PDF está em `literatura/artigos não citados/David-Harvey-NEOLIBERALISMO.pdf`.
 
