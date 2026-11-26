@@ -2,9 +2,13 @@
 
 AZEVEDO, Janete M. Lins de. **A educação como política pública**. 3. ed. Campinas: Autores Associados, 2004. (Coleção Polêmicas do Nosso Tempo, 56).
 
+BARBOSA, John Mateus; SILVA, Jamerson Antônio Almeida da. Modernização-restauradora e transformismo na política do ensino médio pernambucano: estratégias de apassivamento da hegemonia empresarial. **Educação em Revista**, Belo Horizonte, v. 40, e42109, 2024. DOI: 10.1590/0102-469842109.
+
 BARCELOS, Renata Gerhardt de; MOLL, Jaqueline. Educação integral e democracia: contextos, referências e conceitos em um campo em disputas. **Revista da FAEEBA**: Educação e Contemporaneidade, Salvador, v. 32, n. 70, p. 17-31, abr./jun. 2023.
 
 BEDIN, Gilmar Antonio; SCHONARDIE, Elenise Felzke. A construção do Estado de Bem-Estar Social e o neoliberalismo: uma reflexão sobre a ruptura da evolução dos direitos humanos e do processo de (des)mercadorização das sociedades capitalistas. **Revista Direitos Humanos e Democracia**, Ijuí, v. 12, n. 23, p. 1-16, jan./jun. 2024.
+
+BIANCHI, Alvaro. Revolução passiva: o pretérito do futuro. **Crítica Marxista**, São Paulo, n. 23, p. 34-57, 2006.
 
 BORJA, Bruno. Gramsci e a política cultural: Estado, cultura e hegemonia. **Revista Marx e o Marxismo**, Niterói, v. 11, n. 21, p. 79-93, jul./dez. 2023.
 
@@ -150,6 +154,8 @@ MUSIAU, Paulo Malicka. **Escola do Novo Tempo**: o ensino de período integral n
 
 NARDI, Henrique Caetano. A propriedade social como suporte da existência: a crise do individualismo moderno e os modos de subjetivação contemporâneos. **Psicologia & Sociedade**, v. 15, n. 1, p. 37-56, jan./jun. 2003.
 
+NETTO, José Paulo. Cinco notas a propósito da "questão social". **Temporalis**, Brasília, ano 2, n. 3, p. 41-49, jan./jul. 2001.
+
 NETTO, José Paulo. **Introdução ao estudo do método de Marx**. São Paulo: Expressão Popular, 2011.
 
 NOSELLA, Paolo. Trabalho e perspectivas de formação dos trabalhadores: para além da formação politécnica. **Revista Brasileira de Educação**, Rio de Janeiro, v. 12, n. 34, p. 137-151, jan./abr. 2007.
@@ -159,6 +165,8 @@ NUSSBAUM, Martha C. **Creating capabilities**: the human development approach. C
 OCCHI, Bruno; ALMEIDA, Ivana Carneiro; CHAVES, Jorge Fulgêncio Silva; SANTOS, Ciro Meneses. A nova gestão pública e o estado de bem-estar na CF/1988: diferentes perspectivas sobre o papel do Estado. In: ENCONTRO BRASILEIRO DE ADMINISTRAÇÃO PÚBLICA, 9., 2022, São Paulo. **Anais [...]**. São Paulo: Sociedade Brasileira de Administração Pública, 2022. p. 1-15. Disponível em: https://sbap.org.br/ebap/index.php/home/article/view/455. Acesso em: 26 nov. 2026.
 
 PACHECO, Reinaldo Tadeu Bosco. A política educacional como espetáculo: a construção dos Centros Educacionais Unificados em São Paulo. **Psicologia Política**, São Paulo, v. 11, n. 22, p. 329-343, jul./dez. 2011.
+
+PEREIRA, Marcelo Sitcovsky Santos. **Bolsa Família e reprodução da força de trabalho no Brasil**: implicações socioeconômicas e políticas. 2010. Tese (Doutorado em Serviço Social) — Universidade Federal de Pernambuco, Recife, 2010.
 
 PEREIRA, Potyara A. P. **Necessidades humanas**: subsídios à crítica dos mínimos sociais. 6. ed. São Paulo: Cortez, 2011.
 

@@ -1,6 +1,6 @@
 # Proposta: transformismo (6.4.2, ligado ao E5) e Serviço Social marxista (E9)
 
-26/11/2026. **Apenas a estrutura, nada foi escrito nos capítulos.** É para validar antes de redigir.
+26/11/2026. **Validada e escrita em 26/11/2026** na versão `dissertação_sugestao_banca/`: Parte 1, itens 1 e 2 (o indício do 20 a 0 ficou de fora); Parte 2, itens 1 a 3 (os opcionais ficaram de fora).
 
 ---
 
