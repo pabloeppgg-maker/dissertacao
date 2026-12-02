@@ -20,7 +20,7 @@ As possibilidades não estão dadas, mas existem. A renda é condição material
 
 ## 7.2 Os objetivos da pesquisa
 
-O objetivo geral era analisar, pela articulação das mediações econômica, política e ideológica, como o Bolsa Família e a educação integral intervêm sobre a reprodução social e o enfrentamento das desigualdades sociais e educacionais em Rondônia, de 2019 a 2025. Ele foi alcançado nos termos da resposta acima, com duas ressalvas: o confronto econômico direto entre as séries (subseção 6.2.3) e a incorporação da folha da gratificação docente ainda estão por completar.
+O objetivo geral era analisar, pela articulação das mediações econômica, política e ideológica, como o Bolsa Família e a educação integral intervêm sobre a reprodução social e o enfrentamento das desigualdades sociais e educacionais em Rondônia, de 2019 a 2025. Ele foi alcançado nos termos da resposta acima, com uma ressalva: a folha da gratificação docente só foi obtida a partir de abril de 2024, e a medida do gasto com a educação integral permanece incompleta para o período anterior.
 
 O primeiro objetivo específico, analisar a trajetória histórica e institucional das duas políticas, foi cumprido no Capítulo 4. A trajetória do Bolsa Família é de continuidade sob instabilidade. O mesmo público atravessou três desenhos sucessivos, o Bolsa Família, o Auxílio Brasil e o Bolsa Família recriado em 2023, e a política permaneceu instituída em lei, ainda que condicionada.
 

@@ -71,7 +71,7 @@ Calculado em 02/12/2026 sobre `Dados pesquisa/bf_pobreza_municipios_2025.csv` (5
 
 ## Ordem sugerida
 
-1. Correções rápidas e sem risco: itens 1, 15, 17 e 18 e os trechos desatualizados.
+1. ✅ Feito em 02/12/2026 (`-v3`). Correções rápidas e sem risco: itens 1, 15, 17 e 18 e os trechos desatualizados. No item 17, a coluna Situação saiu do Quadro 2 e seus limites foram para o parágrafo seguinte.
 2. Itens que mexem em conclusão e pedem o orientador: 2, 5, 9 e o "desfinancia".
 3. Método: 3 e 12 (validação), 10 (população), 11 (grupos de escolas).
 4. Teoria: 6, 7 e 8.
