@@ -2,7 +2,28 @@
 
 Versão de trabalho para a reunião com o orientador. **Não substitui a dissertação da raiz:** `capitulos/`, `REFERENCIAS.md` e os demais arquivos da pasta principal não foram alterados. Ela parte do texto da raiz em 04/11/2026.
 
-**Arquivo para ler:** `dissertacao_sugestao_banca_2026-11-26-v4.docx` (160 p.; com a revolução passiva em 6.4.2 e Netto e Pereira, E9; verificador ABNT `OK`, 112 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26-v3.docx` (159 p.; com Azevedo em 2.1, 2.2, 3.3, 6.4.1 e 6.4.2, E7; verificador ABNT `OK`, 108 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26-v2.docx` (156 p.; com Harvey em 2.2, 2.3, 3.2 e 6.4.1, E15; 107 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26.docx` (155 p.; igual à 24-v4, mais os quatro autores de Occhi et al. nas referências e a citação de 2.2 em "p. 10-11"; verificador ABNT `OK`, 106 referências). Anterior: `dissertacao_sugestao_banca_2026-11-24-v4.docx` (com a tabela municipal do E23, a 3.5 ampliada, o rendimento escolar do E27 e as relações de força do E25; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+**Arquivo para ler:** `dissertacao_sugestao_banca_2026-12-02.docx` (162 p.; com a GIEI paga em folha em 6.2.2 e 6.2.3, E24; verificador ABNT `OK`, 113 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26-v4.docx` (160 p.; com a revolução passiva em 6.4.2 e Netto e Pereira, E9; verificador ABNT `OK`, 112 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26-v3.docx` (159 p.; com Azevedo em 2.1, 2.2, 3.3, 6.4.1 e 6.4.2, E7; verificador ABNT `OK`, 108 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26-v2.docx` (156 p.; com Harvey em 2.2, 2.3, 3.2 e 6.4.1, E15; 107 referências). Anterior: `dissertacao_sugestao_banca_2026-11-26.docx` (155 p.; igual à 24-v4, mais os quatro autores de Occhi et al. nas referências e a citação de 2.2 em "p. 10-11"; verificador ABNT `OK`, 106 referências). Anterior: `dissertacao_sugestao_banca_2026-11-24-v4.docx` (com a tabela municipal do E23, a 3.5 ampliada, o rendimento escolar do E27 e as relações de força do E25; o anterior é o `..._2026-11-19-v4.docx`) (o `..._2026-11-18.docx` estava aberto no Word e não pôde ser sobrescrito; ficou com as alterações até Castel) (verificador ABNT `OK`, 88 referências), com o problema e o título ajustados em 18/11, descritos logo abaixo. A versão anterior é a `..._2026-11-11.docx` (130 páginas).
+
+## Alterações de 02/12/2026: folha da GIEI (E24, E17)
+
+Fonte nova: folha enviada pela SEGEP no processo SEI 0031.009139/2026-07 (Rondônia, 2026e), em `../Dados pesquisa/folha_segep/`. A GIEI aparece de abr/2024 em diante; a gratificação do PENT, só em 2026.
+- **6.2.2:** o limite do custo identificável deixa de dizer que a folha não chegou. Seis parágrafos novos antes do fecho da subseção mostram:
+  - os valores da GIEI: R$ 3,50 mi em 2024 e R$ 4,25 mi em 2025, em R$ dez/2025, com cerca de 480 servidores por mês em 2025;
+  - que a GIEI não está em nenhum empenho, porque o elemento 3.1.90.11.57 é todo PENT;
+  - o gasto corrigido: R$ 14,29 mi em 2024 e R$ 11,00 mi em 2025, e a queda de 2023 a 2025 passa de 47,1% para 13,8%;
+  - a leitura proposta: o deslocamento para fora do orçamento confirma a perda de visibilidade;
+  - a fonte pela lotação: 62% FUNDEB;
+  - dois limites.
+
+  O "cai 47,1%" de 6.2.2 passou a "identificável nos empenhos", e o fecho da subseção foi matizado.
+- **6.2.3:**
+  - Tabela 9: coluna "Com a GIEI"; unidade no título; nota com a razão (80,1 e 98,1) e o índice (145 e 111) corrigidos.
+  - Gráfico 8: linha tracejada com a GIEI (`../confronto_bf_pei_cap6.py`).
+  - Tabela 10: coluna "Por estudante, com a GIEI" (R$ 2.237 e R$ 1.856).
+  - Texto: razão acumulada de 50,5; recuo de 13,8% contra 6,0% da transferência; a leitura ampla com a GIEI sobe 2,4%, o que foi dito no texto; por estudante, −8,1%.
+  - O parágrafo "Uma medida fica por fazer" foi reescrito em duas camadas: −47,1% identificável, −13,8% conhecido.
+- **Fora desta rodada:** o Cap. 5 (quadro de indicadores e limites) e o Cap. 7 (−47,1% em 7.1 e limites) ainda trazem a versão anterior. O resumo não cita o percentual.
+- **A validar com o orientador:** a nova leitura, em que a retração vira, em boa parte, deslocamento e perda de visibilidade, e o recuo que resta é de 13,8%.
 
 ## Alterações de 24/11/2026 (fim do dia): relações de força na educação integral (E25)
 

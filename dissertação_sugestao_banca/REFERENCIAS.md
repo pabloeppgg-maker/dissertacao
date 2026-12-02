@@ -200,6 +200,8 @@ RONDÔNIA. Secretaria de Estado da Educação. **Projeto de Vida**: 1º ano do E
 
 RONDÔNIA. Secretaria de Estado da Educação. **Referencial pedagógico de Projeto de Vida**: 3º ano do Ensino Médio. Porto Velho: SEDUC, 2026d. Versão final de 3 fev. 2026.
 
+RONDÔNIA. Superintendência Estadual de Gestão de Pessoas. **Relatórios de pagamento das gratificações da educação integral da SEDUC**: Gratificação de Incentivo Educacional Integral (abr. 2024 a nov. 2026) e gratificações do Programa Escola do Novo Tempo (jan. a nov. 2026). Porto Velho: SEGEP, 2026e. Processo SEI nº 0031.009139/2026-07, documentos 79185125, 79185193 e 79185223. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
+
 SACHS, Ignacy. **Desenvolvimento**: includente, sustentável, sustentado. Rio de Janeiro: Garamond, 2004.
 
 SANTOS, Elaine. Saero 2024: revelando indicadores e celebrando o avanço da educação em Rondônia. **Governo do Estado de Rondônia**, Porto Velho, 13 jun. 2025. Disponível em: https://rondonia.ro.gov.br/saero-2024-revelando-indicadores-e-celebrando-o-avanco-da-educacao-em-rondonia/. Acesso em: 25 set. 2026.
