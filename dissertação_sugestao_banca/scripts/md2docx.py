@@ -568,8 +568,14 @@ def tem_texto(linhas):
     return any(ln.strip() and not ln.strip().startswith("<!--") for ln in linhas)
 
 
-def renderizar_pre_textual(linhas):
-    """Corpo de um elemento pré-textual: sem recuo de primeira linha."""
+def renderizar_pre_textual(linhas, simples=False):
+    """Corpo de um elemento pré-textual: sem recuo de primeira linha.
+
+    simples=True (resumo, resumen, abstract): espaço simples, como no modelo do
+    orientador (Régis, 2026, p. 7), para que cada um caiba em uma página
+    (item 19 do arquivo Ajustes, 04/12/2026); linha em branco antes das
+    palavras-chave.
+    """
     tbuf = []
     for ln in linhas:
         s = ln.strip()
@@ -579,7 +585,11 @@ def renderizar_pre_textual(linhas):
             flush_table(tbuf, com_borda=False); tbuf = []
         if s == "" or s.startswith("<!--"):
             continue
-        body(s, first_indent=False)
+        p = body(s, first_indent=False)
+        if simples:
+            p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+            if re.match(r"\**(Palavras-chave|Palabras clave|Keywords)", s, re.I):
+                p.paragraph_format.space_before = Pt(12)
     if tbuf:
         flush_table(tbuf, com_borda=False)
 
@@ -733,7 +743,7 @@ if tem_texto(secoes.get("EPÍGRAFE", [])):
 for nome in ("RESUMO", "RESUMEN", "ABSTRACT"):
     doc.add_page_break()
     titulo_pre_textual(nome)
-    renderizar_pre_textual(secoes.get(nome, []))
+    renderizar_pre_textual(secoes.get(nome, []), simples=True)
 
 # Listas separadas por tipo, como no modelo; um tipo sem entradas não gera lista.
 for tipo, titulo in (("Quadro", "Lista de quadros"), ("Gráfico", "Lista de gráficos"),
