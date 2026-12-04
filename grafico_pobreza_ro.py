@@ -13,8 +13,12 @@ caixa, a leitura é de tendência e não de modelo.
 Saídas:
   dispersao_pobreza_politicas_ro.png
   resultado_correlacao_pobreza.txt
+
+--pop2025 (item 10 do arquivo Ajustes, 04/12/2026): denominador = população
+estimada de 2025 (populacao_ibge_2025.py); saídas com sufixo _pop2025.
 """
 import os
+import sys
 
 import pandas as pd
 from scipy import stats
@@ -24,21 +28,36 @@ from matplotlib.ticker import PercentFormatter
 PASTA = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.join(PASTA, "base_analise_ro_2025.parquet")
 CAD = os.path.join(PASTA, "Dados pesquisa", "cadunico_pobreza_ro.csv")
-PNG = os.path.join(PASTA, "dispersao_pobreza_politicas_ro.png")
-TXT = os.path.join(PASTA, "resultado_correlacao_pobreza.txt")
+POP2025 = "--pop2025" in sys.argv
+SUF = "_pop2025" if POP2025 else ""
+PNG = os.path.join(PASTA, f"dispersao_pobreza_politicas_ro{SUF}.png")
+TXT = os.path.join(PASTA, f"resultado_correlacao_pobreza{SUF}.txt")
 
 ACCENT, INK, MUTED, GRID = "#2166AC", "#222222", "#666666", "#DDDDDD"
 
 
 def carregar():
-    base = pd.read_parquet(BASE)
+    try:
+        base = pd.read_parquet(BASE)
+    except ImportError:  # sem pyarrow no Python portátil: mesma base em CSV
+        base = pd.read_csv(os.path.join(PASTA, "Dados pesquisa", "base_analise_ro_2025.csv"),
+                           sep=";", encoding="utf-8-sig")
     base["cod6"] = base["COD_IBGE_MUN"].astype(str).str[:6].astype(int)
     cad = pd.read_csv(CAD, sep=";")
     cad = cad[cad.ano == 2025].set_index("cod_ibge6")
     df = base.set_index("cod6").join(cad, how="inner")
     if len(df) != 52:
         raise SystemExit("esperados 52 municípios, vieram %d" % len(df))
-    df["POB_POR_1000HAB"] = 1000 * (df.fam_extrema_pobreza + df.fam_pobreza) / df.POP_2022
+    pop = df.POP_2022
+    if POP2025:
+        p25 = pd.read_csv(os.path.join(PASTA, "Dados pesquisa", "populacao_ro_ibge_2025.csv"),
+                          sep=";", encoding="utf-8-sig").set_index("cod_ibge6").POP_2025
+        pop = p25.reindex(df.index)
+        if pop.isna().any():
+            raise SystemExit("município sem população estimada de 2025")
+        # a cobertura da base foi calculada sobre 2022: refaz com o mesmo numerador
+        df["BF_COB_POR_1000HAB"] = df.BF_COB_POR_1000HAB * df.POP_2022 / pop
+    df["POB_POR_1000HAB"] = 1000 * (df.fam_extrema_pobreza + df.fam_pobreza) / pop
     return df
 
 

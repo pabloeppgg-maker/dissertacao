@@ -1,0 +1,9 @@
+Pobreza registrada no CadÚnico (pobreza + extrema pobreza, dez/2025) por 1.000 hab.
+n = 52 municípios de Rondônia
+
+(a) Transferência de renda federal: r = 0.9679 (p = 0.0000); rho = 0.9577 (p = 0.0000)
+(b) Educação em tempo integral: r = -0.3021 (p = 0.0295); rho = -0.2614 (p = 0.0612)
+pobreza x PCT_INTEGRAL_MED: r = -0.3260 (p = 0.0183)
+pobreza x PCT_INTEGRAL_FUND: r = -0.1289 (p = 0.3624)
+
+Análise ecológica (município); correlação não é causalidade.

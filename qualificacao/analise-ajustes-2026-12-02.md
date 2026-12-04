@@ -73,6 +73,6 @@ Calculado em 02/12/2026 sobre `Dados pesquisa/bf_pobreza_municipios_2025.csv` (5
 
 1. ✅ Feito em 02/12/2026 (`-v3`). Correções rápidas e sem risco: itens 1, 15, 17 e 18 e os trechos desatualizados. No item 17, a coluna Situação saiu do Quadro 2 e seus limites foram para o parágrafo seguinte.
 2. ✅ Feito em 03/12/2026 (`-v4`), pendente do aval do orientador. Itens que mexem em conclusão: 2, 5, 9 e o "desfinancia"; também o achado 8 (7.3). O título de 6.4.2 ("captura neoliberal") não mudou.
-3. Método: 3 e 12 (validação), 10 (população), 11 (grupos de escolas).
+3. ✅ Feito em 04/12/2026 (`2026-12-04`). Método: 3 e 12 (validação), 10 (população), 11 (grupos de escolas). O 91,9% foi reproduzido; o furo de 3,9% não tinha origem rastreável e virou 1,0% [0,0–2,9], estimado na amostra; a concordância da separação passou de 96,3% para 99,5%. Detalhes no LEIA-ME da versão.
 4. Teoria: 6, 7 e 8.
 5. Padronização final: 4, 13, 14 e 19.

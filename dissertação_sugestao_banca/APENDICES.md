@@ -65,68 +65,68 @@ Fonte: elaboração própria a partir do painel VIS Data 3/SAGI-MDS (Bolsa Famí
 
 Nota: famílias/mês é a média mensal do exercício. Os municípios estão ordenados pelo valor real transferido em 2025.
 
-<!-- Gerado a partir de Dados pesquisa/bf_pobreza_municipios_2025.csv (tabela_municipal_bf_pobreza.py, na raiz). Responde ao item E23 da banca. -->
+<!-- Gerado a partir de Dados pesquisa/bf_pobreza_municipios_2025_pop2025.csv (tabela_municipal_bf_pobreza.py --pop2025, na raiz). Responde ao item E23 da banca. -->
 
 # APÊNDICE B — Pobreza registrada e transferência de renda federal por município de Rondônia (2025)
 
 **Tabela 16 — População, famílias no Cadastro Único, famílias em pobreza e transferência de renda federal nos 52 municípios de Rondônia (2025, em R$ de dezembro de 2025)**
 
-| Município | Pop. 2022 | CadÚnico | Em pobreza | Pobreza por mil hab. | Atendidas | Atendidas / pobreza (%) | R$ por hab. |
+| Município | Pop. 2025 | CadÚnico | Em pobreza | Pobreza por mil hab. | Atendidas | Atendidas / pobreza (%) | R$ por hab. |
 |---|---|---|---|---|---|---|---|
-| Candeias do Jamari | 22.310 | 7.784 | 3.417 | 153,2 | 3.648 | 106,8 | 1.348 |
-| Costa Marques | 12.627 | 3.695 | 1.653 | 130,9 | 1.963 | 118,8 | 1.323 |
-| Guajará-Mirim | 39.387 | 9.990 | 4.636 | 117,7 | 5.064 | 109,2 | 1.183 |
-| Vale do Anari | 7.788 | 2.739 | 915 | 117,5 | 1.053 | 115,1 | 1.104 |
-| Pimenteiras do Oeste | 2.156 | 796 | 231 | 107,1 | 264 | 114,2 | 1.048 |
-| Porto Velho | 460.434 | 118.306 | 49.102 | 106,6 | 49.562 | 100,9 | 891 |
-| Monte Negro | 11.548 | 3.407 | 1.230 | 106,5 | 1.381 | 112,3 | 987 |
-| Nova União | 6.200 | 1.793 | 628 | 101,3 | 713 | 113,6 | 945 |
-| Ministro Andreazza | 6.466 | 1.678 | 591 | 91,4 | 634 | 107,2 | 811 |
-| Nova Mamoré | 25.444 | 5.898 | 2.306 | 90,6 | 2.684 | 116,4 | 926 |
-| Chupinguaia | 9.324 | 2.062 | 774 | 83,0 | 879 | 113,5 | 807 |
-| Alvorada D'Oeste | 13.117 | 3.292 | 1.065 | 81,2 | 1.341 | 125,9 | 828 |
-| Itapuã do Oeste | 8.548 | 2.307 | 681 | 79,7 | 750 | 110,2 | 746 |
-| Cujubim | 14.863 | 3.745 | 1.154 | 77,6 | 1.248 | 108,2 | 705 |
-| Presidente Médici | 19.327 | 5.316 | 1.492 | 77,2 | 1.982 | 132,8 | 807 |
-| Ariquemes | 96.833 | 21.028 | 7.416 | 76,6 | 7.368 | 99,4 | 625 |
-| Urupá | 10.725 | 2.299 | 810 | 75,5 | 976 | 120,6 | 739 |
-| Governador Jorge Teixeira | 8.001 | 2.251 | 599 | 74,9 | 899 | 150,1 | 868 |
-| Primavera de Rondônia | 3.076 | 1.028 | 226 | 73,5 | 280 | 123,7 | 728 |
-| Teixeirópolis | 4.256 | 1.093 | 311 | 73,1 | 362 | 116,2 | 673 |
-| Vale do Paraíso | 6.479 | 1.508 | 435 | 67,1 | 477 | 109,8 | 596 |
-| Mirante da Serra | 9.235 | 2.625 | 603 | 65,3 | 759 | 125,8 | 664 |
-| Alto Paraíso | 16.320 | 3.699 | 1.054 | 64,6 | 1.186 | 112,6 | 600 |
-| Nova Brasilândia D'Oeste | 15.679 | 3.566 | 1.005 | 64,1 | 1.445 | 143,8 | 702 |
-| Parecis | 4.125 | 1.076 | 262 | 63,5 | 373 | 142,4 | 729 |
-| São Francisco do Guaporé | 16.286 | 3.634 | 1.019 | 62,6 | 1.374 | 134,8 | 689 |
-| Castanheiras | 3.233 | 791 | 195 | 60,3 | 235 | 120,3 | 602 |
-| Machadinho D'Oeste | 30.707 | 8.210 | 1.846 | 60,1 | 2.653 | 143,7 | 696 |
-| Alta Floresta D'Oeste | 21.494 | 4.768 | 1.270 | 59,1 | 1.631 | 128,4 | 628 |
-| Ouro Preto do Oeste | 35.044 | 7.147 | 2.036 | 58,1 | 2.374 | 116,6 | 542 |
-| Cerejeiras | 15.890 | 3.290 | 923 | 58,1 | 1.176 | 127,4 | 621 |
-| Seringueiras | 11.171 | 2.875 | 626 | 56,0 | 868 | 138,6 | 633 |
-| Cabixi | 5.351 | 1.223 | 299 | 55,9 | 306 | 102,2 | 472 |
-| Buritis | 27.992 | 5.503 | 1.564 | 55,9 | 1.970 | 126,0 | 580 |
-| Santa Luzia D'Oeste | 7.419 | 1.827 | 412 | 55,5 | 570 | 138,3 | 617 |
-| Ji-Paraná | 124.333 | 24.180 | 6.886 | 55,4 | 7.375 | 107,1 | 484 |
-| Cacoal | 86.887 | 17.564 | 4.732 | 54,5 | 5.809 | 122,8 | 537 |
-| Jaru | 50.591 | 10.677 | 2.621 | 51,8 | 3.401 | 129,8 | 524 |
-| Cacaulândia | 4.150 | 1.150 | 203 | 48,9 | 291 | 143,4 | 562 |
-| Novo Horizonte do Oeste | 7.667 | 1.905 | 370 | 48,3 | 476 | 128,6 | 494 |
-| Theobroma | 8.113 | 1.825 | 384 | 47,3 | 514 | 133,7 | 517 |
-| Campo Novo de Rondônia | 8.844 | 1.835 | 401 | 45,3 | 545 | 135,9 | 488 |
-| Rio Crespo | 3.471 | 775 | 144 | 41,5 | 208 | 144,2 | 492 |
-| São Miguel do Guaporé | 21.635 | 4.279 | 841 | 38,9 | 1.114 | 132,4 | 410 |
-| Vilhena | 95.832 | 18.377 | 3.621 | 37,8 | 4.820 | 133,1 | 407 |
-| Pimenta Bueno | 35.079 | 5.915 | 1.027 | 29,3 | 1.330 | 129,5 | 306 |
-| São Felipe D'Oeste | 5.258 | 1.263 | 148 | 28,1 | 197 | 133,0 | 293 |
-| Corumbiara | 7.519 | 1.377 | 210 | 27,9 | 274 | 130,7 | 294 |
-| Espigão D'Oeste | 29.414 | 5.018 | 799 | 27,2 | 1.484 | 185,7 | 390 |
-| Rolim de Moura | 56.406 | 9.521 | 1.518 | 26,9 | 2.040 | 134,4 | 284 |
-| Alto Alegre dos Parecis | 11.479 | 1.755 | 254 | 22,1 | 368 | 145,0 | 242 |
-| Colorado do Oeste | 15.663 | 2.220 | 339 | 21,6 | 477 | 140,7 | 242 |
-| **Rondônia** | **1.581.196** | **361.885** | **117.284** | **74,2** | **131.168** | **111,8** | **682** |
+| Candeias do Jamari | 24.313 | 7.784 | 3.417 | 140,5 | 3.648 | 106,8 | 1.237 |
+| Costa Marques | 13.510 | 3.695 | 1.653 | 122,4 | 1.963 | 118,8 | 1.237 |
+| Vale do Anari | 8.220 | 2.739 | 915 | 111,3 | 1.053 | 115,1 | 1.046 |
+| Guajará-Mirim | 43.594 | 9.990 | 4.636 | 106,3 | 5.064 | 109,2 | 1.069 |
+| Monte Negro | 12.168 | 3.407 | 1.230 | 101,1 | 1.381 | 112,3 | 937 |
+| Pimenteiras do Oeste | 2.309 | 796 | 231 | 100,0 | 264 | 114,2 | 978 |
+| Nova União | 6.541 | 1.793 | 628 | 96,0 | 713 | 113,6 | 896 |
+| Porto Velho | 517.709 | 118.306 | 49.102 | 94,8 | 49.562 | 100,9 | 792 |
+| Ministro Andreazza | 6.519 | 1.678 | 591 | 90,7 | 634 | 107,2 | 804 |
+| Nova Mamoré | 28.701 | 5.898 | 2.306 | 80,3 | 2.684 | 116,4 | 821 |
+| Alvorada D'Oeste | 13.720 | 3.292 | 1.065 | 77,6 | 1.341 | 125,9 | 791 |
+| Chupinguaia | 10.191 | 2.062 | 774 | 75,9 | 879 | 113,5 | 739 |
+| Itapuã do Oeste | 9.228 | 2.307 | 681 | 73,8 | 750 | 110,2 | 691 |
+| Presidente Médici | 20.443 | 5.316 | 1.492 | 73,0 | 1.982 | 132,8 | 763 |
+| Cujubim | 15.877 | 3.745 | 1.154 | 72,7 | 1.248 | 108,2 | 660 |
+| Governador Jorge Teixeira | 8.340 | 2.251 | 599 | 71,8 | 899 | 150,1 | 833 |
+| Urupá | 11.314 | 2.299 | 810 | 71,6 | 976 | 120,6 | 701 |
+| Primavera de Rondônia | 3.268 | 1.028 | 226 | 69,2 | 280 | 123,7 | 685 |
+| Teixeirópolis | 4.521 | 1.093 | 311 | 68,8 | 362 | 116,2 | 634 |
+| Ariquemes | 109.170 | 21.028 | 7.416 | 67,9 | 7.368 | 99,4 | 555 |
+| Vale do Paraíso | 6.790 | 1.508 | 435 | 64,1 | 477 | 109,8 | 568 |
+| Mirante da Serra | 9.657 | 2.625 | 603 | 62,4 | 759 | 125,8 | 635 |
+| Nova Brasilândia D'Oeste | 16.374 | 3.566 | 1.005 | 61,4 | 1.445 | 143,8 | 672 |
+| Alto Paraíso | 17.467 | 3.699 | 1.054 | 60,3 | 1.186 | 112,6 | 561 |
+| Parecis | 4.372 | 1.076 | 262 | 59,9 | 373 | 142,4 | 688 |
+| São Francisco do Guaporé | 17.557 | 3.634 | 1.019 | 58,0 | 1.374 | 134,8 | 639 |
+| Castanheiras | 3.450 | 791 | 195 | 56,5 | 235 | 120,3 | 564 |
+| Alta Floresta D'Oeste | 22.787 | 4.768 | 1.270 | 55,7 | 1.631 | 128,4 | 593 |
+| Cerejeiras | 16.966 | 3.290 | 923 | 54,4 | 1.176 | 127,4 | 582 |
+| Machadinho D'Oeste | 34.149 | 8.210 | 1.846 | 54,1 | 2.653 | 143,7 | 626 |
+| Cabixi | 5.664 | 1.223 | 299 | 52,8 | 306 | 102,2 | 446 |
+| Ouro Preto do Oeste | 38.684 | 7.147 | 2.036 | 52,6 | 2.374 | 116,6 | 491 |
+| Santa Luzia D'Oeste | 7.837 | 1.827 | 412 | 52,6 | 570 | 138,3 | 584 |
+| Buritis | 30.649 | 5.503 | 1.564 | 51,0 | 1.970 | 126,0 | 529 |
+| Ji-Paraná | 140.101 | 24.180 | 6.886 | 49,2 | 7.375 | 107,1 | 430 |
+| Seringueiras | 12.965 | 2.875 | 626 | 48,3 | 868 | 138,6 | 546 |
+| Cacoal | 98.280 | 17.564 | 4.732 | 48,1 | 5.809 | 122,8 | 475 |
+| Cacaulândia | 4.292 | 1.150 | 203 | 47,3 | 291 | 143,4 | 543 |
+| Jaru | 55.682 | 10.677 | 2.621 | 47,1 | 3.401 | 129,8 | 476 |
+| Novo Horizonte do Oeste | 7.972 | 1.905 | 370 | 46,4 | 476 | 128,6 | 475 |
+| Theobroma | 8.459 | 1.825 | 384 | 45,4 | 514 | 133,7 | 496 |
+| Campo Novo de Rondônia | 9.095 | 1.835 | 401 | 44,1 | 545 | 135,9 | 474 |
+| Rio Crespo | 3.767 | 775 | 144 | 38,2 | 208 | 144,2 | 453 |
+| São Miguel do Guaporé | 22.305 | 4.279 | 841 | 37,7 | 1.114 | 132,4 | 398 |
+| Vilhena | 109.651 | 18.377 | 3.621 | 33,0 | 4.820 | 133,1 | 356 |
+| São Felipe D'Oeste | 5.588 | 1.263 | 148 | 26,5 | 197 | 133,0 | 276 |
+| Corumbiara | 7.968 | 1.377 | 210 | 26,4 | 274 | 130,7 | 277 |
+| Pimenta Bueno | 39.220 | 5.915 | 1.027 | 26,2 | 1.330 | 129,5 | 273 |
+| Espigão D'Oeste | 32.842 | 5.018 | 799 | 24,3 | 1.484 | 185,7 | 349 |
+| Rolim de Moura | 62.959 | 9.521 | 1.518 | 24,1 | 2.040 | 134,4 | 255 |
+| Alto Alegre dos Parecis | 12.237 | 1.755 | 254 | 20,8 | 368 | 145,0 | 227 |
+| Colorado do Oeste | 16.508 | 2.220 | 339 | 20,5 | 477 | 140,7 | 229 |
+| **Rondônia** | **1.751.950** | **361.885** | **117.284** | **66,9** | **131.168** | **111,8** | **616** |
 
-Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b) e da população residente do Censo Demográfico 2022 (IBGE, 2023); deflação pelo IPCA (IBGE, 2026), reais de dezembro de 2025.
+Fonte: elaboração própria a partir da Matriz de Informação Social e do painel VIS Data 3 da SAGI/MDS (Brasil, 2026a; 2026b) e da estimativa da população residente em 2025 (IBGE, 2025); deflação pelo IPCA (IBGE, 2026), reais de dezembro de 2025.
 
-Nota: Pop. 2022 é a população residente no Censo Demográfico 2022. CadÚnico e Em pobreza são as famílias inscritas no Cadastro Único e as em pobreza, inclusive extrema pobreza, em dezembro de 2025; Atendidas, as famílias beneficiárias na média mensal de 2025; R$ por hab., o valor real transferido em 2025 por habitante; o total por município está na Tabela 15. Os municípios estão ordenados pelas famílias em pobreza por mil habitantes; cada bloco de 13 linhas forma um quartil da Tabela 3.
+Nota: Pop. 2025 é a população residente estimada pelo IBGE para 2025. CadÚnico e Em pobreza são as famílias inscritas no Cadastro Único e as em pobreza, inclusive extrema pobreza, em dezembro de 2025; Atendidas, as famílias beneficiárias na média mensal de 2025; R$ por hab., o valor real transferido em 2025 por habitante; o total por município está na Tabela 15. Os municípios estão ordenados pelas famílias em pobreza por mil habitantes; cada bloco de 13 linhas forma um quartil da Tabela 3.

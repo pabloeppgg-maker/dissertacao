@@ -22,14 +22,23 @@ e as duas tabelas em Markdown na tela, prontas para colar.
 Grupos: quartis da pobreza registrada por mil habitantes. Indicadores dos grupos
 são razões de somas (ponderadas pela população), não médias das razões.
 
-Uso:  python tabela_municipal_bf_pobreza.py
+Uso:  python tabela_municipal_bf_pobreza.py [--pop2025]
+
+--pop2025 (item 10 do arquivo Ajustes, 04/12/2026): usa como denominador a
+população ESTIMADA de 2025 (populacao_ibge_2025.py), mesmo ano dos numeradores,
+e grava as saídas com o sufixo _pop2025, sem tocar nas da versão da raiz.
+Imprime também as correlações e o teste de retirar um município por vez.
 """
 import os
+import sys
 
+import numpy as np
 import pandas as pd
 
 PROJ = os.path.dirname(os.path.abspath(__file__))
 DADOS = os.path.join(PROJ, "Dados pesquisa")
+POP2025 = "--pop2025" in sys.argv
+SUF = "_pop2025" if POP2025 else ""
 
 
 def br(x, casas=0):
@@ -56,12 +65,19 @@ def carregar():
     if len(df) != 52:
         raise SystemExit("esperados 52 municípios, vieram %d" % len(df))
     df["fam_pob"] = df.fam_extrema_pobreza + df.fam_pobreza
+    if POP2025:
+        pop = pd.read_csv(os.path.join(DADOS, "populacao_ro_ibge_2025.csv"), sep=";",
+                          encoding="utf-8-sig").rename(columns={"cod_ibge6": "cod6"})
+        df = df.merge(pop[["cod6", "POP_2025"]], on="cod6", validate="1:1")
+        df["POP"] = df.POP_2025
+    else:
+        df["POP"] = df.POP_2022
     return df
 
 
 def indicadores(g):
     """Indicadores como razão de somas."""
-    pop = g.POP_2022.sum()
+    pop = g.POP.sum()
     return {
         "pop": pop,
         "cad_1000": 1000 * g.fam_cadastradas.sum() / pop,
@@ -79,11 +95,11 @@ def indicadores(g):
 
 def main():
     df = load = carregar()
-    df["pob_1000"] = 1000 * df.fam_pob / df.POP_2022
-    df["cad_1000"] = 1000 * df.fam_cadastradas / df.POP_2022
-    df["benef_1000"] = 1000 * df.familias_media_mes / df.POP_2022
+    df["pob_1000"] = 1000 * df.fam_pob / df.POP
+    df["cad_1000"] = 1000 * df.fam_cadastradas / df.POP
+    df["benef_1000"] = 1000 * df.familias_media_mes / df.POP
     df["cobertura"] = 100 * df.familias_media_mes / df.fam_pob
-    df["valor_hab"] = df.valor_real / df.POP_2022
+    df["valor_hab"] = df.valor_real / df.POP
     df["int_bas"] = 100 * df.QT_MAT_BAS_INT / df.QT_MAT_BAS
     df = df.sort_values("pob_1000", ascending=False).reset_index(drop=True)
 
@@ -105,9 +121,9 @@ def main():
     linhas.append(d)
     q = pd.DataFrame(linhas)
 
-    df.to_csv(os.path.join(DADOS, "bf_pobreza_municipios_2025.csv"), sep=";",
+    df.to_csv(os.path.join(DADOS, f"bf_pobreza_municipios_2025{SUF}.csv"), sep=";",
               decimal=",", index=False, encoding="utf-8-sig")
-    q.to_csv(os.path.join(DADOS, "bf_pobreza_quartis_2025.csv"), sep=";",
+    q.to_csv(os.path.join(DADOS, f"bf_pobreza_quartis_2025{SUF}.csv"), sep=";",
              decimal=",", index=False, encoding="utf-8-sig")
 
     nomes = {1: "1º quartil (maior pobreza)", 2: "2º quartil", 3: "3º quartil",
@@ -127,22 +143,46 @@ def main():
         print(nomes[r.grupo], "valor R$ mi", br(r.valor_mi, 1), "part.", br(r.part_valor, 1),
               "int_med", br(r.int_med, 1), "PVH" if r.tem_pvh else "")
     print()
-    print("| Município | População em 2022 | Famílias no CadÚnico | Famílias em pobreza | "
+    print(f"| Município | População em {2025 if POP2025 else 2022} | Famílias no CadÚnico | Famílias em pobreza | "
           "Pobreza por mil hab. | Famílias atendidas (média 2025) | Atendidas / em pobreza (%) | "
           "R$ mil 2025 | R$ por hab. |")
     print("|---|---|---|---|---|---|---|---|---|")
     for _, r in df.iterrows():
-        print(f"| {r.NO_MUNICIPIO} | {br(r.POP_2022)} | {br(r.fam_cadastradas)} | "
+        print(f"| {r.NO_MUNICIPIO} | {br(r.POP)} | {br(r.fam_cadastradas)} | "
               f"{br(r.fam_pob)} | {br(r.pob_1000, 1)} | {br(r.familias_media_mes)} | "
               f"{br(r.cobertura, 1)} | {br(r.valor_real / 1000)} | {br(r.valor_hab)} |")
     print()
-    print("Total pop", br(df.POP_2022.sum()), "cad", br(df.fam_cadastradas.sum()),
+    print("Total pop", br(df.POP.sum()), "cad", br(df.fam_cadastradas.sum()),
           "pob", br(df.fam_pob.sum()), "benef", br(df.familias_media_mes.sum()),
           "valor mil", br(df.valor_real.sum() / 1000))
     print("cobertura min/max:", df.loc[df.cobertura.idxmin(), "NO_MUNICIPIO"],
           br(df.cobertura.min(), 1), "/", df.loc[df.cobertura.idxmax(), "NO_MUNICIPIO"],
           br(df.cobertura.max(), 1))
     print("cobertura <100%:", (df.cobertura < 100).sum(), "municípios")
+    correlacoes(df)
+
+
+def correlacoes(df):
+    """Pearson, Spearman e retirada de um município por vez (r crítico a 5%, n = 51: 0,276)."""
+    df = df.copy()
+    df["int_med"] = 100 * df.QT_MAT_MED_INT / df.QT_MAT_MED
+    x = df.pob_1000
+    print("\ncorrelações com a pobreza registrada por mil hab.:")
+    for col, nome in [("benef_1000", "atendidas por mil hab."), ("int_bas", "tempo integral, ed. básica"),
+                      ("int_med", "tempo integral, ensino médio")]:
+        y = df[col]
+        r = np.corrcoef(x, y)[0, 1]
+        rho = x.rank().corr(y.rank())
+        loo = pd.Series([np.corrcoef(x.drop(i), y.drop(i))[0, 1] for i in df.index],
+                        index=df.NO_MUNICIPIO)
+        pvh = df.NO_MUNICIPIO != "Porto Velho"
+        print(f"  {nome}: r = {r:.3f}; rho = {rho:.3f}; sem um município: {loo.min():.3f}"
+              f" ({loo.idxmin()}) a {loo.max():.3f} ({loo.idxmax()});"
+              f" sem Porto Velho: {np.corrcoef(x[pvh], y[pvh])[0, 1]:.3f}")
+    com = df.QT_MAT_MED_INT > 0
+    print(f"  municípios sem matrícula de ensino médio em tempo integral: {(~com).sum()};"
+          f" r entre os {com.sum()} com oferta: {np.corrcoef(x[com], df.int_med[com])[0, 1]:.3f}")
+    print(f"  atendidas/em pobreza x pobreza: r = {np.corrcoef(x, df.cobertura)[0, 1]:.3f}")
 
 
 if __name__ == "__main__":

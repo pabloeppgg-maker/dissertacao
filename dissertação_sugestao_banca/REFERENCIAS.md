@@ -94,7 +94,7 @@ HALL, Peter A.; TAYLOR, Rosemary C. R. As três versões do neo-institucionalism
 
 HARVEY, David. **O neoliberalismo**: história e implicações. Tradução de Adail Sobral e Maria Stela Gonçalves. São Paulo: Loyola, 2008.
 
-IBGE. **Censo Demográfico 2022**: população residente, área territorial e densidade demográfica. Sistema IBGE de Recuperação Automática (SIDRA), Tabela 4714. Rio de Janeiro: IBGE, 2023. Disponível em: https://sidra.ibge.gov.br/tabela/4714. Acesso em: 3 ago. 2026.
+IBGE. **Estimativas da população residente nos municípios brasileiros com data de referência em 1º de julho de 2025**. Sistema IBGE de Recuperação Automática (SIDRA), Tabela 6579. Rio de Janeiro: IBGE, 2025. Disponível em: https://sidra.ibge.gov.br/tabela/6579. Acesso em: 4 dez. 2026.
 
 IBGE. **Índice Nacional de Preços ao Consumidor Amplo (IPCA)**: número-índice (base: dezembro de 1993 = 100). Sistema IBGE de Recuperação Automática (SIDRA), Tabela 1737. Rio de Janeiro: IBGE, 2026. Disponível em: https://sidra.ibge.gov.br/tabela/1737. Acesso em: 23 jul. 2026.
 
