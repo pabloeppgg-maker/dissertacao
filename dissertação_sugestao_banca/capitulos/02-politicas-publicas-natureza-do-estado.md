@@ -28,12 +28,12 @@ A sistematização proposta por Silva (2023) permite reunir essas formas histór
 
 **Quadro 1 — Os três polos de concepção do Estado e da sustentabilidade social**
 
-| Dimensão | Polo Neoliberal | Welfare State | Contra-hegemônica |
+| Dimensão | Polo neoliberal | Polo do bem-estar social | Polo contra-hegemônico |
 |---|---|---|---|
 | **Forma histórica do Estado** (Silva, 2023) | Estado neoliberal (mínimo) | Estado liberal intervencionista / de bem-estar | Estado ampliado (Gramsci); superação da forma burguesa |
 | **Determinação econômica** (mediação econômica) | Consumo por determinação de demanda [C(D)]; capitalismo neoliberal | Produção e consumo [P–C(D)]; capitalismo monopolista intervencionista | Produção [P]; primazia do trabalho como fundamento do valor |
 | **Concepção de sustentabilidade social** (mediação ideológica) | Capital humano; autonomia individual; focalização | Inclusão por direitos universais; desmercadorização | Reprodução material, biológica e simbólica; emancipação |
-| **Expoentes** | Hayek, Friedman, Bresser-Pereira (raiz liberal clássica: Smith, Ricardo) | Marshall, Keynes | Marx, Gramsci, Antunes, Mourão, Maciel |
+| **Expoentes** | Hayek, Friedman (raiz liberal clássica: Smith, Ricardo); no Brasil, Bresser-Pereira, como forma mitigada (seção 3.2) | Marshall, Keynes | Marx, Gramsci, Antunes, Mourão, Maciel |
 
 Fonte: Elaboração do autor com base em Silva (2023, p. 193) e Maciel (2022).
 Legenda: P: Produção; C(D): Consumo por determinação de demanda; P–C(D): Produção e consumo por demanda.
