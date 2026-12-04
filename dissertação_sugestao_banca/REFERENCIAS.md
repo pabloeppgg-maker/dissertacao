@@ -58,8 +58,6 @@ CHAGAS, Marcos Antonio Macedo das. CIEPs: referência de educação integral em 
 
 CORRÊA, Murilo Duarte Costa; VIEIRA, Cainã Domit. O social e o comum: neoliberalismo, biopolítica e renda universal. **Revista Katálysis**, Florianópolis, v. 22, n. 1, p. 151-160, jan./abr. 2019.
 
-CRESWELL, John W. **Projeto de pesquisa**: métodos qualitativo, quantitativo e misto. 3. ed. Porto Alegre: Artmed, 2010.
-
 CRISPIN, Ismael. **Indicação nº 1.600/2023**. Indica ao Poder Executivo, extensivo à Casa Civil e à Secretaria de Estado da Educação, implantar Gratificação de Dedicação Exclusiva - GDE para os professores em efetivo exercício de docência nas escolas de tempo integral do Estado de Rondônia. Porto Velho: Assembleia Legislativa do Estado de Rondônia, 2023. Plenário das Deliberações, 29 ago. 2023. Disponível em: http://sapl.al.ro.leg.br/media/sapl/public/materialegislativa/2023/33812/indic._1600_seduc_gratif._exclusiva_tempo_integral.pdf. Acesso em: 24 nov. 2026.
 
 CURY, Carlos Roberto Jamil. **Educação e contradição**: elementos metodológicos para uma teoria crítica do fenômeno educativo. 7. ed. São Paulo: Cortez, 2000.
