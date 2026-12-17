@@ -42,9 +42,9 @@ CORPO = Pt(12)
 CITACAO = Pt(11)
 RODAPE = Pt(10)
 
-TITULO = ("POLÍTICAS PÚBLICAS E SUSTENTABILIDADE SOCIAL: UM ESTUDO COMPARATIVO "
-          "ENTRE OS CUSTOS DO BOLSA FAMÍLIA E O INVESTIMENTO EM EDUCAÇÃO "
-          "INTEGRAL NO ESTADO DE RONDÔNIA")
+TITULO = ("POLÍTICAS PÚBLICAS E SUSTENTABILIDADE SOCIAL: UMA ANÁLISE COMPARATIVA "
+          "DA INTERVENÇÃO DO ESTADO E DO GASTO PÚBLICO NO BOLSA FAMÍLIA E NA "
+          "EDUCAÇÃO INTEGRAL EM RONDÔNIA")
 AUTOR = "JOÃO PABLO CLAUDINO LIMA"
 INSTITUICAO = "FUNDAÇÃO UNIVERSIDADE FEDERAL DE RONDÔNIA"
 PROGRAMA = "PROGRAMA DE PÓS-GRADUAÇÃO EM POLÍTICAS PÚBLICAS"
@@ -349,7 +349,7 @@ def make_table(rows, com_borda=True, aberta=False):
                     run.bold = True
             if ri == 0 and com_borda:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    if com_borda and not aberta:
+    if com_borda:   # Quadros e Tabelas: colunas proporcionais ao texto (Tabela 3 e Apêndice B, 24/11)
         larguras_do_quadro(t, rows, ncol)
     return t
 
@@ -568,8 +568,14 @@ def tem_texto(linhas):
     return any(ln.strip() and not ln.strip().startswith("<!--") for ln in linhas)
 
 
-def renderizar_pre_textual(linhas):
-    """Corpo de um elemento pré-textual: sem recuo de primeira linha."""
+def renderizar_pre_textual(linhas, simples=False):
+    """Corpo de um elemento pré-textual: sem recuo de primeira linha.
+
+    simples=True (resumo, resumen, abstract): espaço simples, como no modelo do
+    orientador (Régis, 2026, p. 7), para que cada um caiba em uma página
+    (item 19 do arquivo Ajustes, 04/12/2026); linha em branco antes das
+    palavras-chave.
+    """
     tbuf = []
     for ln in linhas:
         s = ln.strip()
@@ -579,7 +585,11 @@ def renderizar_pre_textual(linhas):
             flush_table(tbuf, com_borda=False); tbuf = []
         if s == "" or s.startswith("<!--"):
             continue
-        body(s, first_indent=False)
+        p = body(s, first_indent=False)
+        if simples:
+            p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+            if re.match(r"\**(Palavras-chave|Palabras clave|Keywords)", s, re.I):
+                p.paragraph_format.space_before = Pt(12)
     if tbuf:
         flush_table(tbuf, com_borda=False)
 
@@ -733,7 +743,7 @@ if tem_texto(secoes.get("EPÍGRAFE", [])):
 for nome in ("RESUMO", "RESUMEN", "ABSTRACT"):
     doc.add_page_break()
     titulo_pre_textual(nome)
-    renderizar_pre_textual(secoes.get(nome, []))
+    renderizar_pre_textual(secoes.get(nome, []), simples=True)
 
 # Listas separadas por tipo, como no modelo; um tipo sem entradas não gera lista.
 for tipo, titulo in (("Quadro", "Lista de quadros"), ("Gráfico", "Lista de gráficos"),
@@ -759,7 +769,8 @@ for idx, (rel, is_chapter) in enumerate(FILES):
     path = os.path.join(BASE, rel.replace("/", os.sep))
     with open(path, encoding="utf-8") as f:
         lines = f.read().split("\n")
-    if idx > 0:
+    # sugestão da banca (A2): capítulo continua após o anterior; só Referências e Apêndices abrem página
+    if rel in ("REFERENCIAS.md", "APENDICES.md"):
         doc.add_page_break()
     tbuf = []
     legenda = None   # "Tabela" abre a tabela no padrão IBGE; "Quadro" mantém a grade
@@ -788,10 +799,11 @@ for idx, (rel, is_chapter) in enumerate(FILES):
             longquote(s.lstrip(">").strip())
         elif re.match(r"^\*\*Tabela\b", s):
             legenda = "Tabela"
-            centered_bold(s, estilo="Legenda-Tabela")
+            centered_bold(s, estilo="Legenda-Tabela").paragraph_format.keep_with_next = True
         elif re.match(r"^\*\*(Quadro|Gráfico|Figura)\b", s):
             legenda = re.match(r"^\*\*(\w+)", s).group(1)
-            centered_bold(s, estilo="Legenda-Ilustracao")
+            # legenda presa à ilustração: não fica sozinha no pé da página
+            centered_bold(s, estilo="Legenda-Ilustracao").paragraph_format.keep_with_next = True
         elif s.startswith(("Fonte:", "Legenda:", "Nota:")):
             small_caption(s)
         else:
@@ -800,7 +812,7 @@ for idx, (rel, is_chapter) in enumerate(FILES):
     if tbuf:
         flush_table(tbuf, aberta=(legenda == "Tabela"))
 
-out = os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % DATA)
+out = os.path.join(BASE, "dissertacao_%s.docx" % DATA)
 doc.save(out)
 print("SALVO:", out)
 print("Sumário e listas manuais já paginados; nada a atualizar no Word.")

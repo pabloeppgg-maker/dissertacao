@@ -48,7 +48,7 @@ def gerar_docx(data):
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0:
         sys.exit("md2docx.py falhou:\n" + (r.stderr or r.stdout))
-    return os.path.join(BASE, "dissertacao_para_conferencia_%s.docx" % data)
+    return os.path.join(BASE, "dissertacao_%s.docx" % data)
 
 
 def chave(texto):
