@@ -22,3 +22,9 @@ __pycache__/
 
 # Pasta derivada de leituras da qualificacao (copias de PDFs e .docx gerados; regerar com qualificacao/build/montar_leituras.py)
 qualificacao/leituras/
+
+# Fora do git por decisão do autor (dados pessoais e arquivos pessoais)
+Dados pesquisa/remuneracao_seduc/
+Regimento do PPG PP aprovado pelo CONSEA.pdf
+qualificacao/*.mp3
+qualificacao/Apresentação_qualificacao (1).pptx
