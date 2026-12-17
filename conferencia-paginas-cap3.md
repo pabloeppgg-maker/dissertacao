@@ -22,11 +22,11 @@ Verificação das citações do Cap. 3 (*Sustentabilidade social*) da versão `d
 | C7 | Esping-Andersen (1991) | ✅ na pasta | Tipologia dos regimes; ideia geral da obra. |
 | C8 | Kerstenetzky (2016) | ✅ na pasta | Ideia geral. A decisão do orientador sobre a "desmercadorização" (comentário de 01/09) segue pendente. |
 | C9 | Jannuzzi (2021) | ✅ na pasta | Ideia geral. |
-| C10 | Frigotto (2010) | ✅ na pasta | Ideia geral (subordinação do social ao econômico). |
+| C10 | Frigotto (2010b, p. 15, 18) | ✅ na pasta (17/12/2026) | Corrigida: a ideia não está em Frigotto (2010a), capítulo de método. Desigualdade por "fraco investimento em educação" (p. 15) e "subordinação unidimensional do educativo" no posfácio de 1999 (p. 18), na 9. ed. de *A produtividade da escola improdutiva*. |
 | C11 | Pereira (2011) | ⛔ | Necessidades humanas básicas × mínimos sociais. Obra central para a seção 3.5: convém obter o livro e dar página. |
 | C12 | Sen (1999), Nussbaum (2011) | ⛔ | Abordagem das capacidades; ideia geral. |
 | C13 | Sachs (2004), Freitas (2019), Bucci (2013) | ⛔ | Ideias gerais (desenvolvimento, sustentabilidade jurídica, arranjos jurídico-institucionais). |
-| C14 | Schultz (1973), Frigotto (1984) | ⛔ | Teoria do capital humano e sua crítica; ideia geral. |
+| C14 | Schultz (1973), Frigotto (2010b, p. 26-29) | ✅ Frigotto na pasta (17/12/2026); Schultz ⛔ | Frigotto: "fator de produção" (p. 29) e ajuste a pré-requisitos ocupacionais (p. 26). Referência trocada de 1984 pela 9. ed. consultada (Cortez, 2010). |
 | C15 | Occhi et al. (2022) | ⛔ | Ideia geral. |
 
 ## Conclusão

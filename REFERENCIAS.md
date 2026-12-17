@@ -74,9 +74,9 @@ FERREIRA, João Roberto Resende. As metamorfoses da questão social: uma crônic
 
 FREITAS, Juarez. **Sustentabilidade**: direito ao futuro. 4. ed. Belo Horizonte: Fórum, 2019.
 
-FRIGOTTO, Gaudêncio. **A produtividade da escola improdutiva**: um (re)exame das relações entre educação e estrutura econômico-social capitalista. São Paulo: Cortez, 1984.
+FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In: FAZENDA, Ivani (org.). **Metodologia da pesquisa educacional**. 12. ed. São Paulo: Cortez, 2010a. p. 69-90.
 
-FRIGOTTO, Gaudêncio. O enfoque da dialética materialista histórica na pesquisa educacional. In: FAZENDA, Ivani (org.). **Metodologia da pesquisa educacional**. 12. ed. São Paulo: Cortez, 2010. p. 69-90.
+FRIGOTTO, Gaudêncio. **A produtividade da escola improdutiva**: um (re)exame das relações entre educação e estrutura econômico-social capitalista. 9. ed. São Paulo: Cortez, 2010b.
 
 GIL, Antônio Carlos. **Métodos e técnicas de pesquisa social**. 7. ed. São Paulo: Atlas, 2019.
 
