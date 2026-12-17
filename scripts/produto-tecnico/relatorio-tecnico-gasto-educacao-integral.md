@@ -4,9 +4,9 @@ subtitle: "Metodologia de identificação e monitoramento do gasto estadual com 
 author: "João Pablo Claudino Lima"
 date: "Porto Velho, 2026"
 abstract: |
-  **Relatório técnico.** Versão preliminar para a reunião de orientação de 28 de setembro de 2026.
+  **Relatório técnico.** Versão final, dezembro de 2026.
 
-  **Produto técnico vinculado à dissertação** "Políticas públicas e sustentabilidade social: um estudo comparativo entre os custos do Bolsa Família e o investimento em educação integral no Estado de Rondônia", Programa de Pós-Graduação em Políticas Públicas, Mestrado Profissional, Universidade Federal de Rondônia (PPGPP/UNIR).
+  **Produto técnico vinculado à dissertação** "Políticas públicas e sustentabilidade social: uma análise comparativa da intervenção do Estado e do gasto público no Bolsa Família e na educação integral em Rondônia", Programa de Pós-Graduação em Políticas Públicas, Mestrado Profissional, Universidade Federal de Rondônia (PPGPP/UNIR).
 
   **Orientação:** Prof. Dr. Antônio Carlos Maciel.
 
@@ -23,17 +23,17 @@ abstract: |
 | Público-alvo | Conselhos de acompanhamento e controle social do FUNDEB, órgãos de controle e sociedade civil organizada em torno da educação pública; Gerência de Educação Integral e área de planejamento da SEDUC/RO |
 | Abrangência | Rede estadual de educação em tempo integral: 20 escolas, 13 municípios, 5.407 estudantes (dados da GEI, 2026) |
 | Período | Exercícios de 2019 a 2025, em reais de dezembro de 2025 |
-| Fonte dos dados | Registros públicos de execução orçamentária da UG 160001 (SEDUC/RO) no Portal da Transparência do Estado de Rondônia; matrículas dos microdados do Censo Escolar (INEP) |
+| Fonte dos dados | Registros públicos de execução orçamentária da UG 160001 (SEDUC/RO) no Portal da Transparência do Estado de Rondônia; matrículas dos microdados do Censo Escolar (INEP); folha da Gratificação de Incentivo Educacional Integral fornecida pela SEGEP |
 | Replicabilidade | Integral: dados abertos, regra documentada (Apêndice B), código disponível |
 
 # 1 Síntese para o gestor
 
-- **O gasto próprio da educação integral caiu 47,1% em termos reais entre 2023 e 2025**, de R$ 12,76 milhões para R$ 6,75 milhões, em reais de dezembro de 2025. Em 2025, o Estado aplicou no programa cerca de dois terços do que aplicava em 2019.
+- **O gasto próprio identificado nos empenhos caiu 47,1% em termos reais entre 2023 e 2025**, de R$ 12,76 milhões para R$ 6,75 milhões, em reais de dezembro de 2025. Somada a Gratificação de Incentivo Educacional Integral, paga em folha e ausente dos empenhos, a queda é de 13,8%, para R$ 11,00 milhões. Pelos empenhos, em 2025 o governo estadual aplicou no programa cerca de dois terços do que aplicava em 2019.
 - **A queda coincide com a ampliação legal da política.** A Lei Complementar nº 1.214/2023 estendeu o tempo integral aos Anos Finais do Ensino Fundamental. Nos dois exercícios seguintes, o gasto específico recuou, e sua participação no orçamento empenhado da SEDUC, que nunca passou de 0,6%, caiu a 0,21% em 2025.
-- **O gasto próprio por estudante caiu 43,6% em dois anos.** Dividido pelas matrículas em tempo integral das 20 escolas da rede, o gasto específico ficou perto de R$ 2 mil por estudante ao ano de 2019 a 2023 e caiu para R$ 1.139 em 2025, enquanto as matrículas recuavam só 6,2%. A queda não se explica por redução do público atendido.
-- **O repasse ordinário às escolas do programa superou o gasto próprio.** Em 2025, 61,3% do que chega às escolas de tempo integral é custeio comum da rede (alimentação escolar, PROAFI, PEALE), que elas receberiam se fossem escolas regulares.
+- **O gasto próprio por estudante caiu 43,6% em dois anos.** Dividido pelas matrículas em tempo integral das 20 escolas da rede, o gasto específico ficou perto de R$ 2 mil por estudante ao ano de 2019 a 2023 e caiu para R$ 1.139 em 2025, enquanto as matrículas recuavam só 6,2%. Somada a gratificação paga em folha, o recuo é de 8,1%, de R$ 2.019 para R$ 1.856, ainda maior que o das matrículas. A queda não se explica por redução do público atendido.
+- **O repasse ordinário às escolas do programa superou o gasto próprio identificado nos empenhos.** Em 2025, 61,3% do que os empenhos identificam nas escolas de tempo integral é custeio comum da rede (alimentação escolar, PROAFI, PEALE), que elas receberiam se fossem escolas regulares.
 - **O financiamento federal recuou antes da lei de 2023.** A participação do FNDE no gasto próprio caiu de 90,8% (2019) para 31,7% (2025), e a retirada começa em 2022. O tesouro estadual cobre hoje a maior parte de um montante menor.
-- **O orçamento não mostra quanto se investe no programa de 2023.** Desde 2024 a política não tem ação orçamentária própria. Em 2025, 86% do gasto específico ainda é empenhado sob o Programa Escola do Novo Tempo, de 2017, e o de 2023 não passa de 1%. A principal recomendação é recriar uma rubrica própria (seção 7).
+- **O orçamento não mostra quanto se investe no programa de 2023.** Desde 2024 a política não tem ação orçamentária própria. Em 2025, 86% do gasto específico ainda é empenhado sob o Programa Escola do Novo Tempo, de 2017, e o de 2023 não passa de 1%. A gratificação criada em 2023 é paga desde abril de 2024 (R$ 4,25 milhões em 2025), mas em notas genéricas da folha, que não a identificam como despesa da política. A principal recomendação é recriar uma rubrica própria (seção 7).
 
 # 2 Apresentação
 
@@ -51,7 +51,7 @@ O Estado mantém sob o nome de educação integral dois programas que convivem n
 
 Entre 2019 e 2023, a política dispôs de projetos-atividade praticamente exclusivos no orçamento da SEDUC (PA 2228, em 2019, e PA 2371, de 2020 a 2023). A partir de 2024, com a reformulação da estrutura programática, essa rubrica desaparece e o gasto passa a correr por ações genéricas de manutenção do ensino. Em nenhum momento o orçamento distinguiu os dois programas.
 
-A consequência prática é que, desde 2024, nem a Secretaria nem a sociedade conseguem ler na peça orçamentária quanto se investe na educação integral. O Estado amplia formalmente a política e, no mesmo movimento, perde a capacidade de demonstrar quanto nela aplica.
+A consequência prática é que, desde 2024, nem a Secretaria nem a sociedade conseguem ler na peça orçamentária quanto se investe na educação integral. O governo estadual amplia formalmente a política e, no mesmo movimento, perde a capacidade de demonstrar quanto nela aplica.
 
 # 4 Metodologia de identificação do gasto
 
@@ -72,7 +72,7 @@ A regra classifica cada nota de empenho em uma de três classes, em quatro passo
 3. **Separar o repasse ordinário.** A nota captada que se refere a repasse que a escola receberia sendo de ensino regular (PNAE, PEALE, PROAFI, alimentação e transporte escolar) é classificada como **repasse ordinário à escola do programa**.
 4. **Classificar o restante como gasto específico.** O que resta é o gasto que só existe porque o programa existe: a gratificação dos professores em tempo integral, a formação continuada no modelo pedagógico, o material e o equipamento destinados às escolas participantes.
 
-A distinção entre as duas classes é o centro do método. Somá-las imputaria ao programa o custeio comum da escola pública e superestimaria o esforço específico do Estado. O **gasto específico** é, por isso, a medida principal deste relatório.
+A distinção entre as duas classes é o centro do método. Somá-las imputaria ao programa o custeio comum da escola pública e superestimaria o esforço específico do governo estadual. O **gasto específico** é, por isso, a medida principal deste relatório.
 
 ## 4.3 Origem dos recursos
 
@@ -92,8 +92,8 @@ Uma regra aplicada ao texto das notas pode errar, e por isso foi aferida. Sortea
 | Indicador | Resultado |
 |---|---|
 | Precisão por valor (proporção corretamente atribuída à política) | 91,9% (IC 95%: 86,9% a 96,0%) |
-| Gasto da política que a regra deixava escapar | 3,9% |
-| Concordância na separação entre gasto específico e repasse ordinário | 96,3% do valor |
+| Gasto da política que a regra deixava escapar | 1,0% (IC 95%: 0,0% a 2,9%) |
+| Concordância na separação entre gasto específico e repasse ordinário | 99,5% do valor (127 de 131 históricos) |
 
 Fonte: elaboração própria a partir de Rondônia (2026a).
 
@@ -105,17 +105,19 @@ São margens que não alteram as ordens de grandeza discutidas a seguir. A base 
 
 **Tabela 2 — Investimento estadual na educação em tempo integral em Rondônia, por natureza do dispêndio (2019–2025, R$ de dezembro de 2025)**
 
-| Exercício | Gasto específico | Repasse ordinário às escolas | Total | Gasto específico / empenhado SEDUC |
-|---|---|---|---|---|
-| 2019 | 9,88 mi | 1,70 mi | 11,58 mi | 0,50% |
-| 2020 | 11,58 mi | 6,55 mi | 18,13 mi | 0,58% |
-| 2021 | 12,93 mi | 10,32 mi | 23,24 mi | 0,38% |
-| 2022 | 13,98 mi | 8,56 mi | 22,54 mi | 0,43% |
-| 2023 | 12,76 mi | 8,43 mi | 21,19 mi | 0,41% |
-| 2024 | 10,79 mi | 9,31 mi | 20,10 mi | 0,30% |
-| 2025 | 6,75 mi | 10,69 mi | 17,45 mi | 0,21% |
+| Exercício | Gasto específico | Gasto específico com a gratificação paga em folha | Repasse ordinário às escolas | Total | Gasto específico / empenhado SEDUC |
+|---|---|---|---|---|---|
+| 2019 | 9,88 mi | — | 1,70 mi | 11,58 mi | 0,50% |
+| 2020 | 11,58 mi | — | 6,55 mi | 18,13 mi | 0,58% |
+| 2021 | 12,93 mi | — | 10,32 mi | 23,24 mi | 0,38% |
+| 2022 | 13,98 mi | — | 8,56 mi | 22,54 mi | 0,43% |
+| 2023 | 12,76 mi | — | 8,43 mi | 21,19 mi | 0,41% |
+| 2024 | 10,79 mi | 14,29 mi | 9,31 mi | 20,10 mi | 0,30% |
+| 2025 | 6,75 mi | 11,00 mi | 10,69 mi | 17,45 mi | 0,21% |
 
-Fonte: elaboração própria a partir de Rondônia (2026a); deflação pelo IPCA (IBGE, 2026).
+Fonte: elaboração própria a partir de Rondônia (2026a) e Rondônia (2026c); deflação pelo IPCA (IBGE, 2026).
+
+Nota: a terceira coluna soma ao gasto específico a Gratificação de Incentivo Educacional Integral paga em folha a partir de abril de 2024 (seção 5.5); o travessão indica que ela ainda não era paga. O total e a participação no empenhado usam só o que os empenhos identificam.
 
 **Gráfico 1 — Composição do investimento estadual na educação em tempo integral (2019–2025, R$ de dezembro de 2025)**
 
@@ -127,7 +129,7 @@ Três leituras decorrem da Tabela 2.
 
 A primeira é a **escala**. Em nenhum exercício o gasto específico chegou a 0,6% do total empenhado pela SEDUC.
 
-A segunda é a **inflexão**. O gasto específico ficou entre R$ 9,88 e R$ 13,98 milhões de 2019 a 2023 e caiu para R$ 6,75 milhões em 2025, retração real de 47,1% em relação a 2023, concentrada nos dois exercícios seguintes à lei que ampliou o programa.
+A segunda é a **inflexão**. O gasto específico ficou entre R$ 9,88 e R$ 13,98 milhões de 2019 a 2023 e caiu para R$ 6,75 milhões em 2025, retração real de 47,1% em relação a 2023, concentrada nos dois exercícios seguintes à lei que ampliou o programa. Somada a gratificação paga em folha, a queda é de 13,8%, e o gasto de 2024 chega a superar em 12,0% o de 2023 (seção 5.5).
 
 A terceira é a **inversão de composição**. Em 2019, o gasto específico respondia por 85,3% do total identificado; em 2025, é o repasse ordinário que responde por 61,3%. O total, visto sem decomposição, sugere estabilidade. O que o sustenta, porém, é o custeio ordinário de uma rede com mais escolas, e não o investimento no que o programa tem de próprio.
 
@@ -157,9 +159,9 @@ Fonte: elaboração própria a partir de Rondônia (2026a), Rondônia (2018) e B
 
 Em 2019 e 2020, o gasto específico era quase inteiramente federal. A partir de 2022, o tesouro estadual passa a cobrir parte da gratificação docente pela fonte da manutenção e desenvolvimento do ensino, e a participação federal cai a cerca de um terço em 2024 e 2025.
 
-O deslocamento não deve ser lido como estadualização que sustenta a expansão. O aporte estadual cresce de R$ 0,16 milhão para R$ 4,61 milhões, mas o recuo federal no mesmo período é de R$ 8,97 milhões para R$ 2,14 milhões. O Estado assume uma parte maior de um montante que encolheu.
+O deslocamento não deve ser lido como estadualização que sustenta a expansão. O aporte estadual cresce de R$ 0,16 milhão para R$ 4,61 milhões, mas o recuo federal no mesmo período é de R$ 8,97 milhões para R$ 2,14 milhões. O governo estadual assume uma parte maior de um montante que encolheu, ao menos no que os empenhos identificam.
 
-A própria lei de 2023 já previa esse deslocamento. O art. 20 da Lei Complementar nº 1.214/2023 determina que a Gratificação de Incentivo Educacional Integral seja paga com recursos do Governo do Estado (Rondônia, 2023). A lei que ampliou o programa atribuiu, assim, ao tesouro estadual o encargo da gratificação, mas o gasto específico total caiu nos dois exercícios seguintes.
+A própria lei de 2023 já previa esse deslocamento. O art. 20 da Lei Complementar nº 1.214/2023 determina que a Gratificação de Incentivo Educacional Integral seja paga com recursos do Governo do Estado (Rondônia, 2023). A lei que ampliou o programa atribuiu, assim, ao tesouro estadual o encargo da gratificação, mas essa gratificação não aparece nos empenhos: é paga em folha, como mostra a seção 5.5.
 
 ## 5.3 Qual programa o gasto financia
 
@@ -181,31 +183,53 @@ Nota: as linhas não somam 100% porque uma mesma nota pode nomear os dois progra
 
 O Programa de Educação Integral de 2023 não chega a 2% do gasto nomeado em nenhum exercício, mesmo depois de criado. A gratificação paga aos professores, que concentra o gasto específico, continua sendo empenhada sob o programa de 2017 ainda na competência de outubro de 2025. A Gratificação de Incentivo Educacional Integral, prevista no art. 19 da Lei Complementar nº 1.214/2023, não aparece em nenhum histórico de empenho do período (Rondônia, 2023).
 
-Com os dados publicados, portanto, não é possível apurar separadamente o investimento no programa de 2023.
+Com os dados publicados, portanto, não é possível apurar separadamente o investimento no programa de 2023. Só a folha de pagamento o permite, e em parte (seção 5.5).
 
 ## 5.4 Gasto por estudante
 
 **Tabela 5 — Gasto específico por estudante em tempo integral nas escolas da rede estadual (2019–2025, R$ de dezembro de 2025)**
 
-| Exercício | Escolas com matrícula em tempo integral | Matrículas em tempo integral | Das quais no Ensino Médio | Gasto específico por estudante | Por estudante do Ensino Médio |
-|---|---|---|---|---|---|
-| 2019 | 16 | 4.961 | 3.458 | 1.991 | 2.857 |
-| 2020 | 19 | 5.704 | 3.872 | 2.030 | 2.991 |
-| 2021 | 19 | 6.315 | 4.345 | 2.047 | 2.975 |
-| 2022 | 20 | 6.275 | 4.106 | 2.228 | 3.405 |
-| 2023 | 20 | 6.321 | 4.175 | 2.019 | 3.056 |
-| 2024 | 20 | 6.388 | 4.006 | 1.689 | 2.693 |
-| 2025 | 20 | 5.929 | 3.548 | 1.139 | 1.904 |
+| Exercício | Escolas com matrícula em tempo integral | Matrículas em tempo integral | Das quais no Ensino Médio | Gasto específico por estudante | Por estudante do Ensino Médio | Com a gratificação, por estudante |
+|---|---|---|---|---|---|---|
+| 2019 | 16 | 4.961 | 3.458 | 1.991 | 2.857 | — |
+| 2020 | 19 | 5.704 | 3.872 | 2.030 | 2.991 | — |
+| 2021 | 19 | 6.315 | 4.345 | 2.047 | 2.975 | — |
+| 2022 | 20 | 6.275 | 4.106 | 2.228 | 3.405 | — |
+| 2023 | 20 | 6.321 | 4.175 | 2.019 | 3.056 | — |
+| 2024 | 20 | 6.388 | 4.006 | 1.689 | 2.693 | 2.237 |
+| 2025 | 20 | 5.929 | 3.548 | 1.139 | 1.904 | 1.856 |
 
-Fonte: elaboração própria a partir de INEP (2026), Rondônia (2026a) e Rondônia (2026b).
+Fonte: elaboração própria a partir de INEP (2026), Rondônia (2026a), Rondônia (2026b) e Rondônia (2026c).
 
-Nota: matrículas em tempo integral nos Anos Finais e no Ensino Médio das 20 escolas da rede de 2026, na data de referência do Censo de cada ano. Uma das escolas consta da relação da GEI com o código INEP 11024969; no Censo, o código da escola de mesmo nome em Alta Floresta D'Oeste é 11024968.
+Nota: matrículas em tempo integral nos Anos Finais e no Ensino Médio das 20 escolas da rede de 2026, na data de referência do Censo de cada ano. Uma das escolas consta da relação da GEI com o código INEP 11024969; no Censo, o código da escola de mesmo nome em Alta Floresta D'Oeste é 11024968. A última coluna soma ao gasto específico a gratificação paga em folha e divide pelas mesmas matrículas; o travessão indica que ela ainda não era paga.
 
-O gasto específico por estudante manteve-se perto de R$ 2 mil ao ano até 2023 e caiu para R$ 1.139 em 2025, recuo de 43,6%. No mesmo intervalo, as matrículas recuaram 6,2%. No Ensino Médio, etapa que concentra o gasto nomeado, o recuo foi de 37,7%. A rede atende quase o mesmo número de estudantes com bem menos recurso próprio por estudante.
+O gasto específico por estudante manteve-se perto de R$ 2 mil ao ano até 2023 e caiu para R$ 1.139 em 2025, recuo de 43,6%. No mesmo intervalo, as matrículas recuaram 6,2%. No Ensino Médio, etapa que concentra o gasto nomeado, o recuo foi de 37,7%. Somada a gratificação paga em folha, o gasto por estudante sobe a R$ 2.237 em 2024, acima do de 2023, e fica em R$ 1.856 em 2025, recuo de 8,1%, ainda maior que o das matrículas. A rede atende quase o mesmo número de estudantes com menos recurso próprio por estudante.
+
+## 5.5 A gratificação paga em folha
+
+A Superintendência Estadual de Gestão de Pessoas (SEGEP), em resposta a pedido de acesso à informação, forneceu a folha da Gratificação de Incentivo Educacional Integral a partir da competência de abril de 2024, em seis rubricas correspondentes aos níveis da gratificação e uma de diferenças (Rondônia, 2026c). Foram pagos R$ 3,31 milhões entre abril e dezembro de 2024 e R$ 4,19 milhões em 2025, em valores nominais, ou R$ 3,50 milhões e R$ 4,25 milhões em reais de dezembro de 2025. Em 2025, a gratificação alcançou, em média, cerca de 480 servidores por mês, entre professores e técnicos educacionais.
+
+Nenhum desses valores está nos empenhos identificados neste relatório. A varredura da totalidade das notas da SEDUC de 2023 a 2025 não encontrou a gratificação em histórico algum, e todo o elemento de despesa das gratificações (3.1.90.11.57) corresponde, nesses exercícios, às notas do Programa Escola do Novo Tempo. A gratificação criada em 2023 é paga, portanto, em notas genéricas da folha da Secretaria, e somá-la ao gasto específico não conta duas vezes a mesma despesa.
+
+**Tabela 6 — Gasto específico identificado nos empenhos e somado à gratificação paga em folha (2023–2025, R$ de dezembro de 2025)**
+
+| Exercício | Gasto específico nos empenhos | Gratificação paga em folha | Gasto específico com a gratificação | Variação em relação a 2023 |
+|---|---|---|---|---|
+| 2023 | 12,76 mi | — | 12,76 mi | — |
+| 2024 | 10,79 mi | 3,50 mi | 14,29 mi | +12,0% |
+| 2025 | 6,75 mi | 4,25 mi | 11,00 mi | −13,8% |
+
+Fonte: elaboração própria a partir de Rondônia (2026a) e Rondônia (2026c); deflação pelo IPCA (IBGE, 2026).
+
+Nota: o travessão indica que a gratificação ainda não era paga. Os valores da folha seguem o mês de referência do pagamento, e os dos empenhos, a data da nota, de modo que retroativos podem deslocar valores entre meses.
+
+A correção altera a magnitude da retração, mas não o seu sentido. O que os empenhos sozinhos apresentam como corte de 47,1% é, em boa parte, deslocamento da despesa para fora do que o orçamento identifica como próprio da política, e a retração que resta, de 13,8% em dois exercícios, ocorre depois da lei que ampliou o programa. O deslocamento agrava o problema descrito na seção 3: para saber quanto o governo estadual investe na educação integral, hoje é preciso recorrer à folha de pagamento.
+
+Pela lotação dos servidores, cerca de 62% da gratificação de 2025 corre pela folha do FUNDEB, e o restante, quase todo, pela dos técnicos contratados em caráter emergencial, cuja fonte a lotação não informa.
 
 # 6 Limites da medida
 
-- **Custo identificável não é custo total.** A remuneração básica dos professores lotados nas escolas de tempo integral corre na folha geral da SEDUC e não é separável pelos empenhos. Os registros de pagamento da gratificação foram solicitados à SEGEP e serão incorporados quando disponibilizados, o que permitirá conferir a série por uma fonte independente.
+- **Custo identificável não é custo total.** A remuneração básica dos professores lotados nas escolas de tempo integral corre na folha geral da SEDUC e não é separável pelos empenhos. A folha obtida da SEGEP cobre a Gratificação de Incentivo Educacional Integral desde abril de 2024 (seção 5.5), mas a gratificação do Programa Escola do Novo Tempo só a partir de 2026, de modo que não se sabe se antes disso houve pagamentos fora dos empenhos.
 - **Identificação pelo texto.** A partir de 2024, sem ação própria, o gasto é reconhecido pelo histórico das notas. A aferição (seção 4.4) mede o erro, mas não o elimina.
 - **Detalhamento da fonte ausente em 2021 e 2022.** Cerca de dois terços das notas desses exercícios não trazem os seis dígitos finais do código de fonte. A origem foi decidida pelos três primeiros dígitos, que a norma define.
 - **Programas não separáveis.** Pelo motivo exposto em 5.3, a medida é da política estadual de educação em tempo integral como um todo.
@@ -214,7 +238,7 @@ O gasto específico por estudante manteve-se perto de R$ 2 mil ao ano até 2023 
 # 7 Recomendações à SEDUC/RO
 
 1. **Recriar uma ação orçamentária própria para a educação em tempo integral** no Plano Plurianual e na Lei Orçamentária Anual, com subdivisão ou marcador que distinga o Programa de Educação Integral (LC nº 1.214/2023) do Programa Escola do Novo Tempo (LC nº 940/2017). É a medida que devolve ao orçamento a capacidade de mostrar o que se investe, e torna dispensável a reconstrução feita neste relatório.
-2. **Registrar separadamente os dois programas vigentes.** A Lei Complementar nº 1.214/2023 revogou apenas a Lei nº 4.202/2017, do Projeto Guaporé (art. 33), e manteve a Lei Complementar nº 940/2017 (Rondônia, 2023), e a Gerência de Educação Integral confirma que os dois programas seguem em vigor (Rondônia, 2026b). O orçamento deve refletir essa convivência, e nas escolas do Programa de Educação Integral a gratificação deve ser empenhada e paga como Gratificação de Incentivo Educacional Integral, instituída pelo art. 19 da lei de 2023.
+2. **Registrar separadamente os dois programas vigentes.** A Lei Complementar nº 1.214/2023 revogou apenas a Lei nº 4.202/2017, do Projeto Guaporé (art. 33), e manteve a Lei Complementar nº 940/2017 (Rondônia, 2023), e a Gerência de Educação Integral confirma que os dois programas seguem em vigor (Rondônia, 2026b). O orçamento deve refletir essa convivência. A Gratificação de Incentivo Educacional Integral, instituída pelo art. 19 da lei de 2023, é paga desde abril de 2024, mas em notas genéricas da folha (seção 5.5); deve ser empenhada com histórico próprio, que a identifique como despesa da política.
 3. **Padronizar o histórico das notas de empenho** do programa, com o nome oficial do programa e a identificação da escola beneficiária pelo código INEP, e publicar sempre o detalhamento completo da fonte de recursos. A relação oficial das escolas também deve ser conferida com o Censo Escolar: uma delas consta com código INEP divergente (5.4).
 4. **Distinguir, nos relatórios de gestão, o gasto específico do repasse ordinário** às escolas de tempo integral, para que o custeio comum da rede não seja apresentado como investimento no programa.
 5. **Acompanhar a composição do financiamento.** A retirada do financiamento federal desde 2022 precisa ser compensada ou, ao menos, registrada, sob pena de a expansão prevista em lei ocorrer com recursos decrescentes por escola.
@@ -222,7 +246,7 @@ O gasto específico por estudante manteve-se perto de R$ 2 mil ao ano até 2023 
 
 # 8 Rotina anual de monitoramento
 
-A rotina a seguir não é proposta como instrumento de gestão por resultados, mas de transparência do fundo público. Seus primeiros destinatários são os conselhos de acompanhamento e controle social do FUNDEB, os órgãos de controle e a sociedade, que hoje não conseguem ler no orçamento quanto o Estado aplica na educação integral.
+A rotina a seguir não é proposta como instrumento de gestão por resultados, mas de transparência do fundo público. Seus primeiros destinatários são os conselhos de acompanhamento e controle social do FUNDEB, os órgãos de controle e a sociedade, que hoje não conseguem ler no orçamento quanto o governo estadual aplica na educação integral.
 
 Como usa apenas dados abertos, a rotina pode ser repetida por qualquer um desses atores, e também pela Gerência de Educação Integral ou pela área de planejamento da SEDUC, a cada exercício encerrado.
 
@@ -230,7 +254,7 @@ Como usa apenas dados abertos, a rotina pode ser repetida por qualquer um desses
 
 | Etapa | O que fazer | Quando |
 |---|---|---|
-| 1. Coleta | Baixar do Portal da Transparência os empenhos da UG 160001 do exercício encerrado e, quando publicados, os microdados do Censo Escolar do mesmo ano | Fevereiro |
+| 1. Coleta | Baixar do Portal da Transparência os empenhos da UG 160001 do exercício encerrado e, quando publicados, os microdados do Censo Escolar do mesmo ano; obter a folha da Gratificação de Incentivo Educacional Integral do exercício | Fevereiro |
 | 2. Classificação | Aplicar a regra do Apêndice B (ou o script `regra_pei.py`) e revisar uma a uma as notas de capital classificadas como gasto específico | Fevereiro e março |
 | 3. Aferição | Sortear ao menos 60 históricos entre os classificados e 40 entre os não classificados com termo correlato, e julgá-los | Março |
 | 4. Indicadores | Calcular os indicadores do quadro seguinte, em valores reais | Março |
@@ -243,10 +267,12 @@ Fonte: elaboração própria.
 | Indicador | Cálculo | Valor em 2025 |
 |---|---|---|
 | I1. Gasto específico real | Soma do empenho líquido classificado como gasto específico, em R$ constantes | R$ 6,75 mi |
+| I1b. Gasto específico com a gratificação | I1 somado à Gratificação de Incentivo Educacional Integral paga em folha, em R$ constantes | R$ 11,00 mi |
 | I2. Peso no orçamento da educação | I1 / total empenhado pela SEDUC | 0,21% |
 | I3. Grau de especificidade | I1 / (gasto específico + repasse ordinário) | 38,7% |
 | I4. Dependência federal | Parcela de I1 em fontes do FNDE | 31,7% |
 | I5. Gasto específico por estudante | I1 / matrículas em tempo integral (Anos Finais e Ensino Médio) das escolas da rede, segundo o Censo Escolar | R$ 1.139 |
+| I5b. Gasto específico com a gratificação, por estudante | I1b / as mesmas matrículas de I5 | R$ 1.856 |
 | I6. Opacidade | Parcela de I1 cujo histórico não nomeia programa algum | 12,8% |
 
 Fonte: elaboração própria.
@@ -268,6 +294,8 @@ RONDÔNIA. Lei Complementar nº 1.214, de 21 de dezembro de 2023. Institui o Pro
 RONDÔNIA. **Lei nº 4.337, de 24 de julho de 2018**. Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2019. Porto Velho: Casa Civil, 2018. Documento SEI nº 2399646, processo nº 0005.235331/2018-56.
 
 RONDÔNIA. Secretaria de Estado da Educação. Gerência de Educação Integral. **Resposta à solicitação de acesso às informações e aos dados**: Programa de Educação Integral (PEI). [Mensagem institucional]. Destinatário: João Pablo Claudino Lima. Porto Velho, 11 set. 2026b. 1 mensagem eletrônica e 4 anexos. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
+
+RONDÔNIA. Superintendência Estadual de Gestão de Pessoas. **Relatórios de pagamento das gratificações da educação integral da SEDUC**: Gratificação de Incentivo Educacional Integral (abr. 2024 a nov. 2026) e gratificações do Programa Escola do Novo Tempo (jan. a nov. 2026). Porto Velho: SEGEP, 2026c. Processo SEI nº 0031.009139/2026-07, documentos 79185125, 79185193 e 79185223. Resposta a requerimento formulado com fundamento na Lei nº 12.527, de 18 de novembro de 2011.
 
 # Apêndice A — Dicionário da base de dados
 

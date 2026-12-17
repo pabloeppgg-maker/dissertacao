@@ -21,7 +21,7 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AQUI, "relatorio-tecnic
 SRC = os.path.abspath(SRC)
 PASTA = os.path.dirname(SRC)
 OUT = os.path.splitext(SRC)[0] + ".docx"
-DISSERTACAO = os.path.dirname(AQUI)   # raiz do projeto, em qualquer computador
+DISSERTACAO = os.path.dirname(os.path.dirname(AQUI))   # raiz do projeto (scripts/produto-tecnico -> raiz)
 REFDOC = os.path.join(DISSERTACAO, "abnt-reference.docx")
 FONTE = "Arial"
 
