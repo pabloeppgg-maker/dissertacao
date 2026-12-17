@@ -318,6 +318,14 @@ Sem resposta do orientador, o autor decidiu fechar os quatro pontos abertos desd
 
 Também saíram a menção à banca em 6.4.2 e os comentários internos resolvidos. Os `.md` não têm mais nenhum comentário `ORIENTADOR`. Word `dissertacao_2026-12-17.docx`, ABNT `OK`.
 
+## Revisão final (17/12/2026, concluída)
+
+Revisão nas três camadas da skill `revisar-texto`, capítulo a capítulo. Remissões a tabelas, gráficos, quadros e figuras conferidas (o Gráfico 7 e a Figura 9 não eram chamados). Números do resumo e do Cap. 7 conferidos contra as tabelas do Cap. 6. Caps. 1 a 5 revistos e ajustados (commit `731114e`). Cap. 6: PENT e PEI tratados como "educação integral estadual" em 6.3.2 e 6.4.2; "governo estadual" onde era o governo; Frigotto (2010, p. 82) trocado por Frigotto (1984) nas três passagens sobre capital humano (2010 é o capítulo de método); GIEI com fonte (LC 1.214, Anexos I e IV); parágrafo residual da folha em 6.2.3 condensado; art. 28 reposicionado em 6.3.2; ressalva dos 108,5% e Ariquemes municipal em 6.5. Cap. 7: repasse ordinário supera só o gasto identificado nos empenhos (com a GIEI, 11,00 > 10,69); ressalva da folha precisada.
+
+**A verificar:** o Cap. 3 (3.2) atribui a Frigotto (2010) a ideia de que o gasto educacional "subordina o social ao econômico"; provavelmente é Frigotto (1984).
+
+**Pendente com o autor:** conferir nos livros impressos Masson (2014, p. 201), em 5.1, e Minayo, Assis e Souza (2010, p. 26-29), em 5.3.2. Os dois livros não estão no acervo e não têm cópia aberta. A Fiocruz marca o de Minayo como restrito, e a cópia da UNM exige navegador. Conferir também o ano da edição de Minayo, Assis e Souza: a primeira é de 2005, e a referência diz 2010.
+
 ## Referências — skill `referencias-abnt` (15/09/2026)
 
 Skill nova em `.claude/skills/referencias-abnt/` (SKILL.md + `references/modelos-nbr6023.md` com os modelos por tipo e o resumo da **Emenda 1:2025** lida do PDF do orientador + `scripts/conferir_referencias.py`). **Rodar o verificador antes de todo `.docx` de entrega**: `python .claude/skills/referencias-abnt/scripts/conferir_referencias.py` (ordem, homônimos, forma, cruzamento citação ↔ referência nos dois sentidos; sai `OK` hoje).
