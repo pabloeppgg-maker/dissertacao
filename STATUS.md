@@ -318,6 +318,8 @@ Sem resposta do orientador, o autor decidiu fechar os quatro pontos abertos desd
 
 Também saíram a menção à banca em 6.4.2 e os comentários internos resolvidos. Os `.md` não têm mais nenhum comentário `ORIENTADOR`. Word `dissertacao_2026-12-17.docx`, ABNT `OK`.
 
+**Rascunho do e-mail ao orientador preparado em 18/12/2026** (Gmail, para maciel_ac@hotmail.com, assunto "Dissertação João Pablo – versão final para validação (17/12/2026)"; anexos `dissertacao_2026-12-17.docx` e `relatorio-tecnico-gasto-educacao-integral_2026-12-17_final.docx`). Pede a validação das quatro decisões acima e comunica as duas mudanças de número de 6.2.2 (3,9% → 1,0% [IC95% 0,0–2,9]; 96,3% → 99,5%), a correção do Frigotto e a GIEI no produto técnico. **O envio fica com o autor.** As mesmas versões foram enviadas ao Google Drive em 18/12/2026 (pastas "dissertação" e "produto-tecnico").
+
 ## Revisão final (17/12/2026, concluída)
 
 Revisão nas três camadas da skill `revisar-texto`, capítulo a capítulo. Remissões a tabelas, gráficos, quadros e figuras conferidas (o Gráfico 7 e a Figura 9 não eram chamados). Números do resumo e do Cap. 7 conferidos contra as tabelas do Cap. 6. Caps. 1 a 5 revistos e ajustados (commit `731114e`). Cap. 6: PENT e PEI tratados como "educação integral estadual" em 6.3.2 e 6.4.2; "governo estadual" onde era o governo; Frigotto (2010, p. 82) trocado por Frigotto (1984) nas três passagens sobre capital humano (2010 é o capítulo de método); GIEI com fonte (LC 1.214, Anexos I e IV); parágrafo residual da folha em 6.2.3 condensado; art. 28 reposicionado em 6.3.2; ressalva dos 108,5% e Ariquemes municipal em 6.5. Cap. 7: repasse ordinário supera só o gasto identificado nos empenhos (com a GIEI, 11,00 > 10,69); ressalva da folha precisada.
